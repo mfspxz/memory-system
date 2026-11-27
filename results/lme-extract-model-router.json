@@ -1,0 +1,51 @@
+{
+  "dataset": "/home/hatch/workspace/city/memory-system/system_one/data/lme_e2e/lme_e2e.json",
+  "dataset_sha256": "7389ca446328738a9147193c589f07a400a393c45a4ce646d6c2fa2ddf48e555",
+  "errored_turns": 3,
+  "lane": "model",
+  "matcher": "mneme-write eval::score_cases token-Jaccard, greedy best-first one-to-one, micro-averaged",
+  "n_scenarios": 136,
+  "n_turns_scored": 3,
+  "pin": "router/groq/llama-3.3-70b-versatile",
+  "served_models": {},
+  "subsets": {
+    "all": {
+      "f1": 0.0,
+      "fn": 12,
+      "fp": 0,
+      "n_turns": 3,
+      "precision": 0.0,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "all_excluding_errored_turns": {
+      "f1": 0.0,
+      "fn": 0,
+      "fp": 0,
+      "n_turns": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "multi_fact_turns": {
+      "f1": 0.0,
+      "fn": 12,
+      "fp": 0,
+      "n_turns": 3,
+      "precision": 0.0,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "single_fact_turns": {
+      "f1": 0.0,
+      "fn": 0,
+      "fp": 0,
+      "n_turns": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "tp": 0
+    }
+  },
+  "substituted_calls": 0,
+  "threshold": 0.5
+}

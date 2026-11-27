@@ -1,0 +1,9 @@
+# MSX-130 — Receipt-chain parser fuzz, 60 seconds
+
+- Acceptance (verbatim): "0 panics; every accepted input re-serializes to identical bytes."
+- Tool check: `cargo fuzz --version` → **cargo-fuzz is NOT installed** on this box (no `cargo-fuzz` in `~/.cargo/bin`). Per the order's fallback rule, the closest real fuzz loop available in-workspace was built and run instead: `crates/mneme-spine/examples/fuzz_receipts.rs` — a deterministic mutational fuzzer (xorshift seed 0x1305EED; byte flips, truncations, splices, chunk duplications, garbage) over real spine-written receipt envelopes, exercising the real parser + `receipt::verify_chain_with`, singly and as whole mutated chains, under `catch_unwind`. **No cargo-fuzz run is claimed — none happened.**
+- Runs (full logs: `queue-exec-evidence/msx130/fuzz.log`, `fuzz2.log`):
+  - Run 1: 60 s, 13,174 iterations, **panics=0**, accepted=201, round-trip identical=199, mismatch=2.
+  - Run 2 (with mismatch capture): 60 s, 32,915 iterations, **panics=0**, accepted=439, round-trip identical=433, mismatch=6.
+- Finding (the round-trip clause is NOT met as stated): every mismatching accepted input is a **duplicate-key splice** — e.g. a line carrying `"env":"lucidota-receipt/138d…","env":"lucidota-receipt/1"` (sample preserved verbatim in `fuzz2.log`). serde_json's last-wins object semantics collapse the duplicate before the verifier runs, so the envelope verifies, but re-serialization drops the bogus first pair and the bytes differ. The parser therefore accepts non-canonical inputs; a duplicate-key-rejecting parse is the fix, and it is a spine parser change outside this order's letter (fuzz + report) — named here for the coordinator.
+- Verdict: EXECUTED — the 60-second fuzz ran (twice) with 0 panics in 46,089 iterations; the re-serialization clause fails on exactly the duplicate-key class documented above, with samples on file. Acceptance not fully met; nothing about the run is overstated.

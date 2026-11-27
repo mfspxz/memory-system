@@ -1,0 +1,7 @@
+# WO-M09B AFTER — v1 (TRAINING SURFACE, continuity only) with change-head-v2
+change detection on blind-estate/v1/test.json
+  rules-only : recall  17.5% [ 12.3– 24.3]  (27/154)  precision  46.6% [ 34.3– 59.2]  (27/58)  wrong retirements 15
+  combined (as shipped) : recall  28.6% [ 22.0– 36.2]  (44/154)  precision  57.1% [ 46.0– 67.6]  (44/77)  wrong retirements 17
+  head: 75 escalations decided — 20 supersede (17 correct, 3 wrong), 0 coexist, 74 abstain (0 guard refusals)
+  review: 1035 cases routed — 19 supersede (16 correct, 3 wrong), 0 coexist, 1016 abstain
+  head speed: 72.0 µs per decided pair

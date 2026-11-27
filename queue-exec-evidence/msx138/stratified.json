@@ -1,0 +1,54 @@
+{
+  "results": "results/estate-v1_hybrid_question.json",
+  "set": "blind-estate/v1/test.json",
+  "strata": [
+    {
+      "n": 131,
+      "recall10_ci95_hi": 0.8740458015267175,
+      "recall10_ci95_lo": 0.7404580152671756,
+      "recall10_mean": 0.8091603053435115,
+      "recall10_n": 131,
+      "stratum": "temporal",
+      "top1_ci95_hi": 70.41174560771262,
+      "top1_ci95_lo": 54.061414010684096,
+      "top1_hits": 82,
+      "top1_pct": 62.59541984732825
+    },
+    {
+      "n": 36,
+      "recall10_ci95_hi": 0.8194444444444444,
+      "recall10_ci95_lo": 0.6041666666666666,
+      "recall10_mean": 0.7152777777777779,
+      "recall10_n": 36,
+      "stratum": "multi-hop",
+      "top1_ci95_hi": 70.45897012345685,
+      "top1_ci95_lo": 39.58078731600341,
+      "top1_hits": 20,
+      "top1_pct": 55.55555555555556
+    },
+    {
+      "n": 26,
+      "recall10_ci95_hi": 0.0,
+      "recall10_ci95_lo": 0.0,
+      "recall10_mean": 0.0,
+      "recall10_n": 1,
+      "stratum": "negation",
+      "top1_ci95_hi": 12.873304380462175,
+      "top1_ci95_lo": 0.0,
+      "top1_hits": 0,
+      "top1_pct": 0.0
+    },
+    {
+      "n": 56,
+      "recall10_ci95_hi": 0.96875,
+      "recall10_ci95_lo": 0.8125,
+      "recall10_mean": 0.8958333333333334,
+      "recall10_n": 48,
+      "stratum": "entity-dense",
+      "top1_ci95_hi": 73.98997035330781,
+      "top1_ci95_lo": 49.4051260344893,
+      "top1_hits": 35,
+      "top1_pct": 62.5
+    }
+  ]
+}

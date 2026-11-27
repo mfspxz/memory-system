@@ -1,0 +1,4 @@
+source scenarios: 12
+pools: paraphrase=120 negation=168 entity-swap=400
+wrote blind-estate/adversarial-v1/items.json (200 items: 67 paraphrase / 67 negation / 66 entity-swap)
+set sha256 (pinned in FREEZE.json before first use): 2324c944261d05129122fe7b188ce995589c05cfd1872f00a88fbfb429fc66d5

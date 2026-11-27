@@ -1,0 +1,9 @@
+source_assertion_count=25
+backup: segments=5 chain_height=26 head=43795af1d65add9705ba2b089d6af64c7aa3dccff59d28f18bf6048c7d7ae138
+restore: head=43795af1d65add9705ba2b089d6af64c7aa3dccff59d28f18bf6048c7d7ae138
+restored_assertion_count=25
+chain_verification=pass
+head_before=43795af1d65add9705ba2b089d6af64c7aa3dccff59d28f18bf6048c7d7ae138
+head_after=43795af1d65add9705ba2b089d6af64c7aa3dccff59d28f18bf6048c7d7ae138
+elapsed_s=15.7
+DRILL PASS

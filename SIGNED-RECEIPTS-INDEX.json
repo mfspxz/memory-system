@@ -1,0 +1,310 @@
+{
+ "generated_by": "MSX-022 queue-exec wave-2",
+ "root": "/home/hatch/workspace/memory-system",
+ "sig_file_count": 43,
+ "verified_ok": 43,
+ "failed": 0,
+ "entries": [
+  {
+   "file": "AMENDMENT-01-SECURITY-PERSPECTIVE.md",
+   "sig_file": "AMENDMENT-01-SECURITY-PERSPECTIVE.md.sig",
+   "sha256_of_signed_file": "9f9fd9ea3ad0d6c49cd4be5faab5d801569ea4fae94824422da49e2446e6f527",
+   "verify": "OK",
+   "verify_output": "wsign verify OK: /home/hatch/workspace/memory-system/AMENDMENT-01-SECURITY-PERSPECTIVE.md"
+  },
+  {
+   "file": "BUILD-STATE.md",
+   "sig_file": "BUILD-STATE.md.sig",
+   "sha256_of_signed_file": "ef105836974a11f391f785d8c3ccc6b9f2a1d656e16373bd9ec20f4eb6eacde8",
+   "verify": "OK",
+   "verify_output": "wsign verify OK: /home/hatch/workspace/memory-system/BUILD-STATE.md"
+  },
+  {
+   "file": "DEMONSTRATION-REPORT.md",
+   "sig_file": "DEMONSTRATION-REPORT.md.sig",
+   "sha256_of_signed_file": "97ece5e489c45c5211a3d44f44ada42a74c78d254bc51d12783849995358c8c5",
+   "verify": "OK",
+   "verify_output": "wsign verify OK: /home/hatch/workspace/memory-system/DEMONSTRATION-REPORT.md"
+  },
+  {
+   "file": "HANDOFF-2026-11-23.md",
+   "sig_file": "HANDOFF-2026-11-23.md.sig",
+   "sha256_of_signed_file": "bce2b35d504f859b86868b77723e35cba44331e284dac39247d7c430b69c0dcd",
+   "verify": "OK",
+   "verify_output": "wsign verify OK: /home/hatch/workspace/memory-system/HANDOFF-2026-11-23.md"
+  },
+  {
+   "file": "RETICULUM-FINDINGS.md",
+   "sig_file": "RETICULUM-FINDINGS.md.sig",
+   "sha256_of_signed_file": "0a271e7c17b5576ae4f0965c3d2e3d1912c2d7d5eb8fd1f9e760377311378d0b",
+   "verify": "OK",
+   "verify_output": "wsign verify OK: /home/hatch/workspace/memory-system/RETICULUM-FINDINGS.md"
+  },
+  {
+   "file": "SPEC-2026-11-23.md",
+   "sig_file": "SPEC-2026-11-23.md.sig",
+   "sha256_of_signed_file": "810e21c3a28ddeed22db9ff739fc8e95895354e7d13d1759dbce5d0ddf49d8a4",
+   "verify": "OK",
+   "verify_output": "wsign verify OK: /home/hatch/workspace/memory-system/SPEC-2026-11-23.md"
+  },
+  {
+   "file": "STEERING-PROMPT-2026-11-23.md",
+   "sig_file": "STEERING-PROMPT-2026-11-23.md.sig",
+   "sha256_of_signed_file": "dbd8d84600f2d0505c3242b4f33714410946f217c9ba183b8b9187c4a6bcd1e0",
+   "verify": "OK",
+   "verify_output": "wsign verify OK: /home/hatch/workspace/memory-system/STEERING-PROMPT-2026-11-23.md"
+  },
+  {
+   "file": "WO-A01-RECEIPT.md",
+   "sig_file": "WO-A01-RECEIPT.md.sig",
+   "sha256_of_signed_file": "c36e871c7caf7e19ed841d89917bd1c5ab3eb768d11e002928a678cb5b97e2e4",
+   "verify": "OK",
+   "verify_output": "wsign verify OK: /home/hatch/workspace/memory-system/WO-A01-RECEIPT.md"
+  },
+  {
+   "file": "WO-A02-RECEIPT.md",
+   "sig_file": "WO-A02-RECEIPT.md.sig",
+   "sha256_of_signed_file": "04ffc33c3b40fce1f6d94c8b668c5bb345210f0779ab2aa9202902f318ddec09",
+   "verify": "OK",
+   "verify_output": "wsign verify OK: /home/hatch/workspace/memory-system/WO-A02-RECEIPT.md"
+  },
+  {
+   "file": "WO-A03-RECEIPT.md",
+   "sig_file": "WO-A03-RECEIPT.md.sig",
+   "sha256_of_signed_file": "5943696269f48dd3ce50b7e1ce1250f8e9bcbbb64346f93e2d963b5f4e6c8359",
+   "verify": "OK",
+   "verify_output": "wsign verify OK: /home/hatch/workspace/memory-system/WO-A03-RECEIPT.md"
+  },
+  {
+   "file": "WO-BOOT-RECEIPT.md",
+   "sig_file": "WO-BOOT-RECEIPT.md.sig",
+   "sha256_of_signed_file": "223f23f0aaf42efc0ec2675ee0ef52cc85709ec585fd45b00b31e9459aaf7c57",
+   "verify": "OK",
+   "verify_output": "wsign verify OK: /home/hatch/workspace/memory-system/WO-BOOT-RECEIPT.md"
+  },
+  {
+   "file": "WO-BOOT-WIRE-RECEIPT.md",
+   "sig_file": "WO-BOOT-WIRE-RECEIPT.md.sig",
+   "sha256_of_signed_file": "08016c54f52ce3450e53666c67fe2be01086b0153c4c94fa965cd3ab8f6a63f8",
+   "verify": "OK",
+   "verify_output": "wsign verify OK: /home/hatch/workspace/memory-system/WO-BOOT-WIRE-RECEIPT.md"
+  },
+  {
+   "file": "WO-FIX-1-RECEIPT.md",
+   "sig_file": "WO-FIX-1-RECEIPT.md.sig",
+   "sha256_of_signed_file": "8c25e4c149547503b91a67f8a4363daa092fa280f4b5310508b1af119f4b1958",
+   "verify": "OK",
+   "verify_output": "wsign verify OK: /home/hatch/workspace/memory-system/WO-FIX-1-RECEIPT.md"
+  },
+  {
+   "file": "WO-FIX-2-RECEIPT.md",
+   "sig_file": "WO-FIX-2-RECEIPT.md.sig",
+   "sha256_of_signed_file": "3ec4eed80d769226113366b555b7cda7ba6e6b0df2d32c6df835029475a5c2a5",
+   "verify": "OK",
+   "verify_output": "wsign verify OK: /home/hatch/workspace/memory-system/WO-FIX-2-RECEIPT.md"
+  },
+  {
+   "file": "WO-FIX-4-RECEIPT.md",
+   "sig_file": "WO-FIX-4-RECEIPT.md.sig",
+   "sha256_of_signed_file": "54d5a9c009f3e1e4e6f4a9fbbbcc697df59d7c5b858e07f1ae1cf70f1b7a9009",
+   "verify": "OK",
+   "verify_output": "wsign verify OK: /home/hatch/workspace/memory-system/WO-FIX-4-RECEIPT.md"
+  },
+  {
+   "file": "WO-FIX-5-RECEIPT.md",
+   "sig_file": "WO-FIX-5-RECEIPT.md.sig",
+   "sha256_of_signed_file": "32f67d1b59d193a00373d653a1336bf9df9cc81ebef5efb7fd53ddbd6538ab5f",
+   "verify": "OK",
+   "verify_output": "wsign verify OK: /home/hatch/workspace/memory-system/WO-FIX-5-RECEIPT.md"
+  },
+  {
+   "file": "WO-FIX-6-RECEIPT.md",
+   "sig_file": "WO-FIX-6-RECEIPT.md.sig",
+   "sha256_of_signed_file": "95456fb390cd4f5b6697e9b746e24cc490c3cba4b4a7174e40f34ccf84d7d682",
+   "verify": "OK",
+   "verify_output": "wsign verify OK: /home/hatch/workspace/memory-system/WO-FIX-6-RECEIPT.md"
+  },
+  {
+   "file": "WO-FIX-7-RECEIPT.md",
+   "sig_file": "WO-FIX-7-RECEIPT.md.sig",
+   "sha256_of_signed_file": "549accf78a87501c63e035368fb3805e9bcb3df0634283307b8e26ed9d8113cd",
+   "verify": "OK",
+   "verify_output": "wsign verify OK: /home/hatch/workspace/memory-system/WO-FIX-7-RECEIPT.md"
+  },
+  {
+   "file": "WO-M01-REPORT.md",
+   "sig_file": "WO-M01-REPORT.md.sig",
+   "sha256_of_signed_file": "9bf181f1b470c260de9f1e8364087ce0db977bb4e0de0eeab7ac5f30e6b21776",
+   "verify": "OK",
+   "verify_output": "wsign verify OK: /home/hatch/workspace/memory-system/WO-M01-REPORT.md"
+  },
+  {
+   "file": "WO-M02-FIX-RECEIPT.md",
+   "sig_file": "WO-M02-FIX-RECEIPT.md.sig",
+   "sha256_of_signed_file": "7823902bc2512bc3069599fe88faa558e152f0d2247653a6925e6bf2098c2c08",
+   "verify": "OK",
+   "verify_output": "wsign verify OK: /home/hatch/workspace/memory-system/WO-M02-FIX-RECEIPT.md"
+  },
+  {
+   "file": "WO-M02-RECEIPT.md",
+   "sig_file": "WO-M02-RECEIPT.md.sig",
+   "sha256_of_signed_file": "c0d4047dd93e492e719ef9fa82e59740234e001806a2a97e0c61d8927a88ff35",
+   "verify": "OK",
+   "verify_output": "wsign verify OK: /home/hatch/workspace/memory-system/WO-M02-RECEIPT.md"
+  },
+  {
+   "file": "WO-M03-RECEIPT.md",
+   "sig_file": "WO-M03-RECEIPT.md.sig",
+   "sha256_of_signed_file": "4b745bebee01f6622e2463c4100b5388eb131cf23d89028ea335de4e1ee21a44",
+   "verify": "OK",
+   "verify_output": "wsign verify OK: /home/hatch/workspace/memory-system/WO-M03-RECEIPT.md"
+  },
+  {
+   "file": "WO-M04-RECEIPT.md",
+   "sig_file": "WO-M04-RECEIPT.md.sig",
+   "sha256_of_signed_file": "4383c26f1295e57e10a156157aafb58e86219b5c76e6cb86c52e5ee9913e9354",
+   "verify": "OK",
+   "verify_output": "wsign verify OK: /home/hatch/workspace/memory-system/WO-M04-RECEIPT.md"
+  },
+  {
+   "file": "WO-M04B-RECEIPT.md",
+   "sig_file": "WO-M04B-RECEIPT.md.sig",
+   "sha256_of_signed_file": "e298d52193b3a5d4a73e62bd5883f484e9b5aef8d0421bb4895336677c201db2",
+   "verify": "OK",
+   "verify_output": "wsign verify OK: /home/hatch/workspace/memory-system/WO-M04B-RECEIPT.md"
+  },
+  {
+   "file": "WO-M04C-RECEIPT.md",
+   "sig_file": "WO-M04C-RECEIPT.md.sig",
+   "sha256_of_signed_file": "1a5b3a4ff39fb56741c8a4d0ea24a1aed62456cad3e6904391ad516872a4909f",
+   "verify": "OK",
+   "verify_output": "wsign verify OK: /home/hatch/workspace/memory-system/WO-M04C-RECEIPT.md"
+  },
+  {
+   "file": "WO-M05-RECEIPT.md",
+   "sig_file": "WO-M05-RECEIPT.md.sig",
+   "sha256_of_signed_file": "f12a3f18da5dd732204d8e8873099d4df099d049cfcb764d489aca604d6ccbb0",
+   "verify": "OK",
+   "verify_output": "wsign verify OK: /home/hatch/workspace/memory-system/WO-M05-RECEIPT.md"
+  },
+  {
+   "file": "WO-M06-RECEIPT.md",
+   "sig_file": "WO-M06-RECEIPT.md.sig",
+   "sha256_of_signed_file": "2056fef9b708a9a9b93a2026d4e36ed9b0059efd373fc0a0a784b7f0a3b4c055",
+   "verify": "OK",
+   "verify_output": "wsign verify OK: /home/hatch/workspace/memory-system/WO-M06-RECEIPT.md"
+  },
+  {
+   "file": "WO-M06B-RECEIPT.md",
+   "sig_file": "WO-M06B-RECEIPT.md.sig",
+   "sha256_of_signed_file": "fb867415bfd7b0adec10f914a616eaeeca98af6b28ed96ad2755968c2ccd4ca5",
+   "verify": "OK",
+   "verify_output": "wsign verify OK: /home/hatch/workspace/memory-system/WO-M06B-RECEIPT.md"
+  },
+  {
+   "file": "WO-M07-RECEIPT.md",
+   "sig_file": "WO-M07-RECEIPT.md.sig",
+   "sha256_of_signed_file": "9a9243a24cc2767e1d9e077eeb5e87182b1ceaf7253c59868a30afa04f697d83",
+   "verify": "OK",
+   "verify_output": "wsign verify OK: /home/hatch/workspace/memory-system/WO-M07-RECEIPT.md"
+  },
+  {
+   "file": "WO-M08-RECEIPT.md",
+   "sig_file": "WO-M08-RECEIPT.md.sig",
+   "sha256_of_signed_file": "5f19a5386ef10b896f415cc4e0aa2ec43868642eaf64af0fdfae2adac20efb80",
+   "verify": "OK",
+   "verify_output": "wsign verify OK: /home/hatch/workspace/memory-system/WO-M08-RECEIPT.md"
+  },
+  {
+   "file": "WO-M09-RECEIPT.md",
+   "sig_file": "WO-M09-RECEIPT.md.sig",
+   "sha256_of_signed_file": "cb9172d2b412cae83368c69cc1ba41548ed620e0d107fdbd1070ce1ef16eb414",
+   "verify": "OK",
+   "verify_output": "wsign verify OK: /home/hatch/workspace/memory-system/WO-M09-RECEIPT.md"
+  },
+  {
+   "file": "WO-M09B-RECEIPT.md",
+   "sig_file": "WO-M09B-RECEIPT.md.sig",
+   "sha256_of_signed_file": "3f602b825fdcdbba9c54fd2c68bb9ab99fee9e13e8bbd68e27df4f9ca4f44619",
+   "verify": "OK",
+   "verify_output": "wsign verify OK: /home/hatch/workspace/memory-system/WO-M09B-RECEIPT.md"
+  },
+  {
+   "file": "WO-M10-RECEIPT.md",
+   "sig_file": "WO-M10-RECEIPT.md.sig",
+   "sha256_of_signed_file": "94484b6b9cc575eb66665275bf5d988178ba79245ffa5e39a3ac6ced433497fa",
+   "verify": "OK",
+   "verify_output": "wsign verify OK: /home/hatch/workspace/memory-system/WO-M10-RECEIPT.md"
+  },
+  {
+   "file": "WO-M11-RECEIPT.md",
+   "sig_file": "WO-M11-RECEIPT.md.sig",
+   "sha256_of_signed_file": "739d73eb8a81fc204c07ebfbcb3db08d7165d95828737a5b3621fb29dbbe497f",
+   "verify": "OK",
+   "verify_output": "wsign verify OK: /home/hatch/workspace/memory-system/WO-M11-RECEIPT.md"
+  },
+  {
+   "file": "WO-M12-RECEIPT.md",
+   "sig_file": "WO-M12-RECEIPT.md.sig",
+   "sha256_of_signed_file": "1d0fbc9fc93deb1f641c6491ce0cc8054f3f84298518ee1b9e1cc2e069cb7179",
+   "verify": "OK",
+   "verify_output": "wsign verify OK: /home/hatch/workspace/memory-system/WO-M12-RECEIPT.md"
+  },
+  {
+   "file": "WO-M13-RECEIPT.md",
+   "sig_file": "WO-M13-RECEIPT.md.sig",
+   "sha256_of_signed_file": "9b83f00415b871dd6cad85aaf790c9729990ac8a29fea2bc70f9306caab1920b",
+   "verify": "OK",
+   "verify_output": "wsign verify OK: /home/hatch/workspace/memory-system/WO-M13-RECEIPT.md"
+  },
+  {
+   "file": "WO-M14-RECEIPT.md",
+   "sig_file": "WO-M14-RECEIPT.md.sig",
+   "sha256_of_signed_file": "9621529fab62c050f396e010ad9ae7143b33ab920114aa7519ad75207034826a",
+   "verify": "OK",
+   "verify_output": "wsign verify OK: /home/hatch/workspace/memory-system/WO-M14-RECEIPT.md"
+  },
+  {
+   "file": "WO-M15-REPORT.md",
+   "sig_file": "WO-M15-REPORT.md.sig",
+   "sha256_of_signed_file": "dd3a64d428cc03681a818802a041fe3e71586e4e939b68a71b766889fa11c769",
+   "verify": "OK",
+   "verify_output": "wsign verify OK: /home/hatch/workspace/memory-system/WO-M15-REPORT.md"
+  },
+  {
+   "file": "WO-M16-RECEIPT.md",
+   "sig_file": "WO-M16-RECEIPT.md.sig",
+   "sha256_of_signed_file": "201da538a3651845192d33f8479016baa2af9b80c438ff09f628c1841ffff6a0",
+   "verify": "OK",
+   "verify_output": "wsign verify OK: /home/hatch/workspace/memory-system/WO-M16-RECEIPT.md"
+  },
+  {
+   "file": "WO-M17-REPORT.md",
+   "sig_file": "WO-M17-REPORT.md.sig",
+   "sha256_of_signed_file": "d8d9e9aba33d41c70fb5bdf8c82f2e775b36b071b41f7b7cd083e2df1aeb2bfe",
+   "verify": "OK",
+   "verify_output": "wsign verify OK: /home/hatch/workspace/memory-system/WO-M17-REPORT.md"
+  },
+  {
+   "file": "WO-MANUAL-RECEIPT.md",
+   "sig_file": "WO-MANUAL-RECEIPT.md.sig",
+   "sha256_of_signed_file": "3af6d67e0730e304329e1159fd32445bd4c73f6fff46de1aa7b6fc7ae6a17197",
+   "verify": "OK",
+   "verify_output": "wsign verify OK: /home/hatch/workspace/memory-system/WO-MANUAL-RECEIPT.md"
+  },
+  {
+   "file": "WO-OBSERVER-RECEIPT.md",
+   "sig_file": "WO-OBSERVER-RECEIPT.md.sig",
+   "sha256_of_signed_file": "07798cb9c74b37bbbba51f64da1b8d8dba179d03e507d6ed71467a4c5ffb8c05",
+   "verify": "OK",
+   "verify_output": "wsign verify OK: /home/hatch/workspace/memory-system/WO-OBSERVER-RECEIPT.md"
+  },
+  {
+   "file": "WO-RETICULUM-RECEIPT.md",
+   "sig_file": "WO-RETICULUM-RECEIPT.md.sig",
+   "sha256_of_signed_file": "0b37564b1ce4105c46d723554bcf02905b6066be8e353f822362d849f9a5e65a",
+   "verify": "OK",
+   "verify_output": "wsign verify OK: /home/hatch/workspace/memory-system/WO-RETICULUM-RECEIPT.md"
+  }
+ ]
+}

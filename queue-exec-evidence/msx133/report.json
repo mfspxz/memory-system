@@ -1,0 +1,21 @@
+{
+  "bytes_scanned": 93456,
+  "files_scanned": 3,
+  "sets": [
+    {
+      "found_texts": [],
+      "query_corpus_sha256": "6b431db1a606feab1b32278ae8aa6541b3d746685ca65b80065b09e2c73383c2",
+      "questions": 192,
+      "set": "blind-estate/v1/test.json",
+      "verbatim_found": 0
+    },
+    {
+      "found_texts": [],
+      "query_corpus_sha256": "d28eba21868b6db629354415f7ac0cf599710b51fb576d52c51f236ce5e6c461",
+      "questions": 60,
+      "set": "blind-estate/v2/test.json",
+      "verbatim_found": 0
+    }
+  ],
+  "store_dir": "queue-exec-evidence/msx133/store-copy"
+}

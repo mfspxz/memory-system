@@ -1,0 +1,13 @@
+[package]
+name = "mneme-spine"
+version = "0.1.0"
+edition = "2021"
+description = "MNEME WO-M02 spine: assertion layer over org-033 ref-graph-store + lucidota-receipt/1 hash-chained receipts over mneme-raw"
+
+[dependencies]
+mneme-raw = { path = "../mneme-raw" }
+ref-graph-store = { path = "../../../organelles/crates/ref-graph-store", default-features = false, features = ["sqlite"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+sha2 = "0.10"
+hex = "0.4"

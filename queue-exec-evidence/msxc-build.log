@@ -1,0 +1,24 @@
+    Blocking waiting for file lock on package cache
+    Blocking waiting for file lock on package cache
+   Compiling mneme-spine v0.1.0 (/home/hatch/workspace/memory-system/crates/mneme-spine)
+   Compiling percent-encoding v2.3.2
+   Compiling ureq v3.5.2
+   Compiling futures-core v0.3.34
+   Compiling ref-https-transport v1.0.0 (/home/hatch/workspace/organelles/crates/ref-https-transport)
+   Compiling ref-credential-broker v1.0.0 (/home/hatch/workspace/organelles/crates/ref-credential-broker)
+   Compiling ref-model-call-live v1.0.0 (/home/hatch/workspace/organelles/crates/ref-model-call-live)
+   Compiling mneme-verify v0.1.0 (/home/hatch/workspace/memory-system/crates/mneme-verify)
+   Compiling mneme-index v0.1.0 (/home/hatch/workspace/memory-system/crates/mneme-index)
+   Compiling mneme-perspective v0.1.0 (/home/hatch/workspace/memory-system/crates/mneme-perspective)
+   Compiling mneme-consolidate v0.1.0 (/home/hatch/workspace/memory-system/crates/mneme-consolidate)
+   Compiling mneme-bench v0.1.0 (/home/hatch/workspace/memory-system/crates/mneme-bench)
+warning: unused import: `MemorySystem`
+  --> crates/mneme-bench/examples/contradiction_curve.rs:16:41
+   |
+16 | use mneme_bench::systems::{make_system, MemorySystem};
+   |                                         ^^^^^^^^^^^^
+   |
+   = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: `mneme-bench` (example "contradiction_curve") generated 1 warning
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 7m 47s

@@ -1,0 +1,18 @@
+[package]
+name = "mneme-boot-blocks"
+version = "0.1.0"
+edition = "2021"
+description = "Adapter attaching mneme-blocks renders to a mneme-boot BootBundle as a block slot: a StartingContext whose combined size stays under a caller-stated ceiling, the block slot degrading to a typed refusal — never a shortening — when it would not fit."
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+mneme-boot = { path = "../mneme-boot" }
+mneme-blocks = { path = "../mneme-blocks" }
+
+[dev-dependencies]
+serde_json = "1"
+mneme-gate = { path = "../mneme-gate" }
+mneme-filter = { path = "../mneme-filter" }
+ref-credential-broker = { path = "../../../organelles/crates/ref-credential-broker", default-features = false, features = ["native"] }
+ref-replay-registry = { path = "../../../organelles/crates/ref-replay-registry", default-features = false }

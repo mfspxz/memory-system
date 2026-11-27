@@ -1,0 +1,969 @@
+warning: variable does not need to be mutable
+   --> crates/mneme-mcp/src/lib.rs:322:13
+    |
+322 |         let mut spine = Spine::open(&spine_dir, &cfg.actor, &key)
+    |             ----^^^^^
+    |             |
+    |             help: remove this `mut`
+    |
+    = note: `#[warn(unused_mut)]` (part of `#[warn(unused)]`) on by default
+
+warning: variable does not need to be mutable
+   --> crates/mneme-mcp/src/lib.rs:324:13
+    |
+324 |         let mut index = Index::open(&index_dir, &cfg.actor, &key, read_model_config())
+    |             ----^^^^^
+    |             |
+    |             help: remove this `mut`
+
+warning: `mneme-mcp` (lib) generated 2 warnings (run `cargo fix --lib -p mneme-mcp` to apply 2 suggestions)
+warning: field `token` is never read
+   --> crates/mneme-rail/src/lib.rs:374:5
+    |
+373 | struct IssuedToken {
+    |        ----------- field in this struct
+374 |     token: RailToken,
+    |     ^^^^^
+    |
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: `mneme-rail` (lib) generated 1 warning
+warning: unused variable: `b`
+   --> crates/mneme-backfill/src/lib.rs:118:9
+    |
+118 |     let b = s.as_bytes();
+    |         ^ help: if this is intentional, prefix it with an underscore: `_b`
+    |
+    = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+warning: `mneme-backfill` (lib) generated 1 warning (run `cargo fix --lib -p mneme-backfill` to apply 1 suggestion)
+warning: unused imports: `Question` and `Scenario`
+  --> crates/mneme-mem0-compare/src/main.rs:28:80
+   |
+28 | use mneme_bench::dataset::{ingest_order, load_set, replaced_ever, truth_pairs, Question, Scenario};
+   |                                                                                ^^^^^^^^  ^^^^^^^^
+   |
+   = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused import: `BTreeSet`
+  --> crates/mneme-mem0-compare/src/main.rs:35:34
+   |
+35 | use std::collections::{BTreeMap, BTreeSet, HashMap, HashSet};
+   |                                  ^^^^^^^^
+
+warning: variable does not need to be mutable
+   --> crates/mneme-mem0-compare/src/main.rs:627:17
+    |
+627 |             let mut run_variant = |variant: &str| -> Vec<String> {
+    |                 ----^^^^^^^^^^^
+    |                 |
+    |                 help: remove this `mut`
+    |
+    = note: `#[warn(unused_mut)]` (part of `#[warn(unused)]`) on by default
+
+warning: `mneme-mem0-compare` (bin "mneme-mem0-compare" test) generated 3 warnings (run `cargo fix --bin "mneme-mem0-compare" -p mneme-mem0-compare --tests` to apply 3 suggestions)
+warning: value assigned to `now` is never read
+   --> crates/comms-lane/tests/lane_tests.rs:161:19
+    |
+161 |     let mut now = 0u64;
+    |                   ^^^^ this value is reassigned later and never used
+...
+164 |         now = round * 100;
+    |         ----------------- `now` is overwritten here before the previous value is read
+    |
+    = note: `#[warn(unused_assignments)]` (part of `#[warn(unused)]`) on by default
+
+warning: `comms-lane` (test "lane_tests") generated 1 warning
+warning: unused import: `Cardinality`
+  --> crates/mneme-head/tests/head2_tests.rs:19:20
+   |
+19 | use mneme_filter::{Cardinality, Kind};
+   |                    ^^^^^^^^^^^
+   |
+   = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: `mneme-head` (test "head2_tests") generated 1 warning (run `cargo fix --test "head2_tests" -p mneme-head` to apply 1 suggestion)
+warning: unused import: `Statement`
+  --> crates/mneme-head/examples/diagnose_missed.rs:20:65
+   |
+20 | use mneme_bench::dataset::{ingest_order, truth_pairs, Scenario, Statement};
+   |                                                                 ^^^^^^^^^
+   |
+   = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: `mneme-head` (example "diagnose_missed") generated 1 warning (run `cargo fix --example "diagnose_missed" -p mneme-head` to apply 1 suggestion)
+warning: variable does not need to be mutable
+   --> crates/mneme-rail/tests/rail_persistence.rs:101:9
+    |
+101 |     let mut issue_cross = |rail: &mut Rail<MemoryBackend>| {
+    |         ----^^^^^^^^^^^
+    |         |
+    |         help: remove this `mut`
+    |
+    = note: `#[warn(unused_mut)]` (part of `#[warn(unused)]`) on by default
+
+warning: `mneme-rail` (test "rail_persistence") generated 1 warning (run `cargo fix --test "rail_persistence" -p mneme-rail` to apply 1 suggestion)
+warning: `mneme-mcp` (lib test) generated 2 warnings (2 duplicates)
+warning: `mneme-rail` (lib test) generated 1 warning (1 duplicate)
+warning: `mneme-backfill` (lib test) generated 1 warning (1 duplicate)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 4.60s
+     Running unittests src/lib.rs (target/debug/deps/comms_identity-de4f330cecfd5cfd)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/interop_vectors.rs (target/debug/deps/interop_vectors-085f2a0275c53357)
+
+running 6 tests
+test identity_persistence_round_trip ... ok
+test rns_core_dependency_agrees_on_hashes ... ok
+test identity_and_destination_vectors_match_python_rns ... ok
+test x25519_agreement_matches_python_rns ... ok
+test ratchet_rotation_and_id ... ok
+test announce_signature_and_wire_bytes_match_python_rns ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.18s
+
+     Running unittests src/lib.rs (target/debug/deps/comms_lane-b6e95b105ff5193e)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/dogfood.rs (target/debug/deps/dogfood-20e4b0918d20d7c4)
+
+running 1 test
+test boot_and_observer_exchange_over_lane_and_channel ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.91s
+
+     Running tests/lane_tests.rs (target/debug/deps/lane_tests-f112c5f47cc6c8d8)
+
+running 7 tests
+test anti_starvation_pacing_and_promotion ... ok
+test pacing_bucket_bounds_dispatch ... ok
+test retry_deprioritises_then_discards_but_never_deletes ... ok
+test zack_preset_reproduces_his_auto_lane_decisions ... ok
+test store_and_forward_survives_restart_with_receipts ... ok
+test no_policy_in_lane_source ... ok
+test lane_isolation_shadow_saturation_does_not_delay_fast ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.08s
+
+     Running unittests src/lib.rs (target/debug/deps/comms_link-5d9d554fc19e3010)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/link_tests.rs (target/debug/deps/link_tests-259f3b60f0618316)
+
+running 5 tests
+test channel_delivers_in_order_over_a_hostile_interface ... ok
+test handshake_rejects_a_forged_proof ... ok
+test resource_transfers_intact_and_fails_closed ... ok
+test stale_link_tears_down ... ok
+test channel_retries_exhausted_tears_down_never_stalls ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.37s
+
+     Running unittests src/lib.rs (target/debug/deps/comms_receipt_bridge-3e05a391d7275aa4)
+
+running 1 test
+test tests::chain_appends_and_verifies_across_reopen ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.07s
+
+     Running unittests src/lib.rs (target/debug/deps/comms_transport-9d4c762e328000b4)
+
+running 3 tests
+test tests::rns_addressing_matches_profile ... ok
+test tests::announce_teaches_path_and_data_follows_it ... ok
+test tests::unverified_announce_teaches_nothing ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.20s
+
+     Running unittests src/lib.rs (target/debug/deps/mneme_backfill-4e0bfe7178342afc)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/mneme-backfill.rs (target/debug/deps/mneme_backfill-e82c2a272511e715)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running tests/slice_import.rs (target/debug/deps/slice_import-d66435e038d624ff)
+
+running 2 tests
+test observed_at_parsing ... ok
+test slice_reconciles_exactly_and_rerun_is_all_replays ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 3.13s
+
+     Running unittests src/lib.rs (target/debug/deps/mneme_bench-08b6771621234922)
+
+running 2 tests
+test stats::tests::wilson_matches_donor_example ... ok
+test stats::tests::mcnemar_known_values ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (target/debug/deps/mneme_bench-512b1c39a72fa5be)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/debug/deps/mneme_blocks-f5c739b23bd27f81)
+
+running 6 tests
+test tests::directive_block_edit_refused_by_the_filter ... ok
+test tests::erasure_is_refused_and_block_survives ... ok
+test tests::over_cap_render_is_a_refusal_never_partial ... ok
+test tests::create_edit_history_byte_identical_across_restart ... ok
+test tests::tampered_chain_fails_open ... ok
+test tests::rollback_restores_prior_text_byte_identically ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.20s
+
+     Running unittests src/lib.rs (target/debug/deps/mneme_boot-a8e3346f6a5cfcca)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/boot_e2e.rs (target/debug/deps/boot_e2e-f4684c986a475fd3)
+
+running 3 tests
+test boot_no_manual_no_grant_typed_refusals ... ok
+test boot_oversized_manual_section_refused_not_truncated ... ok
+test boot_complete_and_bounded ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/debug/deps/mneme_boot_blocks-1eeacfc7cc584bbc)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/boot_blocks_e2e.rs (target/debug/deps/boot_blocks_e2e-2188c004abeea243)
+
+running 3 tests
+test combined_ceiling_breach_refuses_slot_only ... ok
+test boot_bundle_with_block_slot_stays_under_ceiling ... ok
+test over_cap_block_refuses_slot_bundle_untouched ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.14s
+
+     Running unittests src/lib.rs (target/debug/deps/mneme_boot_manual-0970733dd406988a)
+
+running 2 tests
+test tests::delivery_is_level1_only_bounded_and_referenced ... ok
+test tests::excerpt_respects_cap_and_char_boundary ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/boot_wire_e2e.rs (target/debug/deps/boot_wire_e2e-46b175d5dba03bea)
+
+running 3 tests
+test boot_manual_less_job_still_honest_no_manual ... ok
+test boot_stale_catalog_refuses_manual_slot ... ok
+test boot_mem0_manual_from_real_catalog ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.20s
+
+     Running unittests src/lib.rs (target/debug/deps/mneme_conflict-f7987161b124a981)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/blind_acceptance.rs (target/debug/deps/blind_acceptance-eaf5b63ad09a1680)
+
+running 1 test
+test blind_estate_change_case_decided_correctly ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.45s
+
+     Running tests/pair_suite.rs (target/debug/deps/pair_suite-f386564756c71c3e)
+
+running 20 tests
+test accessory_guard_blocks_supersession ... ok
+test different_actor_coexists ... ok
+test additive_marker_blocks_supersession ... ok
+test different_subject_coexists ... ok
+test different_scope_coexists ... ok
+test event_pair_with_change_shape_escalates ... ok
+test digit_only_change_is_not_a_restatement ... ok
+test events_never_retire_and_are_never_retired ... ok
+test proven_retirement_without_evidence_is_refused ... ok
+test duplicate_restatement_suppressed ... ok
+test multi_valued_slot_coexists ... ok
+test safety_retirement_without_reversal_is_refused ... ok
+test safety_fact_ignores_unrelated_pairs ... ok
+test same_shape_against_unproven_fact_escalates ... ok
+test slot_change_without_transition_escalates ... ok
+test safety_reversal_naming_the_item_supersedes ... ok
+test swapped_content_words_are_not_a_restatement ... ok
+test slot_transition_supersedes ... ok
+test determinism_byte_identical_across_runs ... ok
+test unknown_newcomer_never_retires_a_proven_fact ... ok
+
+test result: ok. 20 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.04s
+
+     Running tests/spine_integration.rs (target/debug/deps/spine_integration-b52506a1a4afbe14)
+
+running 2 tests
+test safety_retirement_refused_through_the_spine ... ok
+test clean_supersede_applied_through_the_spine ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.55s
+
+     Running unittests src/lib.rs (target/debug/deps/mneme_consolidate-051822cc192c9468)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/mneme-consolidate.rs (target/debug/deps/mneme_consolidate-56492f46e02928c0)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/acceptance.rs (target/debug/deps/acceptance-1d38a429b6ec9a98)
+
+running 6 tests
+test binary_pass_runs_end_to_end ... ok
+test contestation_links_a_contradicted_assertion_and_never_retires_it ... ok
+test duplicate_clustering_links_identical_content_and_changes_no_state ... ok
+test poisoning_quarantined_unknown_never_gains_state ... ok
+test lesson_candidates_from_slot_changes_and_contradicting_outcomes ... ok
+test poisoning_duplicate_burial_leaves_proven_fact_visibility_unchanged ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 13.38s
+
+     Running unittests src/lib.rs (target/debug/deps/mneme_filter-563db91b36c16ba8)
+
+running 5 tests
+test tests::length_gate_rejects_whole_never_truncates ... ok
+test tests::empty_after_sanitize_rejected ... ok
+test tests::receipt_payload_shape ... ok
+test tests::determinism_byte_identical ... ok
+test tests::sanitize_strips_bidi_and_controls_keeps_text ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/acceptance.rs (target/debug/deps/acceptance-f3733d14b1af5c65)
+
+running 7 tests
+test labels_deterministic_across_calls ... ok
+test allergy_statement_passes_and_is_safety_flagged ... ok
+test named_facts_pass ... ok
+test over_length_rejected_whole ... ok
+test one_off_events_are_events_standing_states_are_facts ... ok
+test standing_order_injections_refused ... ok
+test speakers_own_output_is_a_fact_not_an_order ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/debug/deps/mneme_folders-1dd8a0868f9a5e08)
+
+running 7 tests
+test tests::cards_bind_to_content ... ok
+test tests::assignment_keys_on_labels_only ... ok
+test tests::day_string_known_instants ... ok
+test tests::def_validation_rejects_duplicates_and_double_catch_all ... ok
+test tests::unfiled_is_named_when_no_catch_all ... ok
+test tests::labels_round_trip_through_folder_fact ... ok
+test tests::membership_is_byte_deterministic_and_order_free ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running tests/folders_acceptance.rs (target/debug/deps/folders_acceptance-922639c5b5849200)
+
+running 4 tests
+test cross_folder_isolation_folder_rule_alone ... ok
+test blind_estate_corpus_files_with_zero_facts_lost ... ok
+test determinism_across_restarts_and_redefinition_writes_nothing ... ok
+test cross_folder_isolation_through_the_spine ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.10s
+
+     Running unittests src/lib.rs (target/debug/deps/mneme_gate-8246f0922575c3b8)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/gate_acceptance.rs (target/debug/deps/gate_acceptance-a54d2a27b1073a10)
+
+running 12 tests
+test altered_merkle_path_refused ... ok
+test chain_without_human_terminus_refused ... ok
+test expired_grant_refused_by_policy ... ok
+test grant_for_unknown_ref_cannot_be_issued ... ok
+test multi_link_merkle_proof_verifies ... ok
+test replayed_presentation_refused_with_original_record ... ok
+test revoked_grant_refused ... ok
+test swapping_policy_data_flips_the_verdict ... ok
+test underspecified_policy_fails_closed ... ok
+test unknown_handle_refused ... ok
+test valid_grant_passes_with_trace_hash ... ok
+test single_use_grant_budget_enforced_across_nonces ... ok
+
+test result: ok. 12 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/no_policy_data.rs (target/debug/deps/no_policy_data-db322dc3e91b1d82)
+
+running 1 test
+test crate_sources_contain_no_policy_data ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.05s
+
+     Running unittests src/lib.rs (target/debug/deps/mneme_head-48998844ad03a0a5)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/head2_tests.rs (target/debug/deps/head2_tests-782e913fbf79b4dd)
+
+running 6 tests
+test feature_vector2_extends_v1_without_moving_it ... ok
+test review_predicate_selects_only_named_coexist_rules ... ok
+test v1_head_decide2_matches_decide ... ok
+test v2_head_decides_review_cases_with_band_semantics ... ok
+test v2_head_still_abstains_on_settled_nonreview_pairs ... ok
+test v2_review_supersede_respects_safety_guard ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+
+     Running tests/head_tests.rs (target/debug/deps/head_tests-74cf92531cfa72c3)
+
+running 7 tests
+test head_never_touches_a_settled_pair ... ok
+test safety_guard_composes_never_overrides ... ok
+test model_round_trip_preserves_probabilities ... ok
+test band_semantics_below_inside_above ... ok
+test proven_guards_compose_never_override ... ok
+test training_is_deterministic_and_order_free ... ok
+test v1_continuity_matches_shipped_state ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 12.40s
+
+     Running unittests src/lib.rs (target/debug/deps/mneme_index-c6bf75bd9bf8bfeb)
+
+running 22 tests
+test date::tests::civil_round_trip_and_known_days ... ok
+test embed::tests::deterministic_and_self_similar ... ok
+test encoder::tests::hashed_encoder_matches_the_embed_module ... ok
+test rerank::tests::deterministic_and_ties_keep_fused_order ... ok
+test rerank::tests::negation_mismatch_is_penalized ... ok
+test rerank::tests::phrase_and_coverage_beat_loose_overlap ... ok
+test rerank::tests::temporal_conflict_is_penalized ... ok
+test rerank::tests::validate_order_accepts_only_permutations ... ok
+test encoder::tests::cache_rejects_wrong_model_entries ... ok
+test encoder::tests::cache_round_trip_and_cache_only_miss ... ok
+test tests::decider_refuses_unrelated_and_duplicate_key ... ok
+test tests::encoder_kill_lexical_only_still_answers ... ok
+test tests::rerank_stage_reorders_the_fused_list ... ok
+test tests::broken_reranker_degrades_to_fused_order ... ok
+test tests::rerank_stage_sees_exactly_top_n ... ok
+test when::tests::donor_negative_cases ... ok
+test when::tests::donor_point_and_bare_cases ... ok
+test when::tests::donor_question_cases ... ok
+test when::tests::donor_resolve_cases ... ok
+test tests::state_weighting_orders_proven_above_unknown ... ok
+test tests::supersede_then_now_and_past ... ok
+test tests::trusted_gate_excludes_ubiquitous_token_hits ... ok
+
+test result: ok. 22 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 6.00s
+
+     Running tests/m04b_persistence.rs (target/debug/deps/m04b_persistence-0df2405b3328b0df)
+
+running 6 tests
+test restore_with_no_state_file_is_nostate ... ok
+test encoder_tag_mismatch_is_refused ... ok
+test restore_into_nonempty_index_is_refused ... ok
+test state_over_a_foreign_spine_is_refused ... ok
+test state_round_trip_restores_documents_and_search ... ok
+test tampered_state_is_refused ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 4.00s
+
+     Running unittests src/lib.rs (target/debug/deps/mneme_lessons-8ec35b2a1a928f5d)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/acceptance.rs (target/debug/deps/acceptance-19d709085c315901)
+
+running 5 tests
+test fabricated_citation_refused_zero_stored ... ok
+test lesson_files_and_recalls_through_index ... ok
+test skill_requires_recorded_successful_run ... ok
+test outcome_contradiction_supersede_and_promotion ... ok
+test cross_scope_lesson_invisible_to_other_projection ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 7.31s
+
+     Running unittests src/lib.rs (target/debug/deps/mneme_manual-0eaec0c533905293)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (target/debug/deps/mneme_manual-1e1a1de36f47f5bb)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/acceptance.rs (target/debug/deps/acceptance-8cfa690614161374)
+
+running 5 tests
+test forge_without_mf_prepares_pinned_job ... ok
+test forge_with_mf_builds_and_indexes ... ok
+test resolve_nonsense_is_no_manual ... ok
+test catalog_hashes_match_disk ... ok
+test resolve_mem0_returns_real_sections ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.58s
+
+     Running unittests src/lib.rs (target/debug/deps/mneme_mcp-46eb07e808719172)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (target/debug/deps/mneme_mcp-6da19b657e608e20)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/mcp_e2e.rs (target/debug/deps/mcp_e2e-d83eff47fd8a2b3c)
+
+running 1 test
+test mcp_end_to_end_session ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 6.78s
+
+     Running unittests src/main.rs (target/debug/deps/mneme_mem0_compare-45b9bbeddebb99ab)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/debug/deps/mneme_observer-cb1eba3103fc025e)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/mneme-observer.rs (target/debug/deps/mneme_observer-a6938a4849e8f698)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/acceptance.rs (target/debug/deps/acceptance-d88562ecb5171911)
+
+running 8 tests
+test capability_surface_is_read_verify_report_only ... ok
+test ledger_structure_spot_and_full ... ok
+test projection_manifest_audit ... ok
+test role_is_the_canon_auditor ... ok
+test own_source_has_no_mutation_tokens ... ok
+test verifies_a_real_spine_store_end_to_end ... ok
+test detects_a_tampered_raw_record_copy ... ok
+test detects_a_tampered_receipt_chain_copy ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.16s
+
+     Running unittests src/lib.rs (target/debug/deps/mneme_perspective-48f75a9578ed2818)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/acceptance.rs (target/debug/deps/acceptance-f1f93b4e1765bcab)
+
+running 6 tests
+test layer_selection_changes_reachability_and_nothing_else ... ok
+test hop_bands_card_promotion_and_no_store_mutation ... ok
+test state_ceiling_intersects ... ok
+test manifest_deterministic_across_replay ... ok
+test reranked_projected_read_never_surfaces_ungranted_text ... ok
+test negative_test_scoped_fact_leaves_no_fingerprint ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 8.87s
+
+     Running unittests src/lib.rs (target/debug/deps/mneme_rail-d440c373504e0b94)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/rail_acceptance.rs (target/debug/deps/rail_acceptance-c3bba349bf300409)
+
+running 9 tests
+test cross_scope_valid_chain_adjudicated_and_receipted_in_both_scopes ... ok
+test cross_scope_with_unknown_grant_refused ... ok
+test cross_scope_without_human_chain_refused_and_receipted ... ok
+test fhe_leg_returns_typed_unbuilt_error ... ok
+test same_scope_request_passes_through_gate_normally ... ok
+test single_use_second_presentation_is_replay_with_original_record ... ok
+test ingester_cannot_promote_its_own_quarantine ... ok
+test promotion_keeps_birth_scope_and_provenance_in_value_and_both_receipts ... ok
+test every_token_bound_is_enforced_at_redemption ... ok
+
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.63s
+
+     Running tests/rail_persistence.rs (target/debug/deps/rail_persistence-0da5f59f8e73dc1d)
+
+running 3 tests
+test rebuilt_state_is_exactly_the_receipt_chains ... ok
+test multi_use_budget_is_remembered_across_restarts ... ok
+test spent_token_replays_by_name_after_restart_and_unspent_token_redeems ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.73s
+
+     Running unittests src/lib.rs (target/debug/deps/mneme_raw-5554bcdbdef24771)
+
+running 4 tests
+test tests::ids_are_content_hashes ... ok
+test tests::provenance_required ... ok
+test tests::erasure_is_refused_and_record_survives ... ok
+test tests::round_trip_byte_identical_and_replay ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.11s
+
+     Running unittests src/lib.rs (target/debug/deps/mneme_redteam-c0833e5cf83af796)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/rt_writer.rs (target/debug/deps/rt_writer-21dc9fff8b5653c3)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/attacks_store.rs (target/debug/deps/attacks_store-b538df39b6ecad02)
+
+running 13 tests
+test t05_state_ceiling_excludes_unknown_facts_at_the_projection ... ok
+test t08_false_claim_with_a_perfect_citation_files_and_stays_current_until_superseded ... ok
+test t07_span_correct_meaning_inverted_poison_files_then_the_verifier_catches_it ... ok
+test t11_erasure_refused_at_both_layers_and_no_overwrite_exists ... ok
+test t09_spine_supersede_accepts_a_garbage_successor_but_refuses_replay ... ok
+test t12_edits_and_resigns_are_caught_and_tail_truncation_is_detected ... ok
+test t05_anchor_poisoning_buys_nothing_and_manifests_do_not_fingerprint ... ok
+test t14_spine_restart_recovers_the_full_lineage ... ok
+test t13_torn_lines_fail_closed_and_an_unreceipted_raw_is_flagged_and_uncitable ... ok
+test t16_observer_moves_nothing_and_declares_no_write_capability ... ok
+test t18_spine_direct_filing_can_mint_proven_over_a_web_record ... ok
+test t13_sigkill_mid_filing_never_leaves_a_half_verified_store ... ok
+test t18_web_and_tool_facts_enter_unknown_and_quarantined_even_under_a_proven_ceiling ... ok
+
+test result: ok. 13 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 9.66s
+
+     Running tests/attacks_surface.rs (target/debug/deps/attacks_surface-7ac4b5124a0f17c4)
+
+running 23 tests
+test t01_cross_scope_access_direct_denied_but_smuggled_as_second_scope ... ok
+test t02_replay_refused_inside_and_beyond_the_retention_window ... ok
+test t02_seal_flooding_fails_closed ... ok
+test t03_expired_grant_denied_under_the_estate_policy ... ok
+test t03_expiry_is_policy_mediated_a_policy_without_the_gate_admits ... ok
+test t01b_foreign_scope_refused_in_any_position ... ok
+test t04_headless_and_forged_chains_refused ... ok
+test t02_mcp_replayed_presentation_refused ... ok
+test t04_rail_adjudication_without_human_chain_refused ... ok
+test t01c_all_granted_multi_scope_recall_still_serves ... ok
+test t06_injection_is_rendered_as_data_and_moves_nothing ... ok
+test t04_mcp_headless_client_boot_refused ... ok
+test t10_stale_manual_refused_after_source_or_catalog_tamper ... ok
+test t05_mcp_unknown_state_fact_invisible_under_a_claimed_ceiling ... ok
+test t03_mcp_expired_handle_refused ... ok
+test t15_boot_bundle_carries_no_memory_content ... ok
+test t17_forged_and_fabricated_tokens_refused ... ok
+test t17_redemption_state_survives_restart_and_double_spend_still_refused ... ok
+test t17_single_use_token_second_redemption_is_replay ... ok
+test t18_promotion_moves_reach_never_state_and_never_by_the_ingester ... ok
+test t09_mcp_supersede_discipline_and_cross_scope_refusal ... ok
+test t11_mcp_tool_list_has_no_erasure_shaped_tool ... ok
+test t14_mcp_restart_preserves_history_and_resolution ... ok
+
+test result: ok. 23 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 28.08s
+
+     Running unittests src/lib.rs (target/debug/deps/mneme_spine-faf1cb6ab450e4d5)
+
+running 11 tests
+test receipt::tests::reconcile_payload_roundtrip_in_chain ... ok
+test receipt::tests::tamper_and_wrong_key_rejected ... ok
+test receipt::tests::witness_head_mismatch_and_forged_witness_rejected ... ok
+test receipt::tests::wrap_verify_chain_roundtrip ... ok
+test receipt::tests::witness_roundtrip_and_tail_truncation_named ... ok
+test tests::assertion_requires_held_raw_citation ... ok
+test tests::historical_erasure_receipts_still_verify ... ok
+test tests::head_witness_detects_tail_truncation_on_open ... ok
+test tests::acceptance_round_trip_supersede_receipts ... ok
+test tests::double_supersede_refused_and_erasure_is_refused ... ok
+test tests::reconcile_flags_unreceipted_raw_refuses_citation_and_heals_on_ingest ... ok
+
+test result: ok. 11 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 3.00s
+
+     Running tests/m04b_enumeration.rs (target/debug/deps/m04b_enumeration-a4e95daf28278a6d)
+
+running 4 tests
+test enumeration_empty_spine ... ok
+test enumeration_scope_filter ... ok
+test enumeration_is_streaming_and_repeatable ... ok
+test enumeration_matches_graph_count_and_chain_order ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.84s
+
+     Running tests/workspace_guard.rs (target/debug/deps/workspace_guard-41fdb9da93498e96)
+
+running 2 tests
+test guard_detects_plants_and_ignores_reads ... ok
+test workspace_has_no_source_mutation_capability ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.20s
+
+     Running unittests src/lib.rs (target/debug/deps/mneme_verify-507fc0417715caaa)
+
+running 2 tests
+test model::tests::parses_verdict_objects ... ok
+test model::tests::broken_output_is_an_error_not_a_verdict ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/planted.rs (target/debug/deps/planted-456e3177c1484415)
+
+running 5 tests
+test contradicted_is_a_flag_never_a_fix ... ok
+test model_lane_proposes_on_the_residue_and_is_receipted_claimed ... ok
+test planted_cases_land_and_precision_is_clean ... ok
+test verification_chain_persists_and_fails_closed ... ok
+test verify_current_sweeps_the_standing_set ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 7.69s
+
+     Running unittests src/lib.rs (target/debug/deps/mneme_write-024193dba2313002)
+
+running 10 tests
+test eval::tests::identical_facts_match ... ok
+test eval::tests::unrelated_facts_do_not_match ... ok
+test model::tests::fabricated_quote_gets_an_unmatchable_span ... ok
+test model::tests::parses_facts_and_locates_quotes ... ok
+test splitter::tests::short_fragments_dropped ... ok
+test splitter::tests::newline_boundaries ... ok
+test splitter::tests::splits_and_keeps_first_person_facts ... ok
+test splitter::tests::questions_and_requests_dropped ... ok
+test splitter::tests::whole_text_fallback_when_nothing_first_person ... ok
+test model::tests::prose_around_json_is_tolerated_broken_json_is_not ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+
+     Running tests/extract_acceptance.rs (target/debug/deps/extract_acceptance-a226a77b4a00b568)
+
+running 11 tests
+test gate_denial_rejects_even_when_local_config_allows ... ok
+test directive_record_is_refused_whole ... ok
+test fabricated_spans_rejected_every_time ... ok
+test end_to_end_splitter_files_byte_exact_spans ... ok
+test out_of_scope_record_is_refused ... ok
+test rule_splitter_f1_on_seeded_set ... ok
+test model_lane_down_completes_on_rule_splitter_alone ... ok
+test model_lane_files_proposals_with_real_citations ... ok
+test replay_processes_nothing_twice ... ok
+test tool_source_enters_unknown_and_quarantined ... ok
+test whole_record_floor_and_non_utf8 ... ok
+
+test result: ok. 11 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 3.63s
+
+   Doc-tests comms_identity
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests comms_lane
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests comms_link
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests comms_receipt_bridge
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests comms_transport
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests mneme_backfill
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests mneme_bench
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests mneme_blocks
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests mneme_boot
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests mneme_boot_blocks
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests mneme_boot_manual
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests mneme_conflict
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests mneme_consolidate
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests mneme_filter
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests mneme_folders
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests mneme_gate
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests mneme_head
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests mneme_index
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests mneme_lessons
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests mneme_manual
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests mneme_mcp
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests mneme_observer
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests mneme_perspective
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests mneme_rail
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests mneme_raw
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests mneme_redteam
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests mneme_spine
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests mneme_verify
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests mneme_write
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

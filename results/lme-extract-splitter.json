@@ -1,0 +1,51 @@
+{
+  "dataset": "/home/hatch/workspace/city/memory-system/system_one/data/lme_e2e/lme_e2e.json",
+  "dataset_sha256": "7389ca446328738a9147193c589f07a400a393c45a4ce646d6c2fa2ddf48e555",
+  "errored_turns": 0,
+  "lane": "splitter",
+  "matcher": "mneme-write eval::score_cases token-Jaccard, greedy best-first one-to-one, micro-averaged",
+  "n_scenarios": 136,
+  "n_turns_scored": 1219,
+  "pin": null,
+  "served_models": {},
+  "subsets": {
+    "all": {
+      "f1": 0.9971975712283979,
+      "fn": 12,
+      "fp": 0,
+      "n_turns": 1219,
+      "precision": 1.0,
+      "recall": 0.9944108057755007,
+      "tp": 2135
+    },
+    "all_excluding_errored_turns": {
+      "f1": 0.9971975712283979,
+      "fn": 12,
+      "fp": 0,
+      "n_turns": 1219,
+      "precision": 1.0,
+      "recall": 0.9944108057755007,
+      "tp": 2135
+    },
+    "multi_fact_turns": {
+      "f1": 0.996044825313118,
+      "fn": 12,
+      "fp": 0,
+      "n_turns": 595,
+      "precision": 1.0,
+      "recall": 0.9921208141825345,
+      "tp": 1511
+    },
+    "single_fact_turns": {
+      "f1": 1.0,
+      "fn": 0,
+      "fp": 0,
+      "n_turns": 624,
+      "precision": 1.0,
+      "recall": 1.0,
+      "tp": 624
+    }
+  },
+  "substituted_calls": 0,
+  "threshold": 0.5
+}

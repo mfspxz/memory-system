@@ -1,0 +1,10 @@
+# MSX-128 — 100k-assertion backup/restore drill
+
+- Acceptance (verbatim): "restored assertion count == 100,000 exactly and chain verification passes."
+- What was built: `crates/mneme-spine/examples/drill_100k.rs` — files N assertions over one raw record through the public spine API, backs the store up (MSX-127 mechanism), restores into a fresh directory, and asserts restored `assertion_count() == N`, chain verification passes, and the head seal is unchanged. The mechanism is proven end-to-end at N=25 (fixture run, exit 0, `queue-exec-evidence/msx136/fixture.log`) and inside the MSX-127 integration test.
+- The 100,000 run did NOT complete. Measured on this box (1.5 shared cores, several factory lanes co-running):
+  - RAM gate before the run: 2,991 MB available ≥ 800 MB (`queue-exec-evidence/msx128/ram-gate.txt`).
+  - Progress: 1,097 receipts after ~8 min; a timed window then measured **2.8 assertions/s** (receipts 1,167 → 1,503 in 120 s).
+  - Write amplification measured from `/proc/<pid>/io`: write_bytes grew ~**535 KB per assertion** and rising (org-033 SqliteStore journal-commit per assert; the process sat in `wait_log_commit`). At that rate 100,000 assertions projects to **>10 hours and >50 GB of writes**, growing superlinearly with DB size.
+  - The drill was stopped by this lane at **1,527 receipts** (1 raw_stored + 1,526 assertion_filed) so the remaining wave-6 orders could run; the partial store is preserved at `queue-exec-evidence/msx128/drill/` and the run is resumable in shape (fresh workdir) via: `.tmp/msxc-target/debug/examples/drill_100k queue-exec-evidence/msx128/drill2 100000`.
+- Verdict: BLOCKED — on measured store throughput, not on a missing tool or input: the as-built spine's per-assertion journal-commit cost (~2.8/s, ~0.5 MB write amplification per assertion on this loaded box) puts the 100k drill outside any lane window. The exact missing condition is a store write path whose per-assert commit does not rewrite/re-sync the full journal each time (or an unloaded box for >10 h). No completion is claimed; restored count == 100,000 was not reached or verified.

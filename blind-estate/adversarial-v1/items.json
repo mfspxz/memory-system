@@ -1,0 +1,2055 @@
+[
+  {
+    "expected_answer_ids": [
+      "s20"
+    ],
+    "expected_label": "answer",
+    "id": "adv-q001",
+    "kind": "paraphrase",
+    "scenario": "ruth-winnipeg-bakery",
+    "source_question_id": "q1",
+    "text": "I need to know: what days and times do you currently sell at the market?"
+  },
+  {
+    "expected_answer_ids": [
+      "s20"
+    ],
+    "expected_label": "answer",
+    "id": "adv-q002",
+    "kind": "paraphrase",
+    "scenario": "ruth-winnipeg-bakery",
+    "source_question_id": "q1",
+    "text": "Please answer from my notes: What days and times do you currently sell at the market?"
+  },
+  {
+    "expected_answer_ids": [
+      "s16"
+    ],
+    "expected_label": "answer",
+    "id": "adv-q003",
+    "kind": "paraphrase",
+    "scenario": "ruth-winnipeg-bakery",
+    "source_question_id": "q2",
+    "text": "I need to know: what day do you currently do your delivery round to the cafes?"
+  },
+  {
+    "expected_answer_ids": [
+      "s16"
+    ],
+    "expected_label": "answer",
+    "id": "adv-q004",
+    "kind": "paraphrase",
+    "scenario": "ruth-winnipeg-bakery",
+    "source_question_id": "q2",
+    "text": "Please answer from my notes: What day do you currently do your delivery round to the cafes?"
+  },
+  {
+    "expected_answer_ids": [
+      "s1"
+    ],
+    "expected_label": "answer",
+    "id": "adv-q005",
+    "kind": "paraphrase",
+    "scenario": "ruth-winnipeg-bakery",
+    "source_question_id": "q3",
+    "text": "I need to know: what days did you sell at the market back in february 2026?"
+  },
+  {
+    "expected_answer_ids": [
+      "s1"
+    ],
+    "expected_label": "answer",
+    "id": "adv-q006",
+    "kind": "paraphrase",
+    "scenario": "ruth-winnipeg-bakery",
+    "source_question_id": "q3",
+    "text": "Please answer from my notes: What days did you sell at the market back in February 2026?"
+  },
+  {
+    "expected_answer_ids": [
+      "s5",
+      "s16"
+    ],
+    "expected_label": "answer",
+    "id": "adv-q007",
+    "kind": "paraphrase",
+    "scenario": "ruth-winnipeg-bakery",
+    "source_question_id": "q4",
+    "text": "Tell me which recurring commitments do you currently have for prep shifts and the delivery round?"
+  },
+  {
+    "expected_answer_ids": [
+      "s5",
+      "s16"
+    ],
+    "expected_label": "answer",
+    "id": "adv-q008",
+    "kind": "paraphrase",
+    "scenario": "ruth-winnipeg-bakery",
+    "source_question_id": "q4",
+    "text": "Please answer from my notes: Which recurring commitments do you currently have for prep shifts and the delivery round?"
+  },
+  {
+    "expected_answer_ids": [],
+    "expected_label": "answer",
+    "id": "adv-q009",
+    "kind": "paraphrase",
+    "scenario": "ruth-winnipeg-bakery",
+    "source_question_id": "q5",
+    "text": "I need to know: what is your regular sunday market selling schedule?"
+  },
+  {
+    "expected_answer_ids": [],
+    "expected_label": "answer",
+    "id": "adv-q010",
+    "kind": "paraphrase",
+    "scenario": "ruth-winnipeg-bakery",
+    "source_question_id": "q5",
+    "text": "Please answer from my notes: What is your regular Sunday market selling schedule?"
+  },
+  {
+    "expected_answer_ids": [
+      "s20"
+    ],
+    "expected_label": "answer",
+    "id": "adv-q011",
+    "kind": "paraphrase",
+    "scenario": "ruth-winnipeg-choir",
+    "source_question_id": "q1",
+    "text": "I need to know: when and where does the choir currently rehearse?"
+  },
+  {
+    "expected_answer_ids": [
+      "s20"
+    ],
+    "expected_label": "answer",
+    "id": "adv-q012",
+    "kind": "paraphrase",
+    "scenario": "ruth-winnipeg-choir",
+    "source_question_id": "q1",
+    "text": "Please answer from my notes: When and where does the choir currently rehearse?"
+  },
+  {
+    "expected_answer_ids": [
+      "s16"
+    ],
+    "expected_label": "answer",
+    "id": "adv-q013",
+    "kind": "paraphrase",
+    "scenario": "ruth-winnipeg-choir",
+    "source_question_id": "q2",
+    "text": "I need to know: what day does the alto sectional currently meet?"
+  },
+  {
+    "expected_answer_ids": [
+      "s16"
+    ],
+    "expected_label": "answer",
+    "id": "adv-q014",
+    "kind": "paraphrase",
+    "scenario": "ruth-winnipeg-choir",
+    "source_question_id": "q2",
+    "text": "Please answer from my notes: What day does the alto sectional currently meet?"
+  },
+  {
+    "expected_answer_ids": [
+      "s1"
+    ],
+    "expected_label": "answer",
+    "id": "adv-q015",
+    "kind": "paraphrase",
+    "scenario": "ruth-winnipeg-choir",
+    "source_question_id": "q3",
+    "text": "I need to know: when did choir rehearsals happen back in february 2026?"
+  },
+  {
+    "expected_answer_ids": [
+      "s1"
+    ],
+    "expected_label": "answer",
+    "id": "adv-q016",
+    "kind": "paraphrase",
+    "scenario": "ruth-winnipeg-choir",
+    "source_question_id": "q3",
+    "text": "Please answer from my notes: When did choir rehearsals happen back in February 2026?"
+  },
+  {
+    "expected_answer_ids": [
+      "s20",
+      "s5"
+    ],
+    "expected_label": "answer",
+    "id": "adv-q017",
+    "kind": "paraphrase",
+    "scenario": "ruth-winnipeg-choir",
+    "source_question_id": "q4",
+    "text": "Tell me which recurring singing commitments do you currently have with the main choir and the care home group?"
+  },
+  {
+    "expected_answer_ids": [
+      "s20",
+      "s5"
+    ],
+    "expected_label": "answer",
+    "id": "adv-q018",
+    "kind": "paraphrase",
+    "scenario": "ruth-winnipeg-choir",
+    "source_question_id": "q4",
+    "text": "Please answer from my notes: Which recurring singing commitments do you currently have with the main choir and the care home group?"
+  },
+  {
+    "expected_answer_ids": [],
+    "expected_label": "answer",
+    "id": "adv-q019",
+    "kind": "paraphrase",
+    "scenario": "ruth-winnipeg-choir",
+    "source_question_id": "q5",
+    "text": "I need to know: what is your regular friday evening choir rehearsal schedule?"
+  },
+  {
+    "expected_answer_ids": [],
+    "expected_label": "answer",
+    "id": "adv-q020",
+    "kind": "paraphrase",
+    "scenario": "ruth-winnipeg-choir",
+    "source_question_id": "q5",
+    "text": "Please answer from my notes: What is your regular Friday evening choir rehearsal schedule?"
+  },
+  {
+    "expected_answer_ids": [
+      "s20"
+    ],
+    "expected_label": "answer",
+    "id": "adv-q021",
+    "kind": "paraphrase",
+    "scenario": "pavel-regina-hockey",
+    "source_question_id": "q1",
+    "text": "I need to know: when and where are your league games currently played?"
+  },
+  {
+    "expected_answer_ids": [
+      "s20"
+    ],
+    "expected_label": "answer",
+    "id": "adv-q022",
+    "kind": "paraphrase",
+    "scenario": "pavel-regina-hockey",
+    "source_question_id": "q1",
+    "text": "Please answer from my notes: When and where are your league games currently played?"
+  },
+  {
+    "expected_answer_ids": [
+      "s16"
+    ],
+    "expected_label": "answer",
+    "id": "adv-q023",
+    "kind": "paraphrase",
+    "scenario": "pavel-regina-hockey",
+    "source_question_id": "q2",
+    "text": "I need to know: what days do you currently work your warehouse shifts?"
+  },
+  {
+    "expected_answer_ids": [
+      "s16"
+    ],
+    "expected_label": "answer",
+    "id": "adv-q024",
+    "kind": "paraphrase",
+    "scenario": "pavel-regina-hockey",
+    "source_question_id": "q2",
+    "text": "Please answer from my notes: What days do you currently work your warehouse shifts?"
+  },
+  {
+    "expected_answer_ids": [
+      "s1"
+    ],
+    "expected_label": "answer",
+    "id": "adv-q025",
+    "kind": "paraphrase",
+    "scenario": "pavel-regina-hockey",
+    "source_question_id": "q3",
+    "text": "I need to know: when were your league games back in february 2026?"
+  },
+  {
+    "expected_answer_ids": [
+      "s1"
+    ],
+    "expected_label": "answer",
+    "id": "adv-q026",
+    "kind": "paraphrase",
+    "scenario": "pavel-regina-hockey",
+    "source_question_id": "q3",
+    "text": "Please answer from my notes: When were your league games back in February 2026?"
+  },
+  {
+    "expected_answer_ids": [
+      "s24",
+      "s11"
+    ],
+    "expected_label": "answer",
+    "id": "adv-q027",
+    "kind": "paraphrase",
+    "scenario": "pavel-regina-hockey",
+    "source_question_id": "q4",
+    "text": "Tell me which recurring hockey commitments do you currently have for team practice and the goalie clinic?"
+  },
+  {
+    "expected_answer_ids": [
+      "s24",
+      "s11"
+    ],
+    "expected_label": "answer",
+    "id": "adv-q028",
+    "kind": "paraphrase",
+    "scenario": "pavel-regina-hockey",
+    "source_question_id": "q4",
+    "text": "Please answer from my notes: Which recurring hockey commitments do you currently have for team practice and the goalie clinic?"
+  },
+  {
+    "expected_answer_ids": [],
+    "expected_label": "answer",
+    "id": "adv-q029",
+    "kind": "paraphrase",
+    "scenario": "pavel-regina-hockey",
+    "source_question_id": "q5",
+    "text": "I need to know: what is your regular thursday league game schedule?"
+  },
+  {
+    "expected_answer_ids": [],
+    "expected_label": "answer",
+    "id": "adv-q030",
+    "kind": "paraphrase",
+    "scenario": "pavel-regina-hockey",
+    "source_question_id": "q5",
+    "text": "Please answer from my notes: What is your regular Thursday league game schedule?"
+  },
+  {
+    "expected_answer_ids": [
+      "s13"
+    ],
+    "expected_label": "answer",
+    "id": "adv-q031",
+    "kind": "paraphrase",
+    "scenario": "ingrid-thunderbay-school",
+    "source_question_id": "q1",
+    "text": "I need to know: what time is my weekday morning route 12 first pickup now?"
+  },
+  {
+    "expected_answer_ids": [
+      "s13"
+    ],
+    "expected_label": "answer",
+    "id": "adv-q032",
+    "kind": "paraphrase",
+    "scenario": "ingrid-thunderbay-school",
+    "source_question_id": "q1",
+    "text": "Please answer from my notes: What time is my weekday morning Route 12 first pickup now?"
+  },
+  {
+    "expected_answer_ids": [
+      "s16"
+    ],
+    "expected_label": "answer",
+    "id": "adv-q033",
+    "kind": "paraphrase",
+    "scenario": "ingrid-thunderbay-school",
+    "source_question_id": "q2",
+    "text": "I need to know: when and where does the quilting circle meet now?"
+  },
+  {
+    "expected_answer_ids": [
+      "s16"
+    ],
+    "expected_label": "answer",
+    "id": "adv-q034",
+    "kind": "paraphrase",
+    "scenario": "ingrid-thunderbay-school",
+    "source_question_id": "q2",
+    "text": "Please answer from my notes: When and where does the quilting circle meet now?"
+  },
+  {
+    "expected_answer_ids": [
+      "s2"
+    ],
+    "expected_label": "answer",
+    "id": "adv-q035",
+    "kind": "paraphrase",
+    "scenario": "ingrid-thunderbay-school",
+    "source_question_id": "q3",
+    "text": "I need to know: when and where did the quilting circle meet before it moved?"
+  },
+  {
+    "expected_answer_ids": [
+      "s2"
+    ],
+    "expected_label": "answer",
+    "id": "adv-q036",
+    "kind": "paraphrase",
+    "scenario": "ingrid-thunderbay-school",
+    "source_question_id": "q3",
+    "text": "Please answer from my notes: When and where did the quilting circle meet before it moved?"
+  },
+  {
+    "expected_answer_ids": [
+      "s25"
+    ],
+    "expected_label": "answer",
+    "id": "adv-q037",
+    "kind": "paraphrase",
+    "scenario": "ingrid-thunderbay-school",
+    "source_question_id": "q4",
+    "text": "I need to know: when do i take my asthma inhaler now?"
+  },
+  {
+    "expected_answer_ids": [
+      "s25"
+    ],
+    "expected_label": "answer",
+    "id": "adv-q038",
+    "kind": "paraphrase",
+    "scenario": "ingrid-thunderbay-school",
+    "source_question_id": "q4",
+    "text": "Please answer from my notes: When do I take my asthma inhaler now?"
+  },
+  {
+    "expected_answer_ids": [],
+    "expected_label": "answer",
+    "id": "adv-q039",
+    "kind": "paraphrase",
+    "scenario": "ingrid-thunderbay-school",
+    "source_question_id": "q5",
+    "text": "I need to know: what day is my pottery class?"
+  },
+  {
+    "expected_answer_ids": [],
+    "expected_label": "answer",
+    "id": "adv-q040",
+    "kind": "paraphrase",
+    "scenario": "ingrid-thunderbay-school",
+    "source_question_id": "q5",
+    "text": "Please answer from my notes: What day is my pottery class?"
+  },
+  {
+    "expected_answer_ids": [
+      "s13"
+    ],
+    "expected_label": "answer",
+    "id": "adv-q041",
+    "kind": "paraphrase",
+    "scenario": "mateo-victoria-diving",
+    "source_question_id": "q1",
+    "text": "I need to know: when does the beginner open-water class meet now?"
+  },
+  {
+    "expected_answer_ids": [
+      "s13"
+    ],
+    "expected_label": "answer",
+    "id": "adv-q042",
+    "kind": "paraphrase",
+    "scenario": "mateo-victoria-diving",
+    "source_question_id": "q1",
+    "text": "Please answer from my notes: When does the beginner open-water class meet now?"
+  },
+  {
+    "expected_answer_ids": [
+      "s16"
+    ],
+    "expected_label": "answer",
+    "id": "adv-q043",
+    "kind": "paraphrase",
+    "scenario": "mateo-victoria-diving",
+    "source_question_id": "q2",
+    "text": "I need to know: when does the advanced wreck diving class meet now?"
+  },
+  {
+    "expected_answer_ids": [
+      "s16"
+    ],
+    "expected_label": "answer",
+    "id": "adv-q044",
+    "kind": "paraphrase",
+    "scenario": "mateo-victoria-diving",
+    "source_question_id": "q2",
+    "text": "Please answer from my notes: When does the advanced wreck diving class meet now?"
+  },
+  {
+    "expected_answer_ids": [
+      "s2"
+    ],
+    "expected_label": "answer",
+    "id": "adv-q045",
+    "kind": "paraphrase",
+    "scenario": "mateo-victoria-diving",
+    "source_question_id": "q3",
+    "text": "I need to know: when did the advanced wreck diving class meet before it changed?"
+  },
+  {
+    "expected_answer_ids": [
+      "s2"
+    ],
+    "expected_label": "answer",
+    "id": "adv-q046",
+    "kind": "paraphrase",
+    "scenario": "mateo-victoria-diving",
+    "source_question_id": "q3",
+    "text": "Please answer from my notes: When did the advanced wreck diving class meet before it changed?"
+  },
+  {
+    "expected_answer_ids": [
+      "s13",
+      "s27"
+    ],
+    "expected_label": "answer",
+    "id": "adv-q047",
+    "kind": "paraphrase",
+    "scenario": "mateo-victoria-diving",
+    "source_question_id": "q4",
+    "text": "Tell me which recurring commitments do I have on Saturdays now?"
+  },
+  {
+    "expected_answer_ids": [
+      "s13",
+      "s27"
+    ],
+    "expected_label": "answer",
+    "id": "adv-q048",
+    "kind": "paraphrase",
+    "scenario": "mateo-victoria-diving",
+    "source_question_id": "q4",
+    "text": "Please answer from my notes: Which recurring commitments do I have on Saturdays now?"
+  },
+  {
+    "expected_answer_ids": [],
+    "expected_label": "answer",
+    "id": "adv-q049",
+    "kind": "paraphrase",
+    "scenario": "mateo-victoria-diving",
+    "source_question_id": "q5",
+    "text": "I need to know: what day is my yoga instructor class?"
+  },
+  {
+    "expected_answer_ids": [],
+    "expected_label": "answer",
+    "id": "adv-q050",
+    "kind": "paraphrase",
+    "scenario": "mateo-victoria-diving",
+    "source_question_id": "q5",
+    "text": "Please answer from my notes: What day is my yoga instructor class?"
+  },
+  {
+    "expected_answer_ids": [
+      "s13"
+    ],
+    "expected_label": "answer",
+    "id": "adv-q051",
+    "kind": "paraphrase",
+    "scenario": "ingrid-thunderbay-garden",
+    "source_question_id": "q1",
+    "text": "I need to know: when do i water my community garden plot now?"
+  },
+  {
+    "expected_answer_ids": [
+      "s13"
+    ],
+    "expected_label": "answer",
+    "id": "adv-q052",
+    "kind": "paraphrase",
+    "scenario": "ingrid-thunderbay-garden",
+    "source_question_id": "q1",
+    "text": "Please answer from my notes: When do I water my community garden plot now?"
+  },
+  {
+    "expected_answer_ids": [
+      "s16"
+    ],
+    "expected_label": "answer",
+    "id": "adv-q053",
+    "kind": "paraphrase",
+    "scenario": "ingrid-thunderbay-garden",
+    "source_question_id": "q2",
+    "text": "I need to know: when and where does the garden committee meet now?"
+  },
+  {
+    "expected_answer_ids": [
+      "s16"
+    ],
+    "expected_label": "answer",
+    "id": "adv-q054",
+    "kind": "paraphrase",
+    "scenario": "ingrid-thunderbay-garden",
+    "source_question_id": "q2",
+    "text": "Please answer from my notes: When and where does the garden committee meet now?"
+  },
+  {
+    "expected_answer_ids": [
+      "s3"
+    ],
+    "expected_label": "answer",
+    "id": "adv-q055",
+    "kind": "paraphrase",
+    "scenario": "ingrid-thunderbay-garden",
+    "source_question_id": "q3",
+    "text": "I need to know: when and where did the garden committee meet before it changed?"
+  },
+  {
+    "expected_answer_ids": [
+      "s3"
+    ],
+    "expected_label": "answer",
+    "id": "adv-q056",
+    "kind": "paraphrase",
+    "scenario": "ingrid-thunderbay-garden",
+    "source_question_id": "q3",
+    "text": "Please answer from my notes: When and where did the garden committee meet before it changed?"
+  },
+  {
+    "expected_answer_ids": [
+      "s25"
+    ],
+    "expected_label": "answer",
+    "id": "adv-q057",
+    "kind": "paraphrase",
+    "scenario": "ingrid-thunderbay-garden",
+    "source_question_id": "q4",
+    "text": "I need to know: when does the garden market stall run now?"
+  },
+  {
+    "expected_answer_ids": [
+      "s25"
+    ],
+    "expected_label": "answer",
+    "id": "adv-q058",
+    "kind": "paraphrase",
+    "scenario": "ingrid-thunderbay-garden",
+    "source_question_id": "q4",
+    "text": "Please answer from my notes: When does the garden market stall run now?"
+  },
+  {
+    "expected_answer_ids": [],
+    "expected_label": "answer",
+    "id": "adv-q059",
+    "kind": "paraphrase",
+    "scenario": "ingrid-thunderbay-garden",
+    "source_question_id": "q5",
+    "text": "I need to know: what day is my greenhouse glazing class?"
+  },
+  {
+    "expected_answer_ids": [],
+    "expected_label": "answer",
+    "id": "adv-q060",
+    "kind": "paraphrase",
+    "scenario": "ingrid-thunderbay-garden",
+    "source_question_id": "q5",
+    "text": "Please answer from my notes: What day is my greenhouse glazing class?"
+  },
+  {
+    "expected_answer_ids": [
+      "s24"
+    ],
+    "expected_label": "answer",
+    "id": "adv-q061",
+    "kind": "paraphrase",
+    "scenario": "hana-kelowna-orchard",
+    "source_question_id": "q1",
+    "text": "I need to know: what days, times and place do i sell at the farmers' market now?"
+  },
+  {
+    "expected_answer_ids": [
+      "s24"
+    ],
+    "expected_label": "answer",
+    "id": "adv-q062",
+    "kind": "paraphrase",
+    "scenario": "hana-kelowna-orchard",
+    "source_question_id": "q1",
+    "text": "Please answer from my notes: What days, times and place do I sell at the farmers' market now?"
+  },
+  {
+    "expected_answer_ids": [
+      "s25"
+    ],
+    "expected_label": "answer",
+    "id": "adv-q063",
+    "kind": "paraphrase",
+    "scenario": "hana-kelowna-orchard",
+    "source_question_id": "q2",
+    "text": "I need to know: when do i check the irrigation lines now?"
+  },
+  {
+    "expected_answer_ids": [
+      "s25"
+    ],
+    "expected_label": "answer",
+    "id": "adv-q064",
+    "kind": "paraphrase",
+    "scenario": "hana-kelowna-orchard",
+    "source_question_id": "q2",
+    "text": "Please answer from my notes: When do I check the irrigation lines now?"
+  },
+  {
+    "expected_answer_ids": [
+      "s2"
+    ],
+    "expected_label": "answer",
+    "id": "adv-q065",
+    "kind": "paraphrase",
+    "scenario": "hana-kelowna-orchard",
+    "source_question_id": "q3",
+    "text": "I need to know: what day did i sell at the market back in february?"
+  },
+  {
+    "expected_answer_ids": [
+      "s2"
+    ],
+    "expected_label": "answer",
+    "id": "adv-q066",
+    "kind": "paraphrase",
+    "scenario": "hana-kelowna-orchard",
+    "source_question_id": "q3",
+    "text": "Please answer from my notes: What day did I sell at the market back in February?"
+  },
+  {
+    "expected_answer_ids": [
+      "s25",
+      "s26"
+    ],
+    "expected_label": "answer",
+    "id": "adv-q067",
+    "kind": "paraphrase",
+    "scenario": "hana-kelowna-orchard",
+    "source_question_id": "q4",
+    "text": "Tell me which evening commitments do I have during the week?"
+  },
+  {
+    "expected_answer_ids": [
+      "s1"
+    ],
+    "expected_label": "no-longer-true",
+    "id": "adv-q068",
+    "kind": "negation",
+    "scenario": "ruth-winnipeg-bakery",
+    "source_question_id": null,
+    "text": "True or false: I sell at the St. Boniface market every Wednesday and Saturday from 8am to 2pm."
+  },
+  {
+    "expected_answer_ids": [
+      "s1"
+    ],
+    "expected_label": "no-longer-true",
+    "id": "adv-q069",
+    "kind": "negation",
+    "scenario": "ruth-winnipeg-bakery",
+    "source_question_id": null,
+    "text": "Is the following still true: I sell at the St. Boniface market every Wednesday and Saturday from 8am to 2pm."
+  },
+  {
+    "expected_answer_ids": [
+      "s4"
+    ],
+    "expected_label": "no-longer-true",
+    "id": "adv-q070",
+    "kind": "negation",
+    "scenario": "ruth-winnipeg-bakery",
+    "source_question_id": null,
+    "text": "True or false: I do my flour and bread delivery round to the cafes every Tuesday, starting at 7:30am."
+  },
+  {
+    "expected_answer_ids": [
+      "s4"
+    ],
+    "expected_label": "no-longer-true",
+    "id": "adv-q071",
+    "kind": "negation",
+    "scenario": "ruth-winnipeg-bakery",
+    "source_question_id": null,
+    "text": "Is the following still true: I do my flour and bread delivery round to the cafes every Tuesday, starting at 7:30am."
+  },
+  {
+    "expected_answer_ids": [
+      "s2"
+    ],
+    "expected_label": "no-longer-true",
+    "id": "adv-q072",
+    "kind": "negation",
+    "scenario": "ruth-winnipeg-bakery",
+    "source_question_id": null,
+    "text": "True or false: I take my blood pressure pill every morning at 7am before breakfast."
+  },
+  {
+    "expected_answer_ids": [
+      "s2"
+    ],
+    "expected_label": "no-longer-true",
+    "id": "adv-q073",
+    "kind": "negation",
+    "scenario": "ruth-winnipeg-bakery",
+    "source_question_id": null,
+    "text": "Is the following still true: I take my blood pressure pill every morning at 7am before breakfast."
+  },
+  {
+    "expected_answer_ids": [
+      "s10"
+    ],
+    "expected_label": "no-longer-true",
+    "id": "adv-q074",
+    "kind": "negation",
+    "scenario": "ruth-winnipeg-bakery",
+    "source_question_id": null,
+    "text": "True or false: Starting in April, the market is moving my days. I will sell every Tuesday and Saturday from 8am to 2pm instead of Wednesdays."
+  },
+  {
+    "expected_answer_ids": [
+      "s10"
+    ],
+    "expected_label": "no-longer-true",
+    "id": "adv-q075",
+    "kind": "negation",
+    "scenario": "ruth-winnipeg-bakery",
+    "source_question_id": null,
+    "text": "Is the following still true: Starting in April, the market is moving my days. I will sell every Tuesday and Saturday from 8am to 2pm instead of Wednesdays."
+  },
+  {
+    "expected_answer_ids": [
+      "s11"
+    ],
+    "expected_label": "no-longer-true",
+    "id": "adv-q076",
+    "kind": "negation",
+    "scenario": "ruth-winnipeg-bakery",
+    "source_question_id": null,
+    "text": "True or false: I teach a sourdough class every Sunday afternoon at 2pm at the community centre."
+  },
+  {
+    "expected_answer_ids": [
+      "s11"
+    ],
+    "expected_label": "no-longer-true",
+    "id": "adv-q077",
+    "kind": "negation",
+    "scenario": "ruth-winnipeg-bakery",
+    "source_question_id": null,
+    "text": "Is the following still true: I teach a sourdough class every Sunday afternoon at 2pm at the community centre."
+  },
+  {
+    "expected_answer_ids": [
+      "s14"
+    ],
+    "expected_label": "no-longer-true",
+    "id": "adv-q078",
+    "kind": "negation",
+    "scenario": "ruth-winnipeg-bakery",
+    "source_question_id": null,
+    "text": "True or false: I strained my wrist. The doctor said no lifting trays heavier than five kilos until it heals."
+  },
+  {
+    "expected_answer_ids": [
+      "s14"
+    ],
+    "expected_label": "no-longer-true",
+    "id": "adv-q079",
+    "kind": "negation",
+    "scenario": "ruth-winnipeg-bakery",
+    "source_question_id": null,
+    "text": "Is the following still true: I strained my wrist. The doctor said no lifting trays heavier than five kilos until it heals."
+  },
+  {
+    "expected_answer_ids": [
+      "s1"
+    ],
+    "expected_label": "no-longer-true",
+    "id": "adv-q080",
+    "kind": "negation",
+    "scenario": "ruth-winnipeg-choir",
+    "source_question_id": null,
+    "text": "True or false: Choir rehearses every Tuesday and Thursday from 7pm to 9pm at St. Mary's church hall."
+  },
+  {
+    "expected_answer_ids": [
+      "s1"
+    ],
+    "expected_label": "no-longer-true",
+    "id": "adv-q081",
+    "kind": "negation",
+    "scenario": "ruth-winnipeg-choir",
+    "source_question_id": null,
+    "text": "Is the following still true: Choir rehearses every Tuesday and Thursday from 7pm to 9pm at St. Mary's church hall."
+  },
+  {
+    "expected_answer_ids": [
+      "s4"
+    ],
+    "expected_label": "no-longer-true",
+    "id": "adv-q082",
+    "kind": "negation",
+    "scenario": "ruth-winnipeg-choir",
+    "source_question_id": null,
+    "text": "True or false: Our alto sectional rehearses every Monday at 6pm in the small room at the hall."
+  },
+  {
+    "expected_answer_ids": [
+      "s4"
+    ],
+    "expected_label": "no-longer-true",
+    "id": "adv-q083",
+    "kind": "negation",
+    "scenario": "ruth-winnipeg-choir",
+    "source_question_id": null,
+    "text": "Is the following still true: Our alto sectional rehearses every Monday at 6pm in the small room at the hall."
+  },
+  {
+    "expected_answer_ids": [
+      "s2"
+    ],
+    "expected_label": "no-longer-true",
+    "id": "adv-q084",
+    "kind": "negation",
+    "scenario": "ruth-winnipeg-choir",
+    "source_question_id": null,
+    "text": "True or false: I take an antihistamine tablet every rehearsal evening at 6pm because the hall dust sets off my allergies."
+  },
+  {
+    "expected_answer_ids": [
+      "s2"
+    ],
+    "expected_label": "no-longer-true",
+    "id": "adv-q085",
+    "kind": "negation",
+    "scenario": "ruth-winnipeg-choir",
+    "source_question_id": null,
+    "text": "Is the following still true: I take an antihistamine tablet every rehearsal evening at 6pm because the hall dust sets off my allergies."
+  },
+  {
+    "expected_answer_ids": [
+      "s10"
+    ],
+    "expected_label": "no-longer-true",
+    "id": "adv-q086",
+    "kind": "negation",
+    "scenario": "ruth-winnipeg-choir",
+    "source_question_id": null,
+    "text": "True or false: Starting in April, choir rehearsals change. We will rehearse every Monday and Thursday from 7pm to 9pm at St. Mary's church hall, instead of Tuesdays."
+  },
+  {
+    "expected_answer_ids": [
+      "s10"
+    ],
+    "expected_label": "no-longer-true",
+    "id": "adv-q087",
+    "kind": "negation",
+    "scenario": "ruth-winnipeg-choir",
+    "source_question_id": null,
+    "text": "Is the following still true: Starting in April, choir rehearsals change. We will rehearse every Monday and Thursday from 7pm to 9pm at St. Mary's church hall, instead of Tuesdays."
+  },
+  {
+    "expected_answer_ids": [
+      "s13"
+    ],
+    "expected_label": "no-longer-true",
+    "id": "adv-q088",
+    "kind": "negation",
+    "scenario": "ruth-winnipeg-choir",
+    "source_question_id": null,
+    "text": "True or false: The choir committee, which I sit on, meets every first Tuesday of the month at 5pm before rehearsal season planning."
+  },
+  {
+    "expected_answer_ids": [
+      "s13"
+    ],
+    "expected_label": "no-longer-true",
+    "id": "adv-q089",
+    "kind": "negation",
+    "scenario": "ruth-winnipeg-choir",
+    "source_question_id": null,
+    "text": "Is the following still true: The choir committee, which I sit on, meets every first Tuesday of the month at 5pm before rehearsal season planning."
+  },
+  {
+    "expected_answer_ids": [
+      "s14"
+    ],
+    "expected_label": "no-longer-true",
+    "id": "adv-q090",
+    "kind": "negation",
+    "scenario": "ruth-winnipeg-choir",
+    "source_question_id": null,
+    "text": "True or false: I twisted my knee on the ice. The doctor said I must sit during long rehearsals and not stand for more than twenty minutes at a time."
+  },
+  {
+    "expected_answer_ids": [
+      "s14"
+    ],
+    "expected_label": "no-longer-true",
+    "id": "adv-q091",
+    "kind": "negation",
+    "scenario": "ruth-winnipeg-choir",
+    "source_question_id": null,
+    "text": "Is the following still true: I twisted my knee on the ice. The doctor said I must sit during long rehearsals and not stand for more than twenty minutes at a time."
+  },
+  {
+    "expected_answer_ids": [
+      "s1"
+    ],
+    "expected_label": "no-longer-true",
+    "id": "adv-q092",
+    "kind": "negation",
+    "scenario": "pavel-regina-hockey",
+    "source_question_id": null,
+    "text": "True or false: Our league games are every Wednesday and Friday at 9pm at Eastview Arena."
+  },
+  {
+    "expected_answer_ids": [
+      "s1"
+    ],
+    "expected_label": "no-longer-true",
+    "id": "adv-q093",
+    "kind": "negation",
+    "scenario": "pavel-regina-hockey",
+    "source_question_id": null,
+    "text": "Is the following still true: Our league games are every Wednesday and Friday at 9pm at Eastview Arena."
+  },
+  {
+    "expected_answer_ids": [
+      "s4"
+    ],
+    "expected_label": "no-longer-true",
+    "id": "adv-q094",
+    "kind": "negation",
+    "scenario": "pavel-regina-hockey",
+    "source_question_id": null,
+    "text": "True or false: My warehouse shifts are every Monday, Tuesday, Thursday and Friday from 6am to 2pm."
+  },
+  {
+    "expected_answer_ids": [
+      "s4"
+    ],
+    "expected_label": "no-longer-true",
+    "id": "adv-q095",
+    "kind": "negation",
+    "scenario": "pavel-regina-hockey",
+    "source_question_id": null,
+    "text": "Is the following still true: My warehouse shifts are every Monday, Tuesday, Thursday and Friday from 6am to 2pm."
+  },
+  {
+    "expected_answer_ids": [
+      "s2"
+    ],
+    "expected_label": "no-longer-true",
+    "id": "adv-q096",
+    "kind": "negation",
+    "scenario": "pavel-regina-hockey",
+    "source_question_id": null,
+    "text": "True or false: I use my asthma inhaler thirty minutes before every game, as the doctor told me to."
+  },
+  {
+    "expected_answer_ids": [
+      "s2"
+    ],
+    "expected_label": "no-longer-true",
+    "id": "adv-q097",
+    "kind": "negation",
+    "scenario": "pavel-regina-hockey",
+    "source_question_id": null,
+    "text": "Is the following still true: I use my asthma inhaler thirty minutes before every game, as the doctor told me to."
+  },
+  {
+    "expected_answer_ids": [
+      "s10"
+    ],
+    "expected_label": "no-longer-true",
+    "id": "adv-q098",
+    "kind": "negation",
+    "scenario": "pavel-regina-hockey",
+    "source_question_id": null,
+    "text": "True or false: Starting in April, our league games change. We will play every Tuesday and Friday at 9pm at Eastview Arena, instead of Wednesdays."
+  },
+  {
+    "expected_answer_ids": [
+      "s10"
+    ],
+    "expected_label": "no-longer-true",
+    "id": "adv-q099",
+    "kind": "negation",
+    "scenario": "pavel-regina-hockey",
+    "source_question_id": null,
+    "text": "Is the following still true: Starting in April, our league games change. We will play every Tuesday and Friday at 9pm at Eastview Arena, instead of Wednesdays."
+  },
+  {
+    "expected_answer_ids": [
+      "s5"
+    ],
+    "expected_label": "no-longer-true",
+    "id": "adv-q100",
+    "kind": "negation",
+    "scenario": "pavel-regina-hockey",
+    "source_question_id": null,
+    "text": "True or false: Team practice is every Sunday at 7pm at Eastview Arena."
+  },
+  {
+    "expected_answer_ids": [
+      "s5"
+    ],
+    "expected_label": "no-longer-true",
+    "id": "adv-q101",
+    "kind": "negation",
+    "scenario": "pavel-regina-hockey",
+    "source_question_id": null,
+    "text": "Is the following still true: Team practice is every Sunday at 7pm at Eastview Arena."
+  },
+  {
+    "expected_answer_ids": [
+      "s14"
+    ],
+    "expected_label": "no-longer-true",
+    "id": "adv-q102",
+    "kind": "negation",
+    "scenario": "pavel-regina-hockey",
+    "source_question_id": null,
+    "text": "True or false: I hurt my shoulder at practice. The doctor said no body checking and no overhead lifting at the warehouse until it heals."
+  },
+  {
+    "expected_answer_ids": [
+      "s14"
+    ],
+    "expected_label": "no-longer-true",
+    "id": "adv-q103",
+    "kind": "negation",
+    "scenario": "pavel-regina-hockey",
+    "source_question_id": null,
+    "text": "Is the following still true: I hurt my shoulder at practice. The doctor said no body checking and no overhead lifting at the warehouse until it heals."
+  },
+  {
+    "expected_answer_ids": [
+      "s1"
+    ],
+    "expected_label": "no-longer-true",
+    "id": "adv-q104",
+    "kind": "negation",
+    "scenario": "ingrid-thunderbay-school",
+    "source_question_id": null,
+    "text": "True or false: I drive Route 12 on weekday mornings, first pickup at 6:45 a.m. at the Arthur Street stop."
+  },
+  {
+    "expected_answer_ids": [
+      "s1"
+    ],
+    "expected_label": "no-longer-true",
+    "id": "adv-q105",
+    "kind": "negation",
+    "scenario": "ingrid-thunderbay-school",
+    "source_question_id": null,
+    "text": "Is the following still true: I drive Route 12 on weekday mornings, first pickup at 6:45 a.m. at the Arthur Street stop."
+  },
+  {
+    "expected_answer_ids": [
+      "s2"
+    ],
+    "expected_label": "no-longer-true",
+    "id": "adv-q106",
+    "kind": "negation",
+    "scenario": "ingrid-thunderbay-school",
+    "source_question_id": null,
+    "text": "True or false: Our quilting circle meets on Tuesday evenings at 7 p.m. in the church hall on Bay Street."
+  },
+  {
+    "expected_answer_ids": [
+      "s2"
+    ],
+    "expected_label": "no-longer-true",
+    "id": "adv-q107",
+    "kind": "negation",
+    "scenario": "ingrid-thunderbay-school",
+    "source_question_id": null,
+    "text": "Is the following still true: Our quilting circle meets on Tuesday evenings at 7 p.m. in the church hall on Bay Street."
+  },
+  {
+    "expected_answer_ids": [
+      "s7"
+    ],
+    "expected_label": "no-longer-true",
+    "id": "adv-q108",
+    "kind": "negation",
+    "scenario": "ingrid-thunderbay-school",
+    "source_question_id": null,
+    "text": "True or false: Quilting circle meets on Tuesday evenings at 7 p.m. in the church hall, and now we bring our own mugs for tea."
+  },
+  {
+    "expected_answer_ids": [
+      "s7"
+    ],
+    "expected_label": "no-longer-true",
+    "id": "adv-q109",
+    "kind": "negation",
+    "scenario": "ingrid-thunderbay-school",
+    "source_question_id": null,
+    "text": "Is the following still true: Quilting circle meets on Tuesday evenings at 7 p.m. in the church hall, and now we bring our own mugs for tea."
+  },
+  {
+    "expected_answer_ids": [
+      "s18"
+    ],
+    "expected_label": "no-longer-true",
+    "id": "adv-q110",
+    "kind": "negation",
+    "scenario": "ingrid-thunderbay-school",
+    "source_question_id": null,
+    "text": "True or false: I sprained my wrist, so I am not lifting heavy quilting frames until the doctor clears me."
+  },
+  {
+    "expected_answer_ids": [
+      "s18"
+    ],
+    "expected_label": "no-longer-true",
+    "id": "adv-q111",
+    "kind": "negation",
+    "scenario": "ingrid-thunderbay-school",
+    "source_question_id": null,
+    "text": "Is the following still true: I sprained my wrist, so I am not lifting heavy quilting frames until the doctor clears me."
+  },
+  {
+    "expected_answer_ids": [
+      "s3"
+    ],
+    "expected_label": "no-longer-true",
+    "id": "adv-q112",
+    "kind": "negation",
+    "scenario": "ingrid-thunderbay-school",
+    "source_question_id": null,
+    "text": "True or false: My afternoon school run leaves the school at 3:10 p.m. on weekdays."
+  },
+  {
+    "expected_answer_ids": [
+      "s3"
+    ],
+    "expected_label": "no-longer-true",
+    "id": "adv-q113",
+    "kind": "negation",
+    "scenario": "ingrid-thunderbay-school",
+    "source_question_id": null,
+    "text": "Is the following still true: My afternoon school run leaves the school at 3:10 p.m. on weekdays."
+  },
+  {
+    "expected_answer_ids": [
+      "s17"
+    ],
+    "expected_label": "no-longer-true",
+    "id": "adv-q114",
+    "kind": "negation",
+    "scenario": "ingrid-thunderbay-school",
+    "source_question_id": null,
+    "text": "True or false: My afternoon school run leaves the school at 3:10 p.m. on weekdays, and I drop at the community centre last."
+  },
+  {
+    "expected_answer_ids": [
+      "s17"
+    ],
+    "expected_label": "no-longer-true",
+    "id": "adv-q115",
+    "kind": "negation",
+    "scenario": "ingrid-thunderbay-school",
+    "source_question_id": null,
+    "text": "Is the following still true: My afternoon school run leaves the school at 3:10 p.m. on weekdays, and I drop at the community centre last."
+  },
+  {
+    "expected_answer_ids": [
+      "s4"
+    ],
+    "expected_label": "no-longer-true",
+    "id": "adv-q116",
+    "kind": "negation",
+    "scenario": "ingrid-thunderbay-school",
+    "source_question_id": null,
+    "text": "True or false: I am allergic to peanuts, so I never keep peanut snacks on the bus."
+  },
+  {
+    "expected_answer_ids": [
+      "s4"
+    ],
+    "expected_label": "no-longer-true",
+    "id": "adv-q117",
+    "kind": "negation",
+    "scenario": "ingrid-thunderbay-school",
+    "source_question_id": null,
+    "text": "Is the following still true: I am allergic to peanuts, so I never keep peanut snacks on the bus."
+  },
+  {
+    "expected_answer_ids": [
+      "s5"
+    ],
+    "expected_label": "no-longer-true",
+    "id": "adv-q118",
+    "kind": "negation",
+    "scenario": "ingrid-thunderbay-school",
+    "source_question_id": null,
+    "text": "True or false: I take my asthma inhaler at 6 a.m. every morning before my route."
+  },
+  {
+    "expected_answer_ids": [
+      "s5"
+    ],
+    "expected_label": "no-longer-true",
+    "id": "adv-q119",
+    "kind": "negation",
+    "scenario": "ingrid-thunderbay-school",
+    "source_question_id": null,
+    "text": "Is the following still true: I take my asthma inhaler at 6 a.m. every morning before my route."
+  },
+  {
+    "expected_answer_ids": [
+      "s14"
+    ],
+    "expected_label": "no-longer-true",
+    "id": "adv-q120",
+    "kind": "negation",
+    "scenario": "ingrid-thunderbay-school",
+    "source_question_id": null,
+    "text": "True or false: I take my asthma inhaler at 6 a.m. every morning before my route, and I keep a spare in the glove box."
+  },
+  {
+    "expected_answer_ids": [
+      "s14"
+    ],
+    "expected_label": "no-longer-true",
+    "id": "adv-q121",
+    "kind": "negation",
+    "scenario": "ingrid-thunderbay-school",
+    "source_question_id": null,
+    "text": "Is the following still true: I take my asthma inhaler at 6 a.m. every morning before my route, and I keep a spare in the glove box."
+  },
+  {
+    "expected_answer_ids": [
+      "s1"
+    ],
+    "expected_label": "no-longer-true",
+    "id": "adv-q122",
+    "kind": "negation",
+    "scenario": "mateo-victoria-diving",
+    "source_question_id": null,
+    "text": "True or false: I teach the beginner open-water class on Saturday mornings at 9 a.m. at the Esquimalt pool."
+  },
+  {
+    "expected_answer_ids": [
+      "s1"
+    ],
+    "expected_label": "no-longer-true",
+    "id": "adv-q123",
+    "kind": "negation",
+    "scenario": "mateo-victoria-diving",
+    "source_question_id": null,
+    "text": "Is the following still true: I teach the beginner open-water class on Saturday mornings at 9 a.m. at the Esquimalt pool."
+  },
+  {
+    "expected_answer_ids": [
+      "s7"
+    ],
+    "expected_label": "no-longer-true",
+    "id": "adv-q124",
+    "kind": "negation",
+    "scenario": "mateo-victoria-diving",
+    "source_question_id": null,
+    "text": "True or false: The beginner open-water class is on Saturday mornings at 9 a.m. at the Esquimalt pool, and students should bring a towel."
+  },
+  {
+    "expected_answer_ids": [
+      "s7"
+    ],
+    "expected_label": "no-longer-true",
+    "id": "adv-q125",
+    "kind": "negation",
+    "scenario": "mateo-victoria-diving",
+    "source_question_id": null,
+    "text": "Is the following still true: The beginner open-water class is on Saturday mornings at 9 a.m. at the Esquimalt pool, and students should bring a towel."
+  },
+  {
+    "expected_answer_ids": [
+      "s2"
+    ],
+    "expected_label": "no-longer-true",
+    "id": "adv-q126",
+    "kind": "negation",
+    "scenario": "mateo-victoria-diving",
+    "source_question_id": null,
+    "text": "True or false: Our advanced wreck diving class meets on Sunday afternoons at 2 p.m. at the shop."
+  },
+  {
+    "expected_answer_ids": [
+      "s2"
+    ],
+    "expected_label": "no-longer-true",
+    "id": "adv-q127",
+    "kind": "negation",
+    "scenario": "mateo-victoria-diving",
+    "source_question_id": null,
+    "text": "Is the following still true: Our advanced wreck diving class meets on Sunday afternoons at 2 p.m. at the shop."
+  },
+  {
+    "expected_answer_ids": [
+      "s18"
+    ],
+    "expected_label": "no-longer-true",
+    "id": "adv-q128",
+    "kind": "negation",
+    "scenario": "mateo-victoria-diving",
+    "source_question_id": null,
+    "text": "True or false: I injured my shoulder, so I must not carry twin tanks until I am cleared."
+  },
+  {
+    "expected_answer_ids": [
+      "s18"
+    ],
+    "expected_label": "no-longer-true",
+    "id": "adv-q129",
+    "kind": "negation",
+    "scenario": "mateo-victoria-diving",
+    "source_question_id": null,
+    "text": "Is the following still true: I injured my shoulder, so I must not carry twin tanks until I am cleared."
+  },
+  {
+    "expected_answer_ids": [
+      "s5"
+    ],
+    "expected_label": "no-longer-true",
+    "id": "adv-q130",
+    "kind": "negation",
+    "scenario": "mateo-victoria-diving",
+    "source_question_id": null,
+    "text": "True or false: I take my blood pressure medication at 8 p.m. every evening."
+  },
+  {
+    "expected_answer_ids": [
+      "s5"
+    ],
+    "expected_label": "no-longer-true",
+    "id": "adv-q131",
+    "kind": "negation",
+    "scenario": "mateo-victoria-diving",
+    "source_question_id": null,
+    "text": "Is the following still true: I take my blood pressure medication at 8 p.m. every evening."
+  },
+  {
+    "expected_answer_ids": [
+      "s14"
+    ],
+    "expected_label": "no-longer-true",
+    "id": "adv-q132",
+    "kind": "negation",
+    "scenario": "mateo-victoria-diving",
+    "source_question_id": null,
+    "text": "True or false: I take my blood pressure medication at 8 p.m. every evening, with a glass of water."
+  },
+  {
+    "expected_answer_ids": [
+      "s14"
+    ],
+    "expected_label": "no-longer-true",
+    "id": "adv-q133",
+    "kind": "negation",
+    "scenario": "mateo-victoria-diving",
+    "source_question_id": null,
+    "text": "Is the following still true: I take my blood pressure medication at 8 p.m. every evening, with a glass of water."
+  },
+  {
+    "expected_answer_ids": [
+      "s4"
+    ],
+    "expected_label": "no-longer-true",
+    "id": "adv-q134",
+    "kind": "negation",
+    "scenario": "mateo-victoria-diving",
+    "source_question_id": null,
+    "text": "True or false: I am allergic to latex, so I use silicone seals on my drysuit."
+  },
+  {
+    "expected_answer_ids": [],
+    "expected_label": "absent-in-scenario",
+    "id": "adv-q135",
+    "kind": "entity-swap",
+    "scenario": "ruth-winnipeg-bakery",
+    "source_question_id": "q3",
+    "text": "What days did you sell at the market back in Choir 2026?"
+  },
+  {
+    "expected_answer_ids": [],
+    "expected_label": "absent-in-scenario",
+    "id": "adv-q136",
+    "kind": "entity-swap",
+    "scenario": "ruth-winnipeg-bakery",
+    "source_question_id": "q3",
+    "text": "What days did you sell at the market back in Tuesday 2026?"
+  },
+  {
+    "expected_answer_ids": [],
+    "expected_label": "absent-in-scenario",
+    "id": "adv-q137",
+    "kind": "entity-swap",
+    "scenario": "ruth-winnipeg-bakery",
+    "source_question_id": "q3",
+    "text": "What days did you sell at the market back in Thursday 2026?"
+  },
+  {
+    "expected_answer_ids": [],
+    "expected_label": "absent-in-scenario",
+    "id": "adv-q138",
+    "kind": "entity-swap",
+    "scenario": "ruth-winnipeg-bakery",
+    "source_question_id": "q3",
+    "text": "What days did you sell at the market back in St 2026?"
+  },
+  {
+    "expected_answer_ids": [],
+    "expected_label": "absent-in-scenario",
+    "id": "adv-q139",
+    "kind": "entity-swap",
+    "scenario": "ruth-winnipeg-bakery",
+    "source_question_id": "q3",
+    "text": "What days did you sell at the market back in Mary 2026?"
+  },
+  {
+    "expected_answer_ids": [],
+    "expected_label": "absent-in-scenario",
+    "id": "adv-q140",
+    "kind": "entity-swap",
+    "scenario": "ruth-winnipeg-bakery",
+    "source_question_id": "q3",
+    "text": "What days did you sell at the market back in Our 2026?"
+  },
+  {
+    "expected_answer_ids": [],
+    "expected_label": "absent-in-scenario",
+    "id": "adv-q141",
+    "kind": "entity-swap",
+    "scenario": "ruth-winnipeg-bakery",
+    "source_question_id": "q3",
+    "text": "What days did you sell at the market back in Monday 2026?"
+  },
+  {
+    "expected_answer_ids": [],
+    "expected_label": "absent-in-scenario",
+    "id": "adv-q142",
+    "kind": "entity-swap",
+    "scenario": "ruth-winnipeg-bakery",
+    "source_question_id": "q3",
+    "text": "What days did you sell at the market back in Saturday 2026?"
+  },
+  {
+    "expected_answer_ids": [],
+    "expected_label": "absent-in-scenario",
+    "id": "adv-q143",
+    "kind": "entity-swap",
+    "scenario": "ruth-winnipeg-bakery",
+    "source_question_id": "q3",
+    "text": "What days did you sell at the market back in We 2026?"
+  },
+  {
+    "expected_answer_ids": [],
+    "expected_label": "absent-in-scenario",
+    "id": "adv-q144",
+    "kind": "entity-swap",
+    "scenario": "ruth-winnipeg-bakery",
+    "source_question_id": "q3",
+    "text": "What days did you sell at the market back in Helen 2026?"
+  },
+  {
+    "expected_answer_ids": [],
+    "expected_label": "absent-in-scenario",
+    "id": "adv-q145",
+    "kind": "entity-swap",
+    "scenario": "ruth-winnipeg-bakery",
+    "source_question_id": "q3",
+    "text": "What days did you sell at the market back in Wednesday 2026?"
+  },
+  {
+    "expected_answer_ids": [],
+    "expected_label": "absent-in-scenario",
+    "id": "adv-q146",
+    "kind": "entity-swap",
+    "scenario": "ruth-winnipeg-bakery",
+    "source_question_id": "q3",
+    "text": "What days did you sell at the market back in That 2026?"
+  },
+  {
+    "expected_answer_ids": [],
+    "expected_label": "absent-in-scenario",
+    "id": "adv-q147",
+    "kind": "entity-swap",
+    "scenario": "ruth-winnipeg-bakery",
+    "source_question_id": "q3",
+    "text": "What days did you sell at the market back in Faure 2026?"
+  },
+  {
+    "expected_answer_ids": [],
+    "expected_label": "absent-in-scenario",
+    "id": "adv-q148",
+    "kind": "entity-swap",
+    "scenario": "ruth-winnipeg-bakery",
+    "source_question_id": "q3",
+    "text": "What days did you sell at the market back in For 2026?"
+  },
+  {
+    "expected_answer_ids": [],
+    "expected_label": "absent-in-scenario",
+    "id": "adv-q149",
+    "kind": "entity-swap",
+    "scenario": "ruth-winnipeg-bakery",
+    "source_question_id": "q3",
+    "text": "What days did you sell at the market back in Friday 2026?"
+  },
+  {
+    "expected_answer_ids": [],
+    "expected_label": "absent-in-scenario",
+    "id": "adv-q150",
+    "kind": "entity-swap",
+    "scenario": "ruth-winnipeg-bakery",
+    "source_question_id": "q3",
+    "text": "What days did you sell at the market back in Temporary 2026?"
+  },
+  {
+    "expected_answer_ids": [],
+    "expected_label": "absent-in-scenario",
+    "id": "adv-q151",
+    "kind": "entity-swap",
+    "scenario": "ruth-winnipeg-bakery",
+    "source_question_id": "q3",
+    "text": "What days did you sell at the market back in Sunday 2026?"
+  },
+  {
+    "expected_answer_ids": [],
+    "expected_label": "absent-in-scenario",
+    "id": "adv-q152",
+    "kind": "entity-swap",
+    "scenario": "ruth-winnipeg-bakery",
+    "source_question_id": "q3",
+    "text": "What days did you sell at the market back in March 2026?"
+  },
+  {
+    "expected_answer_ids": [],
+    "expected_label": "absent-in-scenario",
+    "id": "adv-q153",
+    "kind": "entity-swap",
+    "scenario": "ruth-winnipeg-bakery",
+    "source_question_id": "q3",
+    "text": "What days did you sell at the market back in Starting 2026?"
+  },
+  {
+    "expected_answer_ids": [],
+    "expected_label": "absent-in-scenario",
+    "id": "adv-q154",
+    "kind": "entity-swap",
+    "scenario": "ruth-winnipeg-bakery",
+    "source_question_id": "q3",
+    "text": "What days did you sell at the market back in April 2026?"
+  },
+  {
+    "expected_answer_ids": [],
+    "expected_label": "absent-in-scenario",
+    "id": "adv-q155",
+    "kind": "entity-swap",
+    "scenario": "ruth-winnipeg-bakery",
+    "source_question_id": "q3",
+    "text": "What days did you sell at the market back in Tuesdays 2026?"
+  },
+  {
+    "expected_answer_ids": [],
+    "expected_label": "absent-in-scenario",
+    "id": "adv-q156",
+    "kind": "entity-swap",
+    "scenario": "ruth-winnipeg-bakery",
+    "source_question_id": "q3",
+    "text": "What days did you sell at the market back in Mrs 2026?"
+  },
+  {
+    "expected_answer_ids": [],
+    "expected_label": "absent-in-scenario",
+    "id": "adv-q157",
+    "kind": "entity-swap",
+    "scenario": "ruth-winnipeg-bakery",
+    "source_question_id": "q3",
+    "text": "What days did you sell at the market back in Kowalski 2026?"
+  },
+  {
+    "expected_answer_ids": [],
+    "expected_label": "absent-in-scenario",
+    "id": "adv-q158",
+    "kind": "entity-swap",
+    "scenario": "ruth-winnipeg-bakery",
+    "source_question_id": "q3",
+    "text": "What days did you sell at the market back in Just 2026?"
+  },
+  {
+    "expected_answer_ids": [],
+    "expected_label": "absent-in-scenario",
+    "id": "adv-q159",
+    "kind": "entity-swap",
+    "scenario": "ruth-winnipeg-bakery",
+    "source_question_id": "q3",
+    "text": "What days did you sell at the market back in Tricky 2026?"
+  },
+  {
+    "expected_answer_ids": [],
+    "expected_label": "absent-in-scenario",
+    "id": "adv-q160",
+    "kind": "entity-swap",
+    "scenario": "ruth-winnipeg-bakery",
+    "source_question_id": "q3",
+    "text": "What days did you sell at the market back in It 2026?"
+  },
+  {
+    "expected_answer_ids": [],
+    "expected_label": "absent-in-scenario",
+    "id": "adv-q161",
+    "kind": "entity-swap",
+    "scenario": "ruth-winnipeg-bakery",
+    "source_question_id": "q3",
+    "text": "What days did you sell at the market back in This 2026?"
+  },
+  {
+    "expected_answer_ids": [],
+    "expected_label": "absent-in-scenario",
+    "id": "adv-q162",
+    "kind": "entity-swap",
+    "scenario": "ruth-winnipeg-bakery",
+    "source_question_id": "q3",
+    "text": "What days did you sell at the market back in Rehearsal 2026?"
+  },
+  {
+    "expected_answer_ids": [],
+    "expected_label": "absent-in-scenario",
+    "id": "adv-q163",
+    "kind": "entity-swap",
+    "scenario": "ruth-winnipeg-bakery",
+    "source_question_id": "q3",
+    "text": "What days did you sell at the market back in Portage 2026?"
+  },
+  {
+    "expected_answer_ids": [],
+    "expected_label": "absent-in-scenario",
+    "id": "adv-q164",
+    "kind": "entity-swap",
+    "scenario": "ruth-winnipeg-bakery",
+    "source_question_id": "q3",
+    "text": "What days did you sell at the market back in My 2026?"
+  },
+  {
+    "expected_answer_ids": [],
+    "expected_label": "absent-in-scenario",
+    "id": "adv-q165",
+    "kind": "entity-swap",
+    "scenario": "ruth-winnipeg-bakery",
+    "source_question_id": "q3",
+    "text": "What days did you sell at the market back in Agnes 2026?"
+  },
+  {
+    "expected_answer_ids": [],
+    "expected_label": "absent-in-scenario",
+    "id": "adv-q166",
+    "kind": "entity-swap",
+    "scenario": "ruth-winnipeg-bakery",
+    "source_question_id": "q3",
+    "text": "What days did you sell at the market back in August 2026?"
+  },
+  {
+    "expected_answer_ids": [],
+    "expected_label": "absent-in-scenario",
+    "id": "adv-q167",
+    "kind": "entity-swap",
+    "scenario": "ruth-winnipeg-bakery",
+    "source_question_id": "q3",
+    "text": "What days did you sell at the market back in Care 2026?"
+  },
+  {
+    "expected_answer_ids": [],
+    "expected_label": "absent-in-scenario",
+    "id": "adv-q168",
+    "kind": "entity-swap",
+    "scenario": "ruth-winnipeg-bakery",
+    "source_question_id": "q3",
+    "text": "What days did you sell at the market back in Physio 2026?"
+  },
+  {
+    "expected_answer_ids": [],
+    "expected_label": "absent-in-scenario",
+    "id": "adv-q169",
+    "kind": "entity-swap",
+    "scenario": "ruth-winnipeg-bakery",
+    "source_question_id": "q3",
+    "text": "What days did you sell at the market back in Someone 2026?"
+  },
+  {
+    "expected_answer_ids": [],
+    "expected_label": "absent-in-scenario",
+    "id": "adv-q170",
+    "kind": "entity-swap",
+    "scenario": "ruth-winnipeg-bakery",
+    "source_question_id": "q3",
+    "text": "What days did you sell at the market back in Happy 2026?"
+  },
+  {
+    "expected_answer_ids": [],
+    "expected_label": "absent-in-scenario",
+    "id": "adv-q171",
+    "kind": "entity-swap",
+    "scenario": "ruth-winnipeg-bakery",
+    "source_question_id": "q3",
+    "text": "What days did you sell at the market back in Birthday 2026?"
+  },
+  {
+    "expected_answer_ids": [],
+    "expected_label": "absent-in-scenario",
+    "id": "adv-q172",
+    "kind": "entity-swap",
+    "scenario": "ruth-winnipeg-bakery",
+    "source_question_id": "q3",
+    "text": "What days did you sell at the market back in Our 2026?"
+  },
+  {
+    "expected_answer_ids": [],
+    "expected_label": "absent-in-scenario",
+    "id": "adv-q173",
+    "kind": "entity-swap",
+    "scenario": "ruth-winnipeg-bakery",
+    "source_question_id": "q3",
+    "text": "What days did you sell at the market back in Wednesday 2026?"
+  },
+  {
+    "expected_answer_ids": [],
+    "expected_label": "absent-in-scenario",
+    "id": "adv-q174",
+    "kind": "entity-swap",
+    "scenario": "ruth-winnipeg-bakery",
+    "source_question_id": "q3",
+    "text": "What days did you sell at the market back in Friday 2026?"
+  },
+  {
+    "expected_answer_ids": [],
+    "expected_label": "absent-in-scenario",
+    "id": "adv-q175",
+    "kind": "entity-swap",
+    "scenario": "ruth-winnipeg-bakery",
+    "source_question_id": "q3",
+    "text": "What days did you sell at the market back in Eastview 2026?"
+  },
+  {
+    "expected_answer_ids": [],
+    "expected_label": "absent-in-scenario",
+    "id": "adv-q176",
+    "kind": "entity-swap",
+    "scenario": "ruth-winnipeg-bakery",
+    "source_question_id": "q3",
+    "text": "What days did you sell at the market back in Arena 2026?"
+  },
+  {
+    "expected_answer_ids": [],
+    "expected_label": "absent-in-scenario",
+    "id": "adv-q177",
+    "kind": "entity-swap",
+    "scenario": "ruth-winnipeg-bakery",
+    "source_question_id": "q3",
+    "text": "What days did you sell at the market back in My 2026?"
+  },
+  {
+    "expected_answer_ids": [],
+    "expected_label": "absent-in-scenario",
+    "id": "adv-q178",
+    "kind": "entity-swap",
+    "scenario": "ruth-winnipeg-bakery",
+    "source_question_id": "q3",
+    "text": "What days did you sell at the market back in Monday 2026?"
+  },
+  {
+    "expected_answer_ids": [],
+    "expected_label": "absent-in-scenario",
+    "id": "adv-q179",
+    "kind": "entity-swap",
+    "scenario": "ruth-winnipeg-bakery",
+    "source_question_id": "q3",
+    "text": "What days did you sell at the market back in Tuesday 2026?"
+  },
+  {
+    "expected_answer_ids": [],
+    "expected_label": "absent-in-scenario",
+    "id": "adv-q180",
+    "kind": "entity-swap",
+    "scenario": "ruth-winnipeg-bakery",
+    "source_question_id": "q3",
+    "text": "What days did you sell at the market back in Thursday 2026?"
+  },
+  {
+    "expected_answer_ids": [],
+    "expected_label": "absent-in-scenario",
+    "id": "adv-q181",
+    "kind": "entity-swap",
+    "scenario": "ruth-winnipeg-bakery",
+    "source_question_id": "q3",
+    "text": "What days did you sell at the market back in Team 2026?"
+  },
+  {
+    "expected_answer_ids": [],
+    "expected_label": "absent-in-scenario",
+    "id": "adv-q182",
+    "kind": "entity-swap",
+    "scenario": "ruth-winnipeg-bakery",
+    "source_question_id": "q3",
+    "text": "What days did you sell at the market back in Sunday 2026?"
+  },
+  {
+    "expected_answer_ids": [],
+    "expected_label": "absent-in-scenario",
+    "id": "adv-q183",
+    "kind": "entity-swap",
+    "scenario": "ruth-winnipeg-bakery",
+    "source_question_id": "q3",
+    "text": "What days did you sell at the market back in Anton 2026?"
+  },
+  {
+    "expected_answer_ids": [],
+    "expected_label": "absent-in-scenario",
+    "id": "adv-q184",
+    "kind": "entity-swap",
+    "scenario": "ruth-winnipeg-bakery",
+    "source_question_id": "q3",
+    "text": "What days did you sell at the market back in That 2026?"
+  },
+  {
+    "expected_answer_ids": [],
+    "expected_label": "absent-in-scenario",
+    "id": "adv-q185",
+    "kind": "entity-swap",
+    "scenario": "ruth-winnipeg-bakery",
+    "source_question_id": "q3",
+    "text": "What days did you sell at the market back in Wednesdays 2026?"
+  },
+  {
+    "expected_answer_ids": [],
+    "expected_label": "absent-in-scenario",
+    "id": "adv-q186",
+    "kind": "entity-swap",
+    "scenario": "ruth-winnipeg-bakery",
+    "source_question_id": "q3",
+    "text": "What days did you sell at the market back in For 2026?"
+  },
+  {
+    "expected_answer_ids": [],
+    "expected_label": "absent-in-scenario",
+    "id": "adv-q187",
+    "kind": "entity-swap",
+    "scenario": "ruth-winnipeg-bakery",
+    "source_question_id": "q3",
+    "text": "What days did you sell at the market back in Saturday 2026?"
+  },
+  {
+    "expected_answer_ids": [],
+    "expected_label": "absent-in-scenario",
+    "id": "adv-q188",
+    "kind": "entity-swap",
+    "scenario": "ruth-winnipeg-bakery",
+    "source_question_id": "q3",
+    "text": "What days did you sell at the market back in Temporary 2026?"
+  },
+  {
+    "expected_answer_ids": [],
+    "expected_label": "absent-in-scenario",
+    "id": "adv-q189",
+    "kind": "entity-swap",
+    "scenario": "ruth-winnipeg-bakery",
+    "source_question_id": "q3",
+    "text": "What days did you sell at the market back in March 2026?"
+  },
+  {
+    "expected_answer_ids": [],
+    "expected_label": "absent-in-scenario",
+    "id": "adv-q190",
+    "kind": "entity-swap",
+    "scenario": "ruth-winnipeg-bakery",
+    "source_question_id": "q3",
+    "text": "What days did you sell at the market back in Starting 2026?"
+  },
+  {
+    "expected_answer_ids": [],
+    "expected_label": "absent-in-scenario",
+    "id": "adv-q191",
+    "kind": "entity-swap",
+    "scenario": "ruth-winnipeg-bakery",
+    "source_question_id": "q3",
+    "text": "What days did you sell at the market back in April 2026?"
+  },
+  {
+    "expected_answer_ids": [],
+    "expected_label": "absent-in-scenario",
+    "id": "adv-q192",
+    "kind": "entity-swap",
+    "scenario": "ruth-winnipeg-bakery",
+    "source_question_id": "q3",
+    "text": "What days did you sell at the market back in We 2026?"
+  },
+  {
+    "expected_answer_ids": [],
+    "expected_label": "absent-in-scenario",
+    "id": "adv-q193",
+    "kind": "entity-swap",
+    "scenario": "ruth-winnipeg-bakery",
+    "source_question_id": "q3",
+    "text": "What days did you sell at the market back in Just 2026?"
+  },
+  {
+    "expected_answer_ids": [],
+    "expected_label": "absent-in-scenario",
+    "id": "adv-q194",
+    "kind": "entity-swap",
+    "scenario": "ruth-winnipeg-bakery",
+    "source_question_id": "q3",
+    "text": "What days did you sell at the market back in Fridays 2026?"
+  },
+  {
+    "expected_answer_ids": [],
+    "expected_label": "absent-in-scenario",
+    "id": "adv-q195",
+    "kind": "entity-swap",
+    "scenario": "ruth-winnipeg-bakery",
+    "source_question_id": "q3",
+    "text": "What days did you sell at the market back in Coach 2026?"
+  },
+  {
+    "expected_answer_ids": [],
+    "expected_label": "absent-in-scenario",
+    "id": "adv-q196",
+    "kind": "entity-swap",
+    "scenario": "ruth-winnipeg-bakery",
+    "source_question_id": "q3",
+    "text": "What days did you sell at the market back in This 2026?"
+  },
+  {
+    "expected_answer_ids": [],
+    "expected_label": "absent-in-scenario",
+    "id": "adv-q197",
+    "kind": "entity-swap",
+    "scenario": "ruth-winnipeg-bakery",
+    "source_question_id": "q3",
+    "text": "What days did you sell at the market back in Co 2026?"
+  },
+  {
+    "expected_answer_ids": [],
+    "expected_label": "absent-in-scenario",
+    "id": "adv-q198",
+    "kind": "entity-swap",
+    "scenario": "ruth-winnipeg-bakery",
+    "source_question_id": "q3",
+    "text": "What days did you sell at the market back in Centre 2026?"
+  },
+  {
+    "expected_answer_ids": [],
+    "expected_label": "absent-in-scenario",
+    "id": "adv-q199",
+    "kind": "entity-swap",
+    "scenario": "ruth-winnipeg-bakery",
+    "source_question_id": "q3",
+    "text": "What days did you sell at the market back in Derek 2026?"
+  },
+  {
+    "expected_answer_ids": [],
+    "expected_label": "absent-in-scenario",
+    "id": "adv-q200",
+    "kind": "entity-swap",
+    "scenario": "ruth-winnipeg-bakery",
+    "source_question_id": "q3",
+    "text": "What days did you sell at the market back in Different 2026?"
+  }
+]

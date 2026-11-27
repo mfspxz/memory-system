@@ -1,0 +1,330 @@
+scenario: nico-vancouver-pedicab-work
+total_gold: 13
+caught: 6
+missed: 7
+all_gold_by_bucket:
+  coexist/no_conflict: 7
+  supersede/anchor_transition: 5
+  supersede/slot_transition: 1
+missed_gold_by_bucket:
+  coexist/no_conflict: 7
+missed_coexist_predicates:
+  different_value: 7
+  attribute_anchor: 3
+  same_slot: 0
+  shared_anchor_nonempty: 7
+  transition: 2
+all_coexist_predicates:
+  different_value: 76
+  attribute_anchor: 13
+  same_slot: 0
+  shared_anchor_nonempty: 76
+  transition: 25
+all_coexist_total: 76
+scenario: nico-vancouver-housing
+total_gold: 14
+caught: 3
+missed: 11
+all_gold_by_bucket:
+  coexist/no_conflict: 4
+  old_not_a_head: 4
+  supersede/slot_transition: 3
+  coexist/accessory_guard: 2
+  coexist/event_never_retires: 1
+missed_gold_by_bucket:
+  coexist/no_conflict: 4
+  old_not_a_head: 4
+  coexist/accessory_guard: 2
+  coexist/event_never_retires: 1
+missed_coexist_predicates:
+  different_value: 7
+  attribute_anchor: 0
+  same_slot: 1
+  shared_anchor_nonempty: 7
+  transition: 4
+all_coexist_predicates:
+  different_value: 125
+  attribute_anchor: 1
+  same_slot: 9
+  shared_anchor_nonempty: 120
+  transition: 56
+all_coexist_total: 125
+scenario: nico-vancouver-bikes
+total_gold: 9
+caught: 0
+missed: 9
+all_gold_by_bucket:
+  coexist/no_conflict: 4
+  coexist/event_never_retires: 3
+  coexist/multi_valued_slot: 1
+  not_a_candidate: 1
+missed_gold_by_bucket:
+  coexist/no_conflict: 4
+  coexist/event_never_retires: 3
+  coexist/multi_valued_slot: 1
+  not_a_candidate: 1
+missed_coexist_predicates:
+  different_value: 8
+  attribute_anchor: 2
+  same_slot: 2
+  shared_anchor_nonempty: 8
+  transition: 2
+all_coexist_predicates:
+  different_value: 140
+  attribute_anchor: 34
+  same_slot: 36
+  shared_anchor_nonempty: 133
+  transition: 44
+all_coexist_total: 140
+scenario: priya-toronto-freelance
+total_gold: 14
+caught: 3
+missed: 11
+all_gold_by_bucket:
+  coexist/no_conflict: 8
+  coexist/event_never_retires: 3
+  supersede/anchor_transition: 2
+  supersede/overlap_transition: 1
+missed_gold_by_bucket:
+  coexist/no_conflict: 8
+  coexist/event_never_retires: 3
+missed_coexist_predicates:
+  different_value: 9
+  attribute_anchor: 1
+  same_slot: 0
+  shared_anchor_nonempty: 11
+  transition: 9
+all_coexist_predicates:
+  different_value: 95
+  attribute_anchor: 15
+  same_slot: 1
+  shared_anchor_nonempty: 97
+  transition: 38
+all_coexist_total: 97
+scenario: priya-toronto-health
+total_gold: 11
+caught: 1
+missed: 10
+all_gold_by_bucket:
+  coexist/no_conflict: 4
+  coexist/event_never_retires: 2
+  not_a_candidate: 2
+  coexist/multi_valued_slot: 1
+  old_not_a_head: 1
+  supersede/anchor_transition: 1
+missed_gold_by_bucket:
+  coexist/no_conflict: 4
+  coexist/event_never_retires: 2
+  not_a_candidate: 2
+  coexist/multi_valued_slot: 1
+  old_not_a_head: 1
+missed_coexist_predicates:
+  different_value: 7
+  attribute_anchor: 0
+  same_slot: 1
+  shared_anchor_nonempty: 7
+  transition: 6
+all_coexist_predicates:
+  different_value: 78
+  attribute_anchor: 7
+  same_slot: 6
+  shared_anchor_nonempty: 76
+  transition: 46
+all_coexist_total: 78
+scenario: priya-toronto-family
+total_gold: 13
+caught: 2
+missed: 11
+all_gold_by_bucket:
+  coexist/no_conflict: 6
+  coexist/different_subject: 2
+  not_a_candidate: 2
+  old_not_a_head: 1
+  supersede/anchor_transition: 1
+  supersede/overlap_transition: 1
+missed_gold_by_bucket:
+  coexist/no_conflict: 6
+  coexist/different_subject: 2
+  not_a_candidate: 2
+  old_not_a_head: 1
+missed_coexist_predicates:
+  different_value: 8
+  attribute_anchor: 1
+  same_slot: 0
+  shared_anchor_nonempty: 8
+  transition: 6
+all_coexist_predicates:
+  different_value: 145
+  attribute_anchor: 10
+  same_slot: 3
+  shared_anchor_nonempty: 144
+  transition: 97
+all_coexist_total: 145
+scenario: harpreet-montreal-tenancy
+total_gold: 12
+caught: 2
+missed: 10
+all_gold_by_bucket:
+  coexist/no_conflict: 6
+  coexist/additive_marker: 2
+  coexist/event_never_retires: 1
+  old_not_a_head: 1
+  supersede/anchor_transition: 1
+  supersede/slot_transition: 1
+missed_gold_by_bucket:
+  coexist/no_conflict: 6
+  coexist/additive_marker: 2
+  coexist/event_never_retires: 1
+  old_not_a_head: 1
+missed_coexist_predicates:
+  different_value: 9
+  attribute_anchor: 3
+  same_slot: 0
+  shared_anchor_nonempty: 9
+  transition: 5
+all_coexist_predicates:
+  different_value: 89
+  attribute_anchor: 22
+  same_slot: 3
+  shared_anchor_nonempty: 88
+  transition: 27
+all_coexist_total: 89
+scenario: harpreet-montreal-music
+total_gold: 13
+caught: 2
+missed: 11
+all_gold_by_bucket:
+  coexist/no_conflict: 5
+  coexist/event_never_retires: 4
+  escalate/event_change_suspected: 1
+  old_not_a_head: 1
+  supersede/overlap_transition: 1
+  supersede/slot_transition: 1
+missed_gold_by_bucket:
+  coexist/no_conflict: 5
+  coexist/event_never_retires: 4
+  escalate/event_change_suspected: 1
+  old_not_a_head: 1
+missed_coexist_predicates:
+  different_value: 9
+  attribute_anchor: 0
+  same_slot: 0
+  shared_anchor_nonempty: 9
+  transition: 4
+all_coexist_predicates:
+  different_value: 124
+  attribute_anchor: 0
+  same_slot: 3
+  shared_anchor_nonempty: 123
+  transition: 40
+all_coexist_total: 124
+scenario: harpreet-montreal-documents
+total_gold: 13
+caught: 0
+missed: 13
+all_gold_by_bucket:
+  coexist/no_conflict: 8
+  escalate/slot_change_unsettled: 3
+  coexist/additive_marker: 1
+  escalate/event_change_suspected: 1
+missed_gold_by_bucket:
+  coexist/no_conflict: 8
+  escalate/slot_change_unsettled: 3
+  coexist/additive_marker: 1
+  escalate/event_change_suspected: 1
+missed_coexist_predicates:
+  different_value: 9
+  attribute_anchor: 6
+  same_slot: 1
+  shared_anchor_nonempty: 9
+  transition: 3
+all_coexist_predicates:
+  different_value: 132
+  attribute_anchor: 16
+  same_slot: 29
+  shared_anchor_nonempty: 124
+  transition: 31
+all_coexist_total: 132
+scenario: mateo-calgary-devices
+total_gold: 13
+caught: 3
+missed: 10
+all_gold_by_bucket:
+  coexist/event_never_retires: 5
+  coexist/multi_valued_slot: 4
+  supersede/anchor_transition: 3
+  escalate/slot_change_unsettled: 1
+missed_gold_by_bucket:
+  coexist/event_never_retires: 5
+  coexist/multi_valued_slot: 4
+  escalate/slot_change_unsettled: 1
+missed_coexist_predicates:
+  different_value: 9
+  attribute_anchor: 7
+  same_slot: 7
+  shared_anchor_nonempty: 9
+  transition: 5
+all_coexist_predicates:
+  different_value: 121
+  attribute_anchor: 19
+  same_slot: 22
+  shared_anchor_nonempty: 115
+  transition: 57
+all_coexist_total: 121
+scenario: mateo-calgary-fitness
+total_gold: 16
+caught: 2
+missed: 14
+all_gold_by_bucket:
+  coexist/no_conflict: 8
+  coexist/event_never_retires: 3
+  coexist/multi_valued_slot: 2
+  not_a_candidate: 1
+  supersede/overlap_transition: 1
+  supersede/slot_transition: 1
+missed_gold_by_bucket:
+  coexist/no_conflict: 8
+  coexist/event_never_retires: 3
+  coexist/multi_valued_slot: 2
+  not_a_candidate: 1
+missed_coexist_predicates:
+  different_value: 13
+  attribute_anchor: 1
+  same_slot: 5
+  shared_anchor_nonempty: 13
+  transition: 6
+all_coexist_predicates:
+  different_value: 88
+  attribute_anchor: 2
+  same_slot: 35
+  shared_anchor_nonempty: 87
+  transition: 42
+all_coexist_total: 88
+scenario: mateo-calgary-dog-garden
+total_gold: 13
+caught: 3
+missed: 10
+all_gold_by_bucket:
+  coexist/event_never_retires: 6
+  supersede/overlap_transition: 3
+  old_not_a_head: 2
+  coexist/multi_valued_slot: 1
+  coexist/no_conflict: 1
+missed_gold_by_bucket:
+  coexist/event_never_retires: 6
+  old_not_a_head: 2
+  coexist/multi_valued_slot: 1
+  coexist/no_conflict: 1
+missed_coexist_predicates:
+  different_value: 8
+  attribute_anchor: 4
+  same_slot: 3
+  shared_anchor_nonempty: 8
+  transition: 2
+all_coexist_predicates:
+  different_value: 80
+  attribute_anchor: 38
+  same_slot: 18
+  shared_anchor_nonempty: 77
+  transition: 20
+all_coexist_total: 80

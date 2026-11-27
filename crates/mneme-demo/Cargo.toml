@@ -1,0 +1,15 @@
+[package]
+name = "mneme-demo"
+version = "0.1.0"
+edition = "2021"
+description = "MSX-001 harness: scripts all 15 steering §13 steps by driving the real mneme-demo13 two-process demonstration over the real mneme-mcp surface, then asserts the MSX-002..MSX-018/MSX-020 properties against the run artifacts and writes demo-receipt.json. Prints one PASS/FAIL line per §13 step; exits non-zero on any FAIL."
+
+[dependencies]
+mneme-manual = { path = "../mneme-manual" }
+mneme-observer = { path = "../mneme-observer" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[[bin]]
+name = "mneme-demo"
+path = "src/main.rs"

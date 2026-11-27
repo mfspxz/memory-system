@@ -1,0 +1,4184 @@
+[
+ {
+  "scenario": "nico-vancouver-pedicab-work",
+  "today": "2026-11-15",
+  "statements": [
+   {
+    "id": "s1",
+    "date": "2025-09-05",
+    "text": "I started riding for Harbour Loop Tours, thats my tour operator out of Granville Island.",
+    "replaces": []
+   },
+   {
+    "id": "s2",
+    "date": "2025-09-12",
+    "text": "My rate at Harbour Loop is $28 an hour plus tips, paid every Friday.",
+    "replaces": []
+   },
+   {
+    "id": "s3",
+    "date": "2025-09-20",
+    "text": "My city pedicab permit is Class B, number PL-4419.",
+    "replaces": []
+   },
+   {
+    "id": "s4",
+    "date": "2025-09-27",
+    "text": "My main regular pickup spot is the Aquabus dock on Hornby Street, thats where most of my tours start.",
+    "replaces": []
+   },
+   {
+    "id": "s5",
+    "date": "2025-10-03",
+    "text": "I usually work Friday to Sunday, 10am to 6pm, no night shifts.",
+    "replaces": []
+   },
+   {
+    "id": "s6",
+    "date": "2025-10-11",
+    "text": "My dispatcher is Priya, she texts me the route sheet the night before.",
+    "replaces": []
+   },
+   {
+    "id": "s7",
+    "date": "2025-10-18",
+    "text": "Got a second regular pickup spot now, the Seawall kiosk by Coal Harbour, I pick up cruise passengers there too.",
+    "replaces": []
+   },
+   {
+    "id": "s8",
+    "date": "2025-10-25",
+    "text": "J'ai fait une visite guidée spéciale en français pour un groupe de Lyon, juste pour une journée, c'était épuisant mais le fun.",
+    "replaces": []
+   },
+   {
+    "id": "s9",
+    "date": "2025-11-02",
+    "text": "My lead rider is Marco, he trains all the new drivers on the downtown loop.",
+    "replaces": []
+   },
+   {
+    "id": "s10",
+    "date": "2025-11-15",
+    "text": "Harbour Loop cut my rate to $26 an hour for the winter season, tips still on top.",
+    "replaces": [
+     "s2"
+    ]
+   },
+   {
+    "id": "s11",
+    "date": "2025-11-29",
+    "text": "Marco moved to Victoria for a ferry job, so hes not our lead rider anymore.",
+    "replaces": [
+     "s9"
+    ]
+   },
+   {
+    "id": "s12",
+    "date": "2025-12-06",
+    "text": "Our new lead rider is Jess, she took over training the new drivers.",
+    "replaces": []
+   },
+   {
+    "id": "s13",
+    "date": "2025-12-13",
+    "text": "Jess mostly rides the Stanley Park route and she keeps a spare rain poncho for passengers in her trike box.",
+    "replaces": []
+   },
+   {
+    "id": "s14",
+    "date": "2026-01-10",
+    "text": "I switched my regular shifts to Thursday to Monday, 9am to 5pm, because the weekend-only thing wasnt working.",
+    "replaces": [
+     "s5"
+    ]
+   },
+   {
+    "id": "s15",
+    "date": "2026-01-24",
+    "text": "The Seawall kiosk spot closed for seawall repairs, so Im not picking up at Coal Harbour anymore.",
+    "replaces": [
+     "s7"
+    ]
+   },
+   {
+    "id": "s16",
+    "date": "2026-02-07",
+    "text": "Mon permis a été renouvelé, maintenant c'est la classe A, numéro PL-5092.",
+    "replaces": [
+     "s3"
+    ]
+   },
+   {
+    "id": "s17",
+    "date": "2026-02-21",
+    "text": "Harbour Loop raised my rate back up, now its $29 an hour plus tips.",
+    "replaces": [
+     "s10"
+    ]
+   },
+   {
+    "id": "s18",
+    "date": "2026-03-07",
+    "text": "I quit Harbour Loop Tours and started riding for West End Wheels, they offered me better winter hours.",
+    "replaces": [
+     "s1"
+    ]
+   },
+   {
+    "id": "s19",
+    "date": "2026-03-14",
+    "text": "At West End Wheels my rate is $31 an hour plus tips.",
+    "replaces": [
+     "s17"
+    ]
+   },
+   {
+    "id": "s20",
+    "date": "2026-03-21",
+    "text": "Mon répartiteur est maintenant Tomas, ce n'est plus Priya qui m'envoie les feuilles de route.",
+    "replaces": [
+     "s6"
+    ]
+   },
+   {
+    "id": "s21",
+    "date": "2026-04-04",
+    "text": "My main regular pickup spot is now the plaza in front of the Vancouver Art Gallery, most of my tours start there now.",
+    "replaces": [
+     "s4"
+    ]
+   },
+   {
+    "id": "s22",
+    "date": "2026-04-18",
+    "text": "I picked up a second job doing food delivery by trike on Tuesday nights for a place in Kits, just extra cash on the side.",
+    "replaces": []
+   },
+   {
+    "id": "s23",
+    "date": "2026-05-02",
+    "text": "West End Wheels gave me a company rain jacket and a route tablet with the booking app on it, I keep both in my locker.",
+    "replaces": []
+   },
+   {
+    "id": "s24",
+    "date": "2026-05-16",
+    "text": "I also have a regular Saturday pickup at the Granville Island public market entrance, that one is still going.",
+    "replaces": []
+   },
+   {
+    "id": "s25",
+    "date": "2026-06-06",
+    "text": "My shifts at West End Wheels changed to evenings only, 4pm to midnight, Thursday to Sunday.",
+    "replaces": [
+     "s14"
+    ]
+   },
+   {
+    "id": "s26",
+    "date": "2026-07-18",
+    "text": "Did a one-off sunrise tour for a wedding couple at English Bay, they tipped huge and I was home by 9am.",
+    "replaces": []
+   },
+   {
+    "id": "s27",
+    "date": "2026-09-05",
+    "text": "Tomas left West End Wheels, so my dispatcher is now Aisha.",
+    "replaces": [
+     "s20"
+    ]
+   },
+   {
+    "id": "s28",
+    "date": "2026-09-26",
+    "text": "Mon taux est passé à 33 dollars de l'heure chez West End Wheels, pourboires en plus.",
+    "replaces": [
+     "s19"
+    ]
+   },
+   {
+    "id": "s29",
+    "date": "2026-10-17",
+    "text": "I started mentoring two new riders on Sunday evenings, just showing them the Art Gallery pickup routine.",
+    "replaces": []
+   }
+  ],
+  "questions": [
+   {
+    "id": "q1",
+    "text": "Which tour operator do I ride for now?",
+    "type": "current",
+    "answer_ids": [
+     "s18"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q2",
+    "text": "What is my current hourly rate?",
+    "type": "current",
+    "answer_ids": [
+     "s28"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q3",
+    "text": "What is my current pedicab permit class and number?",
+    "type": "current",
+    "answer_ids": [
+     "s16"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q4",
+    "text": "Who is my dispatcher now?",
+    "type": "current",
+    "answer_ids": [
+     "s27"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q5",
+    "text": "What are my current regular shifts?",
+    "type": "current",
+    "answer_ids": [
+     "s25"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q6",
+    "text": "What is my main regular pickup spot now?",
+    "type": "current",
+    "answer_ids": [
+     "s21"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q7",
+    "text": "Who is my lead rider now?",
+    "type": "current",
+    "answer_ids": [
+     "s12"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q8",
+    "text": "What was my hourly rate on 2025-10-01?",
+    "type": "past",
+    "answer_ids": [
+     "s2"
+    ],
+    "as_of": "2025-10-01"
+   },
+   {
+    "id": "q9",
+    "text": "What were my regular shifts on 2025-12-01?",
+    "type": "past",
+    "answer_ids": [
+     "s5"
+    ],
+    "as_of": "2025-12-01"
+   },
+   {
+    "id": "q10",
+    "text": "What was my pedicab permit on 2025-11-01?",
+    "type": "past",
+    "answer_ids": [
+     "s3"
+    ],
+    "as_of": "2025-11-01"
+   },
+   {
+    "id": "q11",
+    "text": "Who was my dispatcher on 2026-04-01?",
+    "type": "past",
+    "answer_ids": [
+     "s20"
+    ],
+    "as_of": "2026-04-01"
+   },
+   {
+    "id": "q12",
+    "text": "What are my regular pickup spots today?",
+    "type": "multi",
+    "answer_ids": [
+     "s21",
+     "s24"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q13",
+    "text": "What jobs do I have today?",
+    "type": "multi",
+    "answer_ids": [
+     "s18",
+     "s22"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q14",
+    "text": "Who are my lead rider and my dispatcher today?",
+    "type": "multi",
+    "answer_ids": [
+     "s12",
+     "s27"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q15",
+    "text": "What is my union local number?",
+    "type": "absent",
+    "answer_ids": [],
+    "as_of": null
+   },
+   {
+    "id": "q16",
+    "text": "How much do I pay per month for trike storage?",
+    "type": "absent",
+    "answer_ids": [],
+    "as_of": null
+   }
+  ]
+ },
+ {
+  "scenario": "nico-vancouver-housing",
+  "today": "2026-11-15",
+  "statements": [
+   {
+    "id": "s1",
+    "date": "2025-09-08",
+    "text": "Im hunting for a place in Vancouver, my budget is $950 a month max for a room.",
+    "replaces": []
+   },
+   {
+    "id": "s2",
+    "date": "2025-09-15",
+    "text": "I viewed a basement room on Commercial Drive listed at $900 a month, tiny kitchen but close to the seawall route.",
+    "replaces": []
+   },
+   {
+    "id": "s3",
+    "date": "2025-09-22",
+    "text": "I viewed a room in a shared house in Mount Pleasant listed at $875 a month.",
+    "replaces": []
+   },
+   {
+    "id": "s4",
+    "date": "2025-09-29",
+    "text": "My friend Luc is crashing on my cousins couch with me this month while we both look for places.",
+    "replaces": []
+   },
+   {
+    "id": "s5",
+    "date": "2025-10-06",
+    "text": "I signed a lease for the Mount Pleasant room at $875 a month, moving in November 1st.",
+    "replaces": [
+     "s1"
+    ]
+   },
+   {
+    "id": "s6",
+    "date": "2025-10-13",
+    "text": "My landlord for the Mount Pleasant house is Mrs. Delaney, she lives upstairs.",
+    "replaces": []
+   },
+   {
+    "id": "s7",
+    "date": "2025-10-20",
+    "text": "Je vais avoir un colocataire, Samir, qui emménage dans la chambre à côté de la mienne à Mount Pleasant.",
+    "replaces": []
+   },
+   {
+    "id": "s8",
+    "date": "2025-11-01",
+    "text": "I moved into the Mount Pleasant room today, all my stuff fits except the spare trike seat which is in the hall.",
+    "replaces": []
+   },
+   {
+    "id": "s9",
+    "date": "2025-11-08",
+    "text": "Samir moved into the room next to mine, so now theres two of us sharing the kitchen downstairs.",
+    "replaces": [
+     "s7"
+    ]
+   },
+   {
+    "id": "s10",
+    "date": "2025-11-15",
+    "text": "Had a one-off housewarming party at Mount Pleasant, like twelve people crammed into the kitchen, never again.",
+    "replaces": []
+   },
+   {
+    "id": "s11",
+    "date": "2025-11-29",
+    "text": "Mrs. Delaney raised my rent to $925 a month starting in January.",
+    "replaces": [
+     "s5"
+    ]
+   },
+   {
+    "id": "s12",
+    "date": "2025-12-13",
+    "text": "I got a second key cut for the Mount Pleasant house and a little locker in the basement for my tools.",
+    "replaces": []
+   },
+   {
+    "id": "s13",
+    "date": "2026-01-10",
+    "text": "Samir got a job in Calgary and moved out, so Im the only tenant downstairs again.",
+    "replaces": [
+     "s9"
+    ]
+   },
+   {
+    "id": "s14",
+    "date": "2026-01-24",
+    "text": "My new roommate is Ana, she moved into Samirs old room next to mine.",
+    "replaces": [
+     "s13"
+    ]
+   },
+   {
+    "id": "s15",
+    "date": "2026-02-07",
+    "text": "Ana works nights at a bakery on Main Street and sleeps during the day, so I keep the kitchen quiet in the mornings.",
+    "replaces": []
+   },
+   {
+    "id": "s16",
+    "date": "2026-02-21",
+    "text": "Mon loyer est passé à 975 dollars par mois, Mme Delaney dit que c'est à cause des taxes.",
+    "replaces": [
+     "s11"
+    ]
+   },
+   {
+    "id": "s17",
+    "date": "2026-03-07",
+    "text": "Mrs. Delaney sold the house, so my landlord is now a guy named Harpreet who manages it by text.",
+    "replaces": [
+     "s6"
+    ]
+   },
+   {
+    "id": "s18",
+    "date": "2026-03-21",
+    "text": "I viewed a studio in the West End listed at $1,450 a month, way over budget but I was curious.",
+    "replaces": []
+   },
+   {
+    "id": "s19",
+    "date": "2026-04-04",
+    "text": "J'ai décidé de quitter Mount Pleasant, j'ai signé un bail pour un petit studio à New Westminster à 1 200 dollars par mois.",
+    "replaces": [
+     "s16",
+     "s5"
+    ]
+   },
+   {
+    "id": "s20",
+    "date": "2026-04-18",
+    "text": "I gave notice at Mount Pleasant, last day there is April 30th.",
+    "replaces": []
+   },
+   {
+    "id": "s21",
+    "date": "2026-05-01",
+    "text": "I moved into the New West studio today, its on Carnarvon Street near the station.",
+    "replaces": [
+     "s14",
+     "s8"
+    ]
+   },
+   {
+    "id": "s22",
+    "date": "2026-05-09",
+    "text": "My landlord for the New West studio is Harpreet too, he owns this building as well so I kept the same landlord.",
+    "replaces": []
+   },
+   {
+    "id": "s23",
+    "date": "2026-05-23",
+    "text": "Je n'ai plus de colocataire à New West, je vis seul dans le studio et c'est beaucoup plus tranquille.",
+    "replaces": []
+   },
+   {
+    "id": "s24",
+    "date": "2026-06-13",
+    "text": "I adopted a routine of meal-prepping on Mondays in the studio, the kitchenette is small but the stove works great.",
+    "replaces": []
+   },
+   {
+    "id": "s25",
+    "date": "2026-07-04",
+    "text": "Did a one-off sublet swap for a weekend in July, slept at a friends place in Burnaby while a cousin stayed in my studio.",
+    "replaces": []
+   },
+   {
+    "id": "s26",
+    "date": "2026-08-15",
+    "text": "Harpreet raised the studio rent to $1,275 a month starting in September.",
+    "replaces": [
+     "s19"
+    ]
+   },
+   {
+    "id": "s27",
+    "date": "2026-09-12",
+    "text": "I picked up a second place to crash near work, a cheap couch spot in a friends living room in Kits for late shifts, I still keep the New West studio.",
+    "replaces": []
+   },
+   {
+    "id": "s28",
+    "date": "2026-10-03",
+    "text": "Ana moved back to Vancouver and is crashing in my New West studio living area for a few weeks while she looks for work.",
+    "replaces": [
+     "s23"
+    ]
+   },
+   {
+    "id": "s29",
+    "date": "2026-10-24",
+    "text": "Ana found her own place and moved out of my studio last weekend, so Im living alone again.",
+    "replaces": [
+     "s28"
+    ]
+   }
+  ],
+  "questions": [
+   {
+    "id": "q1",
+    "text": "Where do I live now?",
+    "type": "current",
+    "answer_ids": [
+     "s21"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q2",
+    "text": "What is my current rent?",
+    "type": "current",
+    "answer_ids": [
+     "s26"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q3",
+    "text": "Who is my current landlord?",
+    "type": "current",
+    "answer_ids": [
+     "s22"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q4",
+    "text": "Do I have a roommate living with me now?",
+    "type": "current",
+    "answer_ids": [
+     "s29"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q5",
+    "text": "What street is my current home on?",
+    "type": "current",
+    "answer_ids": [
+     "s21"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q6",
+    "text": "Where do I crash near work for late shifts?",
+    "type": "current",
+    "answer_ids": [
+     "s27"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q7",
+    "text": "What weekly cooking routine do I have at my studio?",
+    "type": "current",
+    "answer_ids": [
+     "s24"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q8",
+    "text": "What was my room rent on 2025-12-01?",
+    "type": "past",
+    "answer_ids": [
+     "s5"
+    ],
+    "as_of": "2025-11-15"
+   },
+   {
+    "id": "q9",
+    "text": "Who was my landlord on 2025-12-01?",
+    "type": "past",
+    "answer_ids": [
+     "s6"
+    ],
+    "as_of": "2025-12-01"
+   },
+   {
+    "id": "q10",
+    "text": "Who lived in the room next to mine on 2025-12-01?",
+    "type": "past",
+    "answer_ids": [
+     "s9"
+    ],
+    "as_of": "2025-12-01"
+   },
+   {
+    "id": "q11",
+    "text": "What was my rent on 2026-03-01?",
+    "type": "past",
+    "answer_ids": [
+     "s16"
+    ],
+    "as_of": "2026-03-01"
+   },
+   {
+    "id": "q12",
+    "text": "What places do I have to sleep at today?",
+    "type": "multi",
+    "answer_ids": [
+     "s21",
+     "s27"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q13",
+    "text": "What do I know about my current home and landlord today?",
+    "type": "multi",
+    "answer_ids": [
+     "s21",
+     "s22"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q14",
+    "text": "What are my current rent and landlord?",
+    "type": "multi",
+    "answer_ids": [
+     "s26",
+     "s22"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q15",
+    "text": "What is my strata council presidents name?",
+    "type": "absent",
+    "answer_ids": [],
+    "as_of": null
+   },
+   {
+    "id": "q16",
+    "text": "How much is my damage deposit for the New West studio?",
+    "type": "absent",
+    "answer_ids": [],
+    "as_of": null
+   }
+  ]
+ },
+ {
+  "scenario": "nico-vancouver-bikes",
+  "today": "2026-11-15",
+  "statements": [
+   {
+    "id": "s1",
+    "date": "2025-09-06",
+    "text": "My work ride is a blue three-seat cargo trike, a Main Street model I bought used last year.",
+    "replaces": []
+   },
+   {
+    "id": "s2",
+    "date": "2025-09-13",
+    "text": "My personal bike is a silver Trek hybrid, no motor, I use it for groceries.",
+    "replaces": []
+   },
+   {
+    "id": "s3",
+    "date": "2025-09-20",
+    "text": "I also have a beat-up 2011 Honda Civic, grey, it barely starts in the cold.",
+    "replaces": []
+   },
+   {
+    "id": "s4",
+    "date": "2025-09-27",
+    "text": "The cargo trike has a canopy over the passenger bench and a bell that sounds like a tram.",
+    "replaces": []
+   },
+   {
+    "id": "s5",
+    "date": "2025-10-04",
+    "text": "La chaîne de mon trike a cassé sur la digue, j'ai dû pousser le trike jusqu'à l'atelier de Commercial Drive.",
+    "replaces": []
+   },
+   {
+    "id": "s6",
+    "date": "2025-10-11",
+    "text": "Got the trike chain replaced at the Commercial Drive shop, they also tightened the brakes, cost me $140.",
+    "replaces": []
+   },
+   {
+    "id": "s7",
+    "date": "2025-10-18",
+    "text": "I bought a second bike, a red folding bike, for taking on the SkyTrain when I dont want to ride home.",
+    "replaces": []
+   },
+   {
+    "id": "s8",
+    "date": "2025-10-25",
+    "text": "Did a one-off charity ride on the folding bike around False Creek, 40km in a Santa suit for some reason.",
+    "replaces": []
+   },
+   {
+    "id": "s9",
+    "date": "2025-11-08",
+    "text": "My Honda Civic died completely, mechanic said the transmission is gone, so I sold it for scrap.",
+    "replaces": [
+     "s3"
+    ]
+   },
+   {
+    "id": "s10",
+    "date": "2025-11-22",
+    "text": "I bought a used 2015 Toyota Matrix, white, to replace the Civic as my car.",
+    "replaces": []
+   },
+   {
+    "id": "s11",
+    "date": "2025-12-06",
+    "text": "Mon vélo Trek argenté a été volé devant la bibliothèque centrale, le cadenas a été coupé.",
+    "replaces": [
+     "s2"
+    ]
+   },
+   {
+    "id": "s12",
+    "date": "2025-12-20",
+    "text": "I replaced the stolen Trek with a black Norco e-bike, it has a mid-drive motor and a big battery.",
+    "replaces": []
+   },
+   {
+    "id": "s13",
+    "date": "2026-01-09",
+    "text": "The e-bike is now my personal bike, I use it for groceries and getting to the Art Gallery pickup.",
+    "replaces": []
+   },
+   {
+    "id": "s14",
+    "date": "2026-01-23",
+    "text": "The cargo trikes rear axle bent after I hit a pothole on Cordova, its in the shop for a week.",
+    "replaces": []
+   },
+   {
+    "id": "s15",
+    "date": "2026-01-30",
+    "text": "Got the trike back with a new rear axle, the shop on Commercial Drive did it for $380.",
+    "replaces": [
+     "s14"
+    ]
+   },
+   {
+    "id": "s16",
+    "date": "2026-02-13",
+    "text": "My coworker Jess borrowed my folding bike for a month while hers was being repaired.",
+    "replaces": []
+   },
+   {
+    "id": "s17",
+    "date": "2026-03-13",
+    "text": "Jess gave my folding bike back, she bought her own bike so she doesnt need mine anymore.",
+    "replaces": [
+     "s16"
+    ]
+   },
+   {
+    "id": "s18",
+    "date": "2026-03-27",
+    "text": "Je ai vendu mon vélo pliant rouge à un voisin de Mount Pleasant, je ne l'utilisais presque plus.",
+    "replaces": [
+     "s7"
+    ]
+   },
+   {
+    "id": "s19",
+    "date": "2026-04-10",
+    "text": "The trikes canopy tore in a windstorm, I replaced it with a green canopy, so the trike is blue with a green top now.",
+    "replaces": [
+     "s4"
+    ]
+   },
+   {
+    "id": "s20",
+    "date": "2026-04-24",
+    "text": "I got a second cargo trike, a smaller yellow one, as a backup for busy weekends, I keep it at the depot.",
+    "replaces": []
+   },
+   {
+    "id": "s21",
+    "date": "2026-05-08",
+    "text": "The blue trikes motor assist stopped working, wait no it dosent have a motor, the gear hub jammed and I had to ride in first gear all day.",
+    "replaces": []
+   },
+   {
+    "id": "s22",
+    "date": "2026-05-22",
+    "text": "Gear hub on the blue trike got rebuilt, now it shifts through all seven gears again.",
+    "replaces": [
+     "s21"
+    ]
+   },
+   {
+    "id": "s23",
+    "date": "2026-06-05",
+    "text": "Mon Toyota Matrix a eu une crevaison sur la rue Granville, j'ai mis la roue de secours et je suis rentré lentement.",
+    "replaces": []
+   },
+   {
+    "id": "s24",
+    "date": "2026-06-19",
+    "text": "I replaced all four tires on the Matrix, the old ones were bald, cost $720 at the shop in New West.",
+    "replaces": []
+   },
+   {
+    "id": "s25",
+    "date": "2026-07-17",
+    "text": "The black Norco e-bike battery died and wont hold a charge, Im waiting on a replacement battery.",
+    "replaces": []
+   },
+   {
+    "id": "s26",
+    "date": "2026-08-07",
+    "text": "New battery arrived for the Norco e-bike, now it does 80km on a charge again.",
+    "replaces": [
+     "s25"
+    ]
+   },
+   {
+    "id": "s27",
+    "date": "2026-09-18",
+    "text": "I sold the yellow backup trike to West End Wheels, I wasnt using it enough to justify the depot space.",
+    "replaces": [
+     "s20"
+    ]
+   },
+   {
+    "id": "s28",
+    "date": "2026-10-09",
+    "text": "My main work trike is still the blue Main Street trike, now with the green canopy, I ride it every shift.",
+    "replaces": []
+   }
+  ],
+  "questions": [
+   {
+    "id": "q1",
+    "text": "What is my main work trike now?",
+    "type": "current",
+    "answer_ids": [
+     "s28"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q2",
+    "text": "What is my personal bike now?",
+    "type": "current",
+    "answer_ids": [
+     "s12",
+     "s13"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q3",
+    "text": "What car do I have now?",
+    "type": "current",
+    "answer_ids": [
+     "s10"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q4",
+    "text": "What colour is my main trikes canopy now?",
+    "type": "current",
+    "answer_ids": [
+     "s19"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q5",
+    "text": "Do I still have the red folding bike?",
+    "type": "current",
+    "answer_ids": [
+     "s18"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q6",
+    "text": "Do I still have a backup cargo trike?",
+    "type": "current",
+    "answer_ids": [
+     "s27"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q7",
+    "text": "How far does my e-bike go on a charge now?",
+    "type": "current",
+    "answer_ids": [
+     "s26"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q8",
+    "text": "What car did I have on 2025-10-01?",
+    "type": "past",
+    "answer_ids": [
+     "s3"
+    ],
+    "as_of": "2025-10-01"
+   },
+   {
+    "id": "q9",
+    "text": "What was my personal bike on 2025-10-01?",
+    "type": "past",
+    "answer_ids": [
+     "s2"
+    ],
+    "as_of": "2025-10-01"
+   },
+   {
+    "id": "q10",
+    "text": "What had happened to my Honda Civic by 2025-11-15?",
+    "type": "past",
+    "answer_ids": [
+     "s9"
+    ],
+    "as_of": "2025-11-15"
+   },
+   {
+    "id": "q11",
+    "text": "What colour was my trikes canopy on 2025-12-01?",
+    "type": "absent",
+    "answer_ids": [],
+    "as_of": null
+   },
+   {
+    "id": "q12",
+    "text": "What vehicles and bikes do I own today?",
+    "type": "multi",
+    "answer_ids": [
+     "s1",
+     "s10",
+     "s12"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q13",
+    "text": "What happened to my first two personal bikes?",
+    "type": "multi",
+    "answer_ids": [
+     "s11",
+     "s18"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q14",
+    "text": "What are my current work trike and its canopy?",
+    "type": "multi",
+    "answer_ids": [
+     "s28",
+     "s19"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q15",
+    "text": "What brand is my motorcycle?",
+    "type": "absent",
+    "answer_ids": [],
+    "as_of": null
+   },
+   {
+    "id": "q16",
+    "text": "How much did I pay for the black Norco e-bike?",
+    "type": "absent",
+    "answer_ids": [],
+    "as_of": null
+   }
+  ]
+ },
+ {
+  "questions": [
+   {
+    "answer_ids": [
+     "s22"
+    ],
+    "as_of": null,
+    "id": "q1",
+    "text": "What is my current day rate?",
+    "type": "current"
+   },
+   {
+    "answer_ids": [
+     "s16"
+    ],
+    "as_of": null,
+    "id": "q2",
+    "text": "What editor do I currently use?",
+    "type": "current"
+   },
+   {
+    "answer_ids": [
+     "s28"
+    ],
+    "as_of": null,
+    "id": "q3",
+    "text": "What tool do I currently use to track client tasks?",
+    "type": "current"
+   },
+   {
+    "answer_ids": [
+     "s24"
+    ],
+    "as_of": null,
+    "id": "q4",
+    "text": "What is my current working arrangement with Finch Labs?",
+    "type": "current"
+   },
+   {
+    "answer_ids": [
+     "s18"
+    ],
+    "as_of": null,
+    "id": "q5",
+    "text": "Who replaced Daniel as my contact at Northwind before that work ended?",
+    "type": "current"
+   },
+   {
+    "answer_ids": [
+     "s27"
+    ],
+    "as_of": null,
+    "id": "q6",
+    "text": "Am I currently working for Beacon Fitness?",
+    "type": "current"
+   },
+   {
+    "answer_ids": [
+     "s1"
+    ],
+    "as_of": null,
+    "id": "q7",
+    "text": "Where do I live and what do I do for work?",
+    "type": "current"
+   },
+   {
+    "answer_ids": [
+     "s2"
+    ],
+    "as_of": "2025-10-01",
+    "id": "q8",
+    "text": "What was my day rate on 2025-10-01?",
+    "type": "past"
+   },
+   {
+    "answer_ids": [
+     "s11"
+    ],
+    "as_of": "2025-12-01",
+    "id": "q9",
+    "text": "What editor was I using on 2025-12-01?",
+    "type": "past"
+   },
+   {
+    "answer_ids": [
+     "s8"
+    ],
+    "as_of": "2025-11-01",
+    "id": "q10",
+    "text": "What was my Northwind stack on 2025-11-01?",
+    "type": "past"
+   },
+   {
+    "answer_ids": [
+     "s21"
+    ],
+    "as_of": "2026-05-01",
+    "id": "q11",
+    "text": "What was my arrangement with Finch Labs on 2026-05-01?",
+    "type": "past"
+   },
+   {
+    "answer_ids": [
+     "s24",
+     "s26"
+    ],
+    "as_of": null,
+    "id": "q12",
+    "text": "Which clients am I currently working with?",
+    "type": "multi"
+   },
+   {
+    "answer_ids": [
+     "s16",
+     "s28"
+    ],
+    "as_of": null,
+    "id": "q13",
+    "text": "What are my current editor and task tracking tool?",
+    "type": "multi"
+   },
+   {
+    "answer_ids": [
+     "s7",
+     "s14",
+     "s20",
+     "s26"
+    ],
+    "as_of": null,
+    "id": "q14",
+    "text": "Which statements describe clients I gained in addition to existing work, with no replacement?",
+    "type": "multi"
+   },
+   {
+    "answer_ids": [],
+    "as_of": null,
+    "id": "q15",
+    "text": "Do I currently work for Shopify as a client?",
+    "type": "absent"
+   },
+   {
+    "answer_ids": [],
+    "as_of": null,
+    "id": "q16",
+    "text": "What is my current hourly rate in US dollars?",
+    "type": "absent"
+   }
+  ],
+  "scenario": "priya-toronto-freelance",
+  "statements": [
+   {
+    "date": "2025-09-08",
+    "id": "s1",
+    "replaces": [],
+    "text": "I live in Toronto and I freelance as a software developer, mostly working from home."
+   },
+   {
+    "date": "2025-09-10",
+    "id": "s2",
+    "replaces": [],
+    "text": "My day rate is $550 per day."
+   },
+   {
+    "date": "2025-09-15",
+    "id": "s3",
+    "replaces": [],
+    "text": "I signed Northwind Retail as a client to build a React dashboard for them."
+   },
+   {
+    "date": "2025-09-18",
+    "id": "s4",
+    "replaces": [],
+    "text": "Daniel is my main contact at Northwind, he is their product manager."
+   },
+   {
+    "date": "2025-09-22",
+    "id": "s5",
+    "replaces": [],
+    "text": "I use VS Code as my editor for everything."
+   },
+   {
+    "date": "2025-09-29",
+    "id": "s6",
+    "replaces": [],
+    "text": "I use Trello to track all my client tasks."
+   },
+   {
+    "date": "2025-10-06",
+    "id": "s7",
+    "replaces": [],
+    "text": "I added Harbor Legal as a second client for a small intake form, Northwind is still going too."
+   },
+   {
+    "date": "2025-10-14",
+    "id": "s8",
+    "replaces": [],
+    "text": "For Northwind my stack is React, TypeScript, and Vite."
+   },
+   {
+    "date": "2025-10-28",
+    "id": "s9",
+    "replaces": [],
+    "text": "I went to a one-day React meetup downtown today, it was a one-off thing."
+   },
+   {
+    "date": "2025-11-10",
+    "id": "s10",
+    "replaces": [],
+    "text": "Mi cliente Northwind paga siempre tarde, pero al final paga."
+   },
+   {
+    "date": "2025-11-24",
+    "id": "s11",
+    "replaces": [
+     "s5"
+    ],
+    "text": "I switched my editor from VS Code to Neovim."
+   },
+   {
+    "date": "2025-12-08",
+    "id": "s12",
+    "replaces": [
+     "s2"
+    ],
+    "text": "I raised my day rate to $650 per day."
+   },
+   {
+    "date": "2025-12-19",
+    "id": "s13",
+    "replaces": [
+     "s7"
+    ],
+    "text": "Harbor Legal paused their project, so I am no longer actively working for Harbor Legal."
+   },
+   {
+    "date": "2026-01-12",
+    "id": "s14",
+    "replaces": [],
+    "text": "I signed Beacon Fitness as a new client for a booking app in Flutter."
+   },
+   {
+    "date": "2026-01-26",
+    "id": "s15",
+    "replaces": [],
+    "text": "For Beacon I am also building their landing page in Next.js, extra scope on the same contract."
+   },
+   {
+    "date": "2026-02-09",
+    "id": "s16",
+    "replaces": [
+     "s11"
+    ],
+    "text": "ok so Neovim broke again lol, I switched back to VS Code as my editor."
+   },
+   {
+    "date": "2026-02-23",
+    "id": "s17",
+    "replaces": [
+     "s8"
+    ],
+    "text": "Northwind moved the dashboard off Vite, my Northwind stack is now React, TypeScript, and Next.js."
+   },
+   {
+    "date": "2026-03-09",
+    "id": "s18",
+    "replaces": [
+     "s4"
+    ],
+    "text": "Daniel dejó Northwind, ahora mi contacto allí es Sofia."
+   },
+   {
+    "date": "2026-03-23",
+    "id": "s19",
+    "replaces": [
+     "s3"
+    ],
+    "text": "I lost Northwind as a client, they brought development in-house."
+   },
+   {
+    "date": "2026-04-06",
+    "id": "s20",
+    "replaces": [],
+    "text": "I started a contract with Finch Labs, 3 days a week on a contract basis."
+   },
+   {
+    "date": "2026-04-20",
+    "id": "s21",
+    "replaces": [
+     "s20"
+    ],
+    "text": "Finch Labs converted me to full-time employment, 5 days a week."
+   },
+   {
+    "date": "2026-05-11",
+    "id": "s22",
+    "replaces": [
+     "s12"
+    ],
+    "text": "I raised my day rate to $750 per day for freelance work."
+   },
+   {
+    "date": "2026-05-25",
+    "id": "s23",
+    "replaces": [],
+    "text": "Estoy cansada del trabajo de tiempo completo, quiero volver a ser freelance."
+   },
+   {
+    "date": "2026-06-08",
+    "id": "s24",
+    "replaces": [
+     "s21"
+    ],
+    "text": "I left the full-time role at Finch Labs and went back to contracting with them 3 days a week."
+   },
+   {
+    "date": "2026-06-22",
+    "id": "s25",
+    "replaces": [
+     "s6"
+    ],
+    "text": "I switched my task tracking from Trello to Linear."
+   },
+   {
+    "date": "2026-07-20",
+    "id": "s26",
+    "replaces": [],
+    "text": "I signed Studio Marigold as a new client for an e-commerce site, in addition to my Finch Labs contract."
+   },
+   {
+    "date": "2026-08-18",
+    "id": "s27",
+    "replaces": [
+     "s14",
+     "s15"
+    ],
+    "text": "The Beacon Fitness app launched and my Beacon contract ended, I no longer work for Beacon."
+   },
+   {
+    "date": "2026-09-15",
+    "id": "s28",
+    "replaces": [
+     "s25"
+    ],
+    "text": "I switched my task tracking from Linear to Notion."
+   },
+   {
+    "date": "2026-10-20",
+    "id": "s29",
+    "replaces": [],
+    "text": "Ahora trabajo principalmente con Finch Labs y Studio Marigold, y estoy contenta así."
+   }
+  ],
+  "today": "2026-11-10"
+ },
+ {
+  "questions": [
+   {
+    "answer_ids": [
+     "s12"
+    ],
+    "as_of": null,
+    "id": "q1",
+    "text": "Who is my current GP?",
+    "type": "current"
+   },
+   {
+    "answer_ids": [
+     "s24"
+    ],
+    "as_of": null,
+    "id": "q2",
+    "text": "What medication do I currently take and at what dose?",
+    "type": "current"
+   },
+   {
+    "answer_ids": [
+     "s15",
+     "s16"
+    ],
+    "as_of": null,
+    "id": "q3",
+    "text": "What allergy do I need to avoid and carry an EpiPen for?",
+    "type": "current"
+   },
+   {
+    "answer_ids": [
+     "s22"
+    ],
+    "as_of": null,
+    "id": "q4",
+    "text": "Do I currently go to physio for my knee?",
+    "type": "current"
+   },
+   {
+    "answer_ids": [
+     "s23"
+    ],
+    "as_of": null,
+    "id": "q5",
+    "text": "Which gym do I currently go to?",
+    "type": "current"
+   },
+   {
+    "answer_ids": [
+     "s20"
+    ],
+    "as_of": null,
+    "id": "q6",
+    "text": "What is my current checkup routine with my GP?",
+    "type": "current"
+   },
+   {
+    "answer_ids": [
+     "s21"
+    ],
+    "as_of": null,
+    "id": "q7",
+    "text": "Has my gym wrist injury healed?",
+    "type": "current"
+   },
+   {
+    "answer_ids": [
+     "s1"
+    ],
+    "as_of": "2025-11-01",
+    "id": "q8",
+    "text": "Who was my GP on 2025-11-01?",
+    "type": "past"
+   },
+   {
+    "answer_ids": [
+     "s6"
+    ],
+    "as_of": "2025-12-01",
+    "id": "q9",
+    "text": "What medication was I taking on 2025-12-01?",
+    "type": "past"
+   },
+   {
+    "answer_ids": [
+     "s9"
+    ],
+    "as_of": "2026-01-01",
+    "id": "q10",
+    "text": "How often was I going to knee physio on 2026-01-01?",
+    "type": "past"
+   },
+   {
+    "answer_ids": [
+     "s3"
+    ],
+    "as_of": "2026-03-01",
+    "id": "q11",
+    "text": "Which gym was I going to on 2026-03-01?",
+    "type": "past"
+   },
+   {
+    "answer_ids": [
+     "s15",
+     "s16",
+     "s25"
+    ],
+    "as_of": null,
+    "id": "q12",
+    "text": "What currently describes my allergy situation?",
+    "type": "multi"
+   },
+   {
+    "answer_ids": [
+     "s24",
+     "s12"
+    ],
+    "as_of": null,
+    "id": "q13",
+    "text": "What currently describes my medication and GP?",
+    "type": "multi"
+   },
+   {
+    "answer_ids": [
+     "s23",
+     "s26"
+    ],
+    "as_of": null,
+    "id": "q14",
+    "text": "What activities am I currently doing again or going to?",
+    "type": "multi"
+   },
+   {
+    "answer_ids": [],
+    "as_of": null,
+    "id": "q15",
+    "text": "Am I allergic to shellfish?",
+    "type": "absent"
+   },
+   {
+    "answer_ids": [],
+    "as_of": null,
+    "id": "q16",
+    "text": "Do I currently take insulin?",
+    "type": "absent"
+   }
+  ],
+  "scenario": "priya-toronto-health",
+  "statements": [
+   {
+    "date": "2025-09-09",
+    "id": "s1",
+    "replaces": [],
+    "text": "My GP is Dr. Patel at a clinic near Bloor Street in Toronto."
+   },
+   {
+    "date": "2025-09-16",
+    "id": "s2",
+    "replaces": [],
+    "text": "I take no regular medication right now."
+   },
+   {
+    "date": "2025-09-30",
+    "id": "s3",
+    "replaces": [],
+    "text": "I go to a gym in Liberty Village three times a week."
+   },
+   {
+    "date": "2025-10-07",
+    "id": "s4",
+    "replaces": [],
+    "text": "I have a checkup with Dr. Patel every six months, usually on a Tuesday morning."
+   },
+   {
+    "date": "2025-10-21",
+    "id": "s5",
+    "replaces": [],
+    "text": "I started running on weekends as well as going to the gym, just adding it on."
+   },
+   {
+    "date": "2025-11-04",
+    "id": "s6",
+    "replaces": [
+     "s2"
+    ],
+    "text": "Dr. Patel started me on sertraline 50mg daily for anxiety."
+   },
+   {
+    "date": "2025-11-18",
+    "id": "s7",
+    "replaces": [],
+    "text": "La doctora me dijo que tome la pastilla por la mañana con comida."
+   },
+   {
+    "date": "2025-12-02",
+    "id": "s8",
+    "replaces": [],
+    "text": "I hurt my knee running, it is sore when I go down stairs."
+   },
+   {
+    "date": "2025-12-16",
+    "id": "s9",
+    "replaces": [],
+    "text": "I started physio for my knee, twice a week at a clinic in Liberty Village."
+   },
+   {
+    "date": "2026-01-06",
+    "id": "s10",
+    "replaces": [],
+    "text": "I had a one-off flu shot at the pharmacy today."
+   },
+   {
+    "date": "2026-01-20",
+    "id": "s11",
+    "replaces": [],
+    "text": "My physio added resistance band exercises for my knee, extra detail on top of the regular sessions."
+   },
+   {
+    "date": "2026-02-03",
+    "id": "s12",
+    "replaces": [
+     "s1"
+    ],
+    "text": "Dr. Patel retired, my new GP is Dr. Nguyen at the same clinic."
+   },
+   {
+    "date": "2026-02-17",
+    "id": "s13",
+    "replaces": [
+     "s6"
+    ],
+    "text": "Dr. Nguyen switched me from sertraline to escitalopram 10mg daily."
+   },
+   {
+    "date": "2026-03-03",
+    "id": "s14",
+    "replaces": [],
+    "text": "Mi rodilla está mejorando mucho con la fisioterapia."
+   },
+   {
+    "date": "2026-03-17",
+    "id": "s15",
+    "replaces": [],
+    "text": "I discovered I am allergic to peanuts after a reaction at a restaurant, I need to avoid peanuts now."
+   },
+   {
+    "date": "2026-03-31",
+    "id": "s16",
+    "replaces": [],
+    "text": "I now carry an EpiPen because of the peanut allergy, my doctor prescribed it after the allergy was found."
+   },
+   {
+    "date": "2026-04-14",
+    "id": "s17",
+    "replaces": [
+     "s9"
+    ],
+    "text": "My knee physio dropped to once a week because my knee is improving."
+   },
+   {
+    "date": "2026-04-28",
+    "id": "s18",
+    "replaces": [],
+    "text": "I sprained my wrist at the gym lifting a weight, I have to wear a brace for a bit."
+   },
+   {
+    "date": "2026-05-12",
+    "id": "s19",
+    "replaces": [],
+    "text": "I bought a smaller pill organizer this week, just a handy detail for my morning routine."
+   },
+   {
+    "date": "2026-05-26",
+    "id": "s20",
+    "replaces": [
+     "s4"
+    ],
+    "text": "Wait, to be clear my regular checkup routine changed, Dr. Nguyen sees me every three months on Thursday afternoons instead of the old routine."
+   },
+   {
+    "date": "2026-06-09",
+    "id": "s21",
+    "replaces": [
+     "s18"
+    ],
+    "text": "Mi muñeca ya está bien, ya no uso la férula."
+   },
+   {
+    "date": "2026-06-23",
+    "id": "s22",
+    "replaces": [
+     "s17",
+     "s11"
+    ],
+    "text": "I finished physio, my knee is healed and I no longer go to physio for it."
+   },
+   {
+    "date": "2026-07-07",
+    "id": "s23",
+    "replaces": [
+     "s3"
+    ],
+    "text": "I stopped going to the Liberty Village gym and joined a new gym near Queen West instead."
+   },
+   {
+    "date": "2026-07-21",
+    "id": "s24",
+    "replaces": [
+     "s13"
+    ],
+    "text": "Dr. Nguyen increased my escitalopram to 20mg daily."
+   },
+   {
+    "date": "2026-08-11",
+    "id": "s25",
+    "replaces": [],
+    "text": "También descubrí que el polen me da alergia en primavera, pero es leve."
+   },
+   {
+    "date": "2026-09-08",
+    "id": "s26",
+    "replaces": [
+     "s8"
+    ],
+    "text": "I am back running on weekends again now that my knee has healed."
+   },
+   {
+    "date": "2026-10-06",
+    "id": "s27",
+    "replaces": [],
+    "text": "ugh typing one handed lol, wrist is totally fine now btw, running and gym both good"
+   },
+   {
+    "date": "2026-10-27",
+    "id": "s28",
+    "replaces": [],
+    "text": "My sister Ana started physio for her shoulder, she goes twice a week, totally separate from my knee stuff."
+   }
+  ],
+  "today": "2026-11-10"
+ },
+ {
+  "questions": [
+   {
+    "answer_ids": [
+     "s18"
+    ],
+    "as_of": null,
+    "id": "q1",
+    "text": "How much money do I currently send my mom every month?",
+    "type": "current"
+   },
+   {
+    "answer_ids": [
+     "s16"
+    ],
+    "as_of": null,
+    "id": "q2",
+    "text": "What is Sam's current arrangement for Leo?",
+    "type": "current"
+   },
+   {
+    "answer_ids": [
+     "s12"
+    ],
+    "as_of": null,
+    "id": "q3",
+    "text": "Does my mom currently work as a school librarian?",
+    "type": "current"
+   },
+   {
+    "answer_ids": [
+     "s22"
+    ],
+    "as_of": null,
+    "id": "q4",
+    "text": "Where does my mom currently live?",
+    "type": "current"
+   },
+   {
+    "answer_ids": [
+     "s19"
+    ],
+    "as_of": null,
+    "id": "q5",
+    "text": "What school does Leo currently go to?",
+    "type": "current"
+   },
+   {
+    "answer_ids": [
+     "s27"
+    ],
+    "as_of": null,
+    "id": "q6",
+    "text": "How old is Leo now?",
+    "type": "current"
+   },
+   {
+    "answer_ids": [
+     "s24"
+    ],
+    "as_of": null,
+    "id": "q7",
+    "text": "What is the current status of my mom's blood pressure?",
+    "type": "current"
+   },
+   {
+    "answer_ids": [
+     "s4"
+    ],
+    "as_of": "2025-11-01",
+    "id": "q8",
+    "text": "How much did I send my mom every month on 2025-11-01?",
+    "type": "past"
+   },
+   {
+    "answer_ids": [
+     "s3"
+    ],
+    "as_of": "2025-10-01",
+    "id": "q9",
+    "text": "What was Sam's arrangement for Leo on 2025-10-01?",
+    "type": "past"
+   },
+   {
+    "answer_ids": [
+     "s1"
+    ],
+    "as_of": "2025-10-01",
+    "id": "q10",
+    "text": "What job did my mom have on 2025-10-01?",
+    "type": "past"
+   },
+   {
+    "answer_ids": [
+     "s5"
+    ],
+    "as_of": "2025-12-01",
+    "id": "q11",
+    "text": "What sport was Leo doing on Wednesday evenings on 2025-12-01?",
+    "type": "past"
+   },
+   {
+    "answer_ids": [
+     "s18",
+     "s25"
+    ],
+    "as_of": null,
+    "id": "q12",
+    "text": "What money do I currently send to family members each month?",
+    "type": "multi"
+   },
+   {
+    "answer_ids": [
+     "s19",
+     "s14"
+    ],
+    "as_of": null,
+    "id": "q13",
+    "text": "What currently describes Leo's school and activities?",
+    "type": "multi"
+   },
+   {
+    "answer_ids": [
+     "s12",
+     "s22",
+     "s24"
+    ],
+    "as_of": null,
+    "id": "q14",
+    "text": "What currently describes my mom's situation?",
+    "type": "multi"
+   },
+   {
+    "answer_ids": [],
+    "as_of": null,
+    "id": "q15",
+    "text": "Do I currently send money to my dad every month?",
+    "type": "absent"
+   },
+   {
+    "answer_ids": [],
+    "as_of": null,
+    "id": "q16",
+    "text": "Does Leo currently take piano lessons?",
+    "type": "absent"
+   }
+  ],
+  "scenario": "priya-toronto-family",
+  "statements": [
+   {
+    "date": "2025-09-11",
+    "id": "s1",
+    "replaces": [],
+    "text": "My mom lives in Ottawa and works as a school librarian."
+   },
+   {
+    "date": "2025-09-19",
+    "id": "s2",
+    "replaces": [],
+    "text": "My son Leo is 6 and goes to a public school near our home in Toronto."
+   },
+   {
+    "date": "2025-09-26",
+    "id": "s3",
+    "replaces": [],
+    "text": "My ex-partner Sam has Leo every weekend, Saturday and Sunday."
+   },
+   {
+    "date": "2025-10-03",
+    "id": "s4",
+    "replaces": [],
+    "text": "I send my mom $200 every month to help with her rent in Ottawa."
+   },
+   {
+    "date": "2025-10-17",
+    "id": "s5",
+    "replaces": [],
+    "text": "Leo started soccer on Wednesday evenings, in addition to school."
+   },
+   {
+    "date": "2025-10-31",
+    "id": "s6",
+    "replaces": [],
+    "text": "We had a one-off family dinner in Ottawa for my mom's birthday on the weekend."
+   },
+   {
+    "date": "2025-11-14",
+    "id": "s7",
+    "replaces": [],
+    "text": "Mi mamá trabaja en la biblioteca de lunes a viernes, le encanta."
+   },
+   {
+    "date": "2025-11-28",
+    "id": "s8",
+    "replaces": [],
+    "text": "Leo also joined an art class on Mondays, extra activity on top of soccer."
+   },
+   {
+    "date": "2025-12-12",
+    "id": "s9",
+    "replaces": [
+     "s3"
+    ],
+    "text": "Sam changed jobs and now has Leo only on Saturdays, not Sundays."
+   },
+   {
+    "date": "2026-01-09",
+    "id": "s10",
+    "replaces": [
+     "s4"
+    ],
+    "text": "I increased the money I send my mom to $300 every month."
+   },
+   {
+    "date": "2026-01-23",
+    "id": "s11",
+    "replaces": [],
+    "text": "Leo's school moved him to a new classroom with a new teacher, Ms. Chen, this term."
+   },
+   {
+    "date": "2026-02-06",
+    "id": "s12",
+    "replaces": [
+     "s1",
+     "s7"
+    ],
+    "text": "Mi mamá se jubiló de la biblioteca, ya no trabaja allí."
+   },
+   {
+    "date": "2026-02-20",
+    "id": "s13",
+    "replaces": [
+     "s5"
+    ],
+    "text": "Leo quit soccer, he no longer goes on Wednesdays."
+   },
+   {
+    "date": "2026-03-06",
+    "id": "s14",
+    "replaces": [],
+    "text": "Leo started swimming lessons on Fridays instead, a new activity for him."
+   },
+   {
+    "date": "2026-03-20",
+    "id": "s15",
+    "replaces": [],
+    "text": "My mom was diagnosed with high blood pressure and started medication for it, her doctor is monitoring her."
+   },
+   {
+    "date": "2026-04-03",
+    "id": "s16",
+    "replaces": [
+     "s9"
+    ],
+    "text": "Sam's schedule changed again, now Sam has Leo every other weekend only."
+   },
+   {
+    "date": "2026-04-17",
+    "id": "s17",
+    "replaces": [],
+    "text": "Le mando a mi mamá dinero cada mes, ahora un poco más que antes."
+   },
+   {
+    "date": "2026-05-01",
+    "id": "s18",
+    "replaces": [
+     "s10"
+    ],
+    "text": "I increased the money I send my mom to $400 every month."
+   },
+   {
+    "date": "2026-05-15",
+    "id": "s19",
+    "replaces": [
+     "s2"
+    ],
+    "text": "Leo moved to a French immersion school in Toronto this month."
+   },
+   {
+    "date": "2026-05-29",
+    "id": "s20",
+    "replaces": [],
+    "text": "Leo's French immersion school is a 10 minute walk from home, just a detail about the new school."
+   },
+   {
+    "date": "2026-06-12",
+    "id": "s21",
+    "replaces": [
+     "s1"
+    ],
+    "text": "My mom moved from Ottawa to Kingston to be closer to her sister."
+   },
+   {
+    "date": "2026-06-26",
+    "id": "s22",
+    "replaces": [
+     "s21"
+    ],
+    "text": "Actually my mom did not move, she decided to stay in Ottawa after all, the Kingston move was cancelled."
+   },
+   {
+    "date": "2026-07-10",
+    "id": "s23",
+    "replaces": [
+     "s8"
+    ],
+    "text": "Leo stopped art class on Mondays, he no longer goes."
+   },
+   {
+    "date": "2026-07-24",
+    "id": "s24",
+    "replaces": [
+     "s15"
+    ],
+    "text": "Mi mamá está bien de salud ahora, su presión está controlada."
+   },
+   {
+    "date": "2026-08-14",
+    "id": "s25",
+    "replaces": [],
+    "text": "I started sending my brother Arun $100 a month as well, separate from the money for my mom."
+   },
+   {
+    "date": "2026-09-04",
+    "id": "s26",
+    "replaces": [],
+    "text": "Sam moved to Hamilton for work, but the every-other-weekend arrangement for Leo stays the same."
+   },
+   {
+    "date": "2026-09-25",
+    "id": "s27",
+    "replaces": [
+     "s2"
+    ],
+    "text": "Leo is now 7 years old, he had his birthday this month."
+   },
+   {
+    "date": "2026-10-16",
+    "id": "s28",
+    "replaces": [],
+    "text": "ok leo loves swimming lol he wants to go twice a week now but still once for now"
+   }
+  ],
+  "today": "2026-11-10"
+ },
+ {
+  "scenario": "harpreet-montreal-tenancy",
+  "today": "2026-11-12",
+  "statements": [
+   {
+    "id": "s1",
+    "date": "2025-09-05",
+    "text": "my rent is $950 a month for my flat on rue Saint-Denis",
+    "replaces": []
+   },
+   {
+    "id": "s2",
+    "date": "2025-09-07",
+    "text": "my landlord is Marc Tremblay and i deal with him directly for everything, no manager in between",
+    "replaces": []
+   },
+   {
+    "id": "s3",
+    "date": "2025-09-15",
+    "text": "i pay my rent by e-transfer on the 1st of every month",
+    "replaces": []
+   },
+   {
+    "id": "s4",
+    "date": "2025-09-22",
+    "text": "heating is included in my rent, i dont pay hydro for heat on top",
+    "replaces": []
+   },
+   {
+    "id": "s5",
+    "date": "2025-10-01",
+    "text": "i moved in today, my lease runs til june 30 2026",
+    "replaces": []
+   },
+   {
+    "id": "s6",
+    "date": "2025-10-10",
+    "text": "storage locker 4 in the basement is mine, thats where my bike stuff goes",
+    "replaces": []
+   },
+   {
+    "id": "s7",
+    "date": "2025-10-22",
+    "text": "my upstairs neighbour is Aline, she works nights at a hospital",
+    "replaces": []
+   },
+   {
+    "id": "s8",
+    "date": "2025-11-04",
+    "text": "marc gave me locker 9 as a second locker, extra space on top of locker 4",
+    "replaces": []
+   },
+   {
+    "id": "s9",
+    "date": "2025-11-20",
+    "text": "i bought a big rug for the living room, brand new, makes the place way warmer feeling",
+    "replaces": []
+   },
+   {
+    "id": "s10",
+    "date": "2025-12-02",
+    "text": "the bathroom tap is dripping bad, like all night drip drip",
+    "replaces": []
+   },
+   {
+    "id": "s11",
+    "date": "2025-12-09",
+    "text": "marc said he will fix the bathroom tap by dec 15, thats his promise",
+    "replaces": []
+   },
+   {
+    "id": "s12",
+    "date": "2025-12-16",
+    "text": "tap is still dripping and marc missed the dec 15 fix date, so that plan is dead",
+    "replaces": [
+     "s11"
+    ]
+   },
+   {
+    "id": "s13",
+    "date": "2026-01-06",
+    "text": "got a rent increase notice today, my rent will go up to $1010 a month from july 1",
+    "replaces": [
+     "s1"
+    ]
+   },
+   {
+    "id": "s14",
+    "date": "2026-01-20",
+    "text": "main tribunal jaan da faisla kar leya hai, eh rent increase mainu theek nahi lagda",
+    "replaces": []
+   },
+   {
+    "id": "s15",
+    "date": "2026-02-03",
+    "text": "i filed an application at the TAL to contest the rent increase, my file number is TAL-8841",
+    "replaces": []
+   },
+   {
+    "id": "s16",
+    "date": "2026-02-18",
+    "text": "my TAL hearing is scheduled for march 20 2026",
+    "replaces": []
+   },
+   {
+    "id": "s17",
+    "date": "2026-03-05",
+    "text": "hearing got moved, my TAL hearing is now april 14 2026",
+    "replaces": [
+     "s16"
+    ]
+   },
+   {
+    "id": "s18",
+    "date": "2026-03-22",
+    "text": "aline moved out last week, she took a job in Quebec City and left Montreal",
+    "replaces": [
+     "s7"
+    ]
+   },
+   {
+    "id": "s19",
+    "date": "2026-04-02",
+    "text": "hearing moved again ugh, my TAL hearing is now may 27 2026",
+    "replaces": [
+     "s17"
+    ]
+   },
+   {
+    "id": "s20",
+    "date": "2026-04-15",
+    "text": "marc hired a property manager named Sophie Lachance, now i deal with sophie for everything not marc",
+    "replaces": [
+     "s2"
+    ]
+   },
+   {
+    "id": "s21",
+    "date": "2026-04-28",
+    "text": "i went to a tenants info night at the community centre on april 27, just a one evening thing",
+    "replaces": []
+   },
+   {
+    "id": "s22",
+    "date": "2026-05-10",
+    "text": "i filed repair documents at the TAL for the tap and a mould spot, with dated photos, file add-on TAL-8841-B",
+    "replaces": []
+   },
+   {
+    "id": "s23",
+    "date": "2026-05-20",
+    "text": "the bathroom tap finally got repaired on may 19, no more dripping",
+    "replaces": [
+     "s10",
+     "s12"
+    ]
+   },
+   {
+    "id": "s24",
+    "date": "2026-05-27",
+    "text": "mera hearing ajj ho gaya, may 27 nu, decision is pending, hun bas wait karna hai",
+    "replaces": []
+   },
+   {
+    "id": "s25",
+    "date": "2026-06-15",
+    "text": "tribunal decision came, my rent is set at $975 a month from july 1, not the $1010 marc wanted",
+    "replaces": [
+     "s13"
+    ]
+   },
+   {
+    "id": "s26",
+    "date": "2026-06-24",
+    "text": "main pehla soch reha si july ch kitte hor move karna hai, par hun mera plan hai ethe hi rehna hai",
+    "replaces": []
+   },
+   {
+    "id": "s27",
+    "date": "2026-07-01",
+    "text": "i renewed my lease, it now runs til june 30 2027 and my rent is $975 a month",
+    "replaces": [
+     "s5"
+    ]
+   },
+   {
+    "id": "s28",
+    "date": "2026-08-12",
+    "text": "mould is back in the bathroom corner, i reported it to sophie again in writing",
+    "replaces": []
+   },
+   {
+    "id": "s29",
+    "date": "2026-09-03",
+    "text": "sophie left the management company, marc tremblay is back as my direct contact for everything",
+    "replaces": [
+     "s20"
+    ]
+   },
+   {
+    "id": "s30",
+    "date": "2026-10-08",
+    "text": "i switched how i pay, i pay rent by pre-authorized debit now instead of e-transfer",
+    "replaces": [
+     "s3"
+    ]
+   }
+  ],
+  "questions": [
+   {
+    "id": "q1",
+    "text": "What is my rent now?",
+    "type": "current",
+    "answer_ids": [
+     "s27"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q2",
+    "text": "Who do I deal with directly about my flat now?",
+    "type": "current",
+    "answer_ids": [
+     "s29"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q3",
+    "text": "When does my current lease run until?",
+    "type": "current",
+    "answer_ids": [
+     "s27"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q4",
+    "text": "How do I pay my rent now?",
+    "type": "current",
+    "answer_ids": [
+     "s30"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q5",
+    "text": "Is my bathroom tap still dripping now?",
+    "type": "current",
+    "answer_ids": [
+     "s23"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q6",
+    "text": "Which storage locker did I have from the start and still have?",
+    "type": "current",
+    "answer_ids": [
+     "s6"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q7",
+    "text": "What is the mould problem I most recently reported?",
+    "type": "current",
+    "answer_ids": [
+     "s28"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q8",
+    "text": "What was my rent in December 2025?",
+    "type": "past",
+    "answer_ids": [
+     "s1"
+    ],
+    "as_of": "2025-12-01"
+   },
+   {
+    "id": "q9",
+    "text": "When was my TAL hearing scheduled, as I knew it in late February 2026?",
+    "type": "past",
+    "answer_ids": [
+     "s16"
+    ],
+    "as_of": "2026-02-25"
+   },
+   {
+    "id": "q10",
+    "text": "Who did I deal with about my flat in January 2026?",
+    "type": "past",
+    "answer_ids": [
+     "s2"
+    ],
+    "as_of": "2026-01-15"
+   },
+   {
+    "id": "q11",
+    "text": "How did I pay my rent in March 2026?",
+    "type": "past",
+    "answer_ids": [
+     "s3"
+    ],
+    "as_of": "2026-03-01"
+   },
+   {
+    "id": "q12",
+    "text": "Which lockers do I have?",
+    "type": "multi",
+    "answer_ids": [
+     "s6",
+     "s8"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q13",
+    "text": "Which filings did I make at the TAL?",
+    "type": "multi",
+    "answer_ids": [
+     "s15",
+     "s22"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q14",
+    "text": "Which statements in Punjabi describe my decision to go to the tribunal and my plan to stay?",
+    "type": "multi",
+    "answer_ids": [
+     "s14",
+     "s26"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q15",
+    "text": "Do I have a parking spot included with my flat?",
+    "type": "absent",
+    "answer_ids": [],
+    "as_of": null
+   },
+   {
+    "id": "q16",
+    "text": "What is my landlord's phone number?",
+    "type": "absent",
+    "answer_ids": [],
+    "as_of": null
+   }
+  ]
+ },
+ {
+  "scenario": "harpreet-montreal-music",
+  "today": "2026-11-12",
+  "statements": [
+   {
+    "id": "s1",
+    "date": "2025-09-08",
+    "text": "i play lead guitar in a band called Northern Static, we do indie rock covers and originals",
+    "replaces": []
+   },
+   {
+    "id": "s2",
+    "date": "2025-09-12",
+    "text": "my main guitar is a sunburst Telecaster, thats the one i gig with",
+    "replaces": []
+   },
+   {
+    "id": "s3",
+    "date": "2025-09-19",
+    "text": "our drummer in Northern Static is Priya, she has been with us since the start",
+    "replaces": []
+   },
+   {
+    "id": "s4",
+    "date": "2025-09-26",
+    "text": "i am also in a second band, a punjabi fusion trio called Raunaq",
+    "replaces": []
+   },
+   {
+    "id": "s5",
+    "date": "2025-10-03",
+    "text": "we rehearse, Northern Static i mean, at Studio B on rue Ontario, tuesday nights",
+    "replaces": []
+   },
+   {
+    "id": "s6",
+    "date": "2025-10-11",
+    "text": "sada staple closer hai 'Last Train Home', har gig te ohi last gaunde haan",
+    "replaces": []
+   },
+   {
+    "id": "s7",
+    "date": "2025-10-18",
+    "text": "i bought a used Fender Blues Junior amp today, extra amp for small rooms, on top of my main amp",
+    "replaces": []
+   },
+   {
+    "id": "s8",
+    "date": "2025-10-25",
+    "text": "we played a one-off gig at a halloween house party on oct 24, costumes and all, just that one night",
+    "replaces": []
+   },
+   {
+    "id": "s9",
+    "date": "2025-11-07",
+    "text": "our bass player in Northern Static, Dev, got a new job in Toronto, thats his news",
+    "replaces": []
+   },
+   {
+    "id": "s10",
+    "date": "2025-11-15",
+    "text": "i own a black Les Paul copy as my backup guitar",
+    "replaces": []
+   },
+   {
+    "id": "s11",
+    "date": "2025-12-05",
+    "text": "Raunaq played a gig at a community hall in Parc-Extension on dec 4",
+    "replaces": []
+   },
+   {
+    "id": "s12",
+    "date": "2025-12-19",
+    "text": "i sold my black Les Paul copy backup guitar to a guy from Laval",
+    "replaces": [
+     "s10"
+    ]
+   },
+   {
+    "id": "s13",
+    "date": "2026-01-09",
+    "text": "priya left Northern Static, she quit the band to focus on her nursing shifts",
+    "replaces": [
+     "s3"
+    ]
+   },
+   {
+    "id": "s14",
+    "date": "2026-01-23",
+    "text": "our new drummer in Northern Static is Samir, he replaced priya on drums",
+    "replaces": [
+     "s13"
+    ]
+   },
+   {
+    "id": "s15",
+    "date": "2026-02-06",
+    "text": "we moved rehearsals, Northern Static now rehearses at JamSpace on Saint-Laurent, still tuesdays",
+    "replaces": [
+     "s5"
+    ]
+   },
+   {
+    "id": "s16",
+    "date": "2026-02-20",
+    "text": "i traded my Blues Junior amp for a Vox AC15, so the Blues Junior is gone",
+    "replaces": [
+     "s7"
+    ]
+   },
+   {
+    "id": "s17",
+    "date": "2026-03-06",
+    "text": "mera nava guitar hai ik white Stratocaster, main ohnu main guitar bana leya hai, tele hun backup hai",
+    "replaces": [
+     "s2"
+    ]
+   },
+   {
+    "id": "s18",
+    "date": "2026-03-20",
+    "text": "Raunaq changed its name, the trio is now called Raunaq Nights",
+    "replaces": [
+     "s4"
+    ]
+   },
+   {
+    "id": "s19",
+    "date": "2026-04-03",
+    "text": "we dropped 'Last Train Home' as our closer, our staple closer is now 'Northern Lights'",
+    "replaces": [
+     "s6"
+    ]
+   },
+   {
+    "id": "s20",
+    "date": "2026-04-17",
+    "text": "dev moved back to Montreal from Toronto, his toronto job fell through",
+    "replaces": [
+     "s9"
+    ]
+   },
+   {
+    "id": "s21",
+    "date": "2026-05-01",
+    "text": "i bought a second Stratocaster, a red one, as an extra guitar for Raunaq Nights gigs",
+    "replaces": []
+   },
+   {
+    "id": "s22",
+    "date": "2026-05-15",
+    "text": "Northern Static has a gig booked at Bar Le Ritz on june 10",
+    "replaces": []
+   },
+   {
+    "id": "s23",
+    "date": "2026-05-29",
+    "text": "the Bar Le Ritz gig got moved, Northern Static now plays there on june 24",
+    "replaces": [
+     "s22"
+    ]
+   },
+   {
+    "id": "s24",
+    "date": "2026-06-12",
+    "text": "samir broke his wrist, he is out as our drummer for now, cant play",
+    "replaces": [
+     "s14"
+    ]
+   },
+   {
+    "id": "s25",
+    "date": "2026-06-26",
+    "text": "our drummer in Northern Static now is Elena, she stepped in for samir and stayed",
+    "replaces": [
+     "s24"
+    ]
+   },
+   {
+    "id": "s26",
+    "date": "2026-07-10",
+    "text": "asi rehearsal space phir badal leya, hun asi Studio B wapas aa gaye haan ontario street te",
+    "replaces": [
+     "s15"
+    ]
+   },
+   {
+    "id": "s27",
+    "date": "2026-08-14",
+    "text": "i added a looper pedal to my board, extra detail, my board also still has the same tuner and drive pedals",
+    "replaces": []
+   },
+   {
+    "id": "s28",
+    "date": "2026-09-18",
+    "text": "Northern Static played the Mile End street fair on sept 17, one day festival set",
+    "replaces": []
+   }
+  ],
+  "questions": [
+   {
+    "id": "q1",
+    "text": "What is my main guitar now?",
+    "type": "current",
+    "answer_ids": [
+     "s17"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q2",
+    "text": "Who is the drummer in Northern Static now?",
+    "type": "current",
+    "answer_ids": [
+     "s25"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q3",
+    "text": "Where does Northern Static rehearse now?",
+    "type": "current",
+    "answer_ids": [
+     "s26"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q4",
+    "text": "What is the name of my second band now?",
+    "type": "current",
+    "answer_ids": [
+     "s18"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q5",
+    "text": "What song is Northern Static's staple closer now?",
+    "type": "current",
+    "answer_ids": [
+     "s19"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q6",
+    "text": "What amp do I have after the trade?",
+    "type": "current",
+    "answer_ids": [
+     "s16"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q7",
+    "text": "Do I still own the black Les Paul copy?",
+    "type": "current",
+    "answer_ids": [
+     "s12"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q8",
+    "text": "Who was the drummer in Northern Static in November 2025?",
+    "type": "past",
+    "answer_ids": [
+     "s3"
+    ],
+    "as_of": "2025-11-01"
+   },
+   {
+    "id": "q9",
+    "text": "Where did Northern Static rehearse in November 2025?",
+    "type": "past",
+    "answer_ids": [
+     "s5"
+    ],
+    "as_of": "2025-11-01"
+   },
+   {
+    "id": "q10",
+    "text": "What was my main guitar in December 2025?",
+    "type": "past",
+    "answer_ids": [
+     "s2"
+    ],
+    "as_of": "2025-12-01"
+   },
+   {
+    "id": "q11",
+    "text": "What was Northern Static's staple closer in January 2026?",
+    "type": "past",
+    "answer_ids": [
+     "s6"
+    ],
+    "as_of": "2026-01-15"
+   },
+   {
+    "id": "q12",
+    "text": "Which Stratocasters do I own now?",
+    "type": "multi",
+    "answer_ids": [
+     "s17",
+     "s21"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q13",
+    "text": "Which bands am I in, as they are named now?",
+    "type": "multi",
+    "answer_ids": [
+     "s1",
+     "s18"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q14",
+    "text": "What one-off performances did I play?",
+    "type": "multi",
+    "answer_ids": [
+     "s8",
+     "s11",
+     "s28"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q15",
+    "text": "Do I own a drum kit of my own?",
+    "type": "absent",
+    "answer_ids": [],
+    "as_of": null
+   },
+   {
+    "id": "q16",
+    "text": "What is Samir's last name?",
+    "type": "absent",
+    "answer_ids": [],
+    "as_of": null
+   }
+  ]
+ },
+ {
+  "scenario": "harpreet-montreal-documents",
+  "today": "2026-11-12",
+  "statements": [
+   {
+    "id": "s1",
+    "date": "2025-09-10",
+    "text": "my canadian passport expires in march 2026, number is AC447821",
+    "replaces": []
+   },
+   {
+    "id": "s2",
+    "date": "2025-09-18",
+    "text": "my quebec drivers licence is class 5 only, cars only",
+    "replaces": []
+   },
+   {
+    "id": "s3",
+    "date": "2025-10-02",
+    "text": "my everyday wallet cards are my health card and my TD debit card",
+    "replaces": []
+   },
+   {
+    "id": "s4",
+    "date": "2025-10-09",
+    "text": "a Visa credit card is my only credit card",
+    "replaces": []
+   },
+   {
+    "id": "s5",
+    "date": "2025-10-15",
+    "text": "main india jaan di planning kar reha haan, visa apply karna hai family nu milan layi",
+    "replaces": []
+   },
+   {
+    "id": "s6",
+    "date": "2025-11-04",
+    "text": "i booked a trip to Toronto for dec 12 to 14 to see cousins",
+    "replaces": []
+   },
+   {
+    "id": "s7",
+    "date": "2025-11-20",
+    "text": "i applied for an indian e-visa on nov 19, status is submitted and pending",
+    "replaces": []
+   },
+   {
+    "id": "s8",
+    "date": "2025-12-08",
+    "text": "the Toronto trip got moved, i am now going dec 19 to 21 instead",
+    "replaces": [
+     "s6"
+    ]
+   },
+   {
+    "id": "s9",
+    "date": "2025-12-22",
+    "text": "toronto trip done, back in montreal on dec 21, nice trip",
+    "replaces": []
+   },
+   {
+    "id": "s10",
+    "date": "2026-01-12",
+    "text": "my e-visa for india got refused on jan 10, reason given was a photo mismatch",
+    "replaces": [
+     "s7"
+    ]
+   },
+   {
+    "id": "s11",
+    "date": "2026-01-26",
+    "text": "i bought travel insurance for india from Manulife, policy M-99213, covers feb to march",
+    "replaces": []
+   },
+   {
+    "id": "s12",
+    "date": "2026-01-28",
+    "text": "my plan is to travel to india from feb 20 to march 5",
+    "replaces": []
+   },
+   {
+    "id": "s13",
+    "date": "2026-02-02",
+    "text": "i reapplied for the indian e-visa with a new photo, status is submitted again",
+    "replaces": [
+     "s10"
+    ]
+   },
+   {
+    "id": "s14",
+    "date": "2026-02-16",
+    "text": "mera wallet gumm gaya si bus te, health card te debit card sab andar si, bahut tension ho gayi",
+    "replaces": [
+     "s3"
+    ]
+   },
+   {
+    "id": "s15",
+    "date": "2026-02-18",
+    "text": "i got a replacement TD debit card, new card, the old debit card is cancelled",
+    "replaces": [
+     "s14"
+    ]
+   },
+   {
+    "id": "s16",
+    "date": "2026-02-25",
+    "text": "i got a replacement health card in the mail, new card is active, the old one is void",
+    "replaces": [
+     "s14"
+    ]
+   },
+   {
+    "id": "s17",
+    "date": "2026-03-03",
+    "text": "my indian e-visa is approved now, granted on march 2, valid for entry til april 2",
+    "replaces": [
+     "s13"
+    ]
+   },
+   {
+    "id": "s18",
+    "date": "2026-03-10",
+    "text": "i renewed my passport, my new passport number is AC991304 and it expires in march 2036",
+    "replaces": [
+     "s1"
+    ]
+   },
+   {
+    "id": "s19",
+    "date": "2026-03-20",
+    "text": "i cancelled the Manulife travel insurance policy M-99213, got a refund, india dates changed",
+    "replaces": [
+     "s11"
+    ]
+   },
+   {
+    "id": "s20",
+    "date": "2026-04-05",
+    "text": "main hun may ch india ja reha haan, pehla wala feb-march wala plan cancel ho gaya hai",
+    "replaces": [
+     "s12"
+    ]
+   },
+   {
+    "id": "s21",
+    "date": "2026-04-12",
+    "text": "i bought new travel insurance for india from Blue Cross, policy BC-77120, covers may",
+    "replaces": []
+   },
+   {
+    "id": "s22",
+    "date": "2026-04-20",
+    "text": "i passed my motorcycle test, my licence is now class 5 and class 6A, bikes included",
+    "replaces": [
+     "s2"
+    ]
+   },
+   {
+    "id": "s23",
+    "date": "2026-05-08",
+    "text": "i flew to india on may 6, in punjab now visiting family",
+    "replaces": []
+   },
+   {
+    "id": "s24",
+    "date": "2026-05-28",
+    "text": "back from india on may 27, trip is done, jet lagged bad",
+    "replaces": []
+   },
+   {
+    "id": "s25",
+    "date": "2026-06-15",
+    "text": "my sister Simran got her own passport renewed in june, thats her paperwork sorted",
+    "replaces": []
+   },
+   {
+    "id": "s26",
+    "date": "2026-07-07",
+    "text": "i planned a road trip to Quebec City for aug 15 to 17 with friends",
+    "replaces": []
+   },
+   {
+    "id": "s27",
+    "date": "2026-07-29",
+    "text": "quebec city road trip moved, we are going sept 5 to 7 instead",
+    "replaces": [
+     "s26"
+    ]
+   },
+   {
+    "id": "s28",
+    "date": "2026-08-18",
+    "text": "i added a second credit card, a Mastercard, extra card on top of my Visa",
+    "replaces": [
+     "s4"
+    ]
+   },
+   {
+    "id": "s29",
+    "date": "2026-09-09",
+    "text": "quebec city trip done sept 5 to 7, back home now",
+    "replaces": []
+   },
+   {
+    "id": "s30",
+    "date": "2026-10-20",
+    "text": "i am planning a trip to Vancouver in january 2027 to visit a friend, flights not booked yet",
+    "replaces": []
+   }
+  ],
+  "questions": [
+   {
+    "id": "q1",
+    "text": "What is my passport number now and when does it expire?",
+    "type": "current",
+    "answer_ids": [
+     "s18"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q2",
+    "text": "What classes is my drivers licence now?",
+    "type": "current",
+    "answer_ids": [
+     "s22"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q3",
+    "text": "What is the status of my indian e-visa application process, finally?",
+    "type": "current",
+    "answer_ids": [
+     "s17"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q4",
+    "text": "Which travel insurance policy covers my May india trip?",
+    "type": "current",
+    "answer_ids": [
+     "s21"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q5",
+    "text": "Which credit cards do I have now?",
+    "type": "current",
+    "answer_ids": [
+     "s4",
+     "s28"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q6",
+    "text": "What trip am I planning for January 2027?",
+    "type": "current",
+    "answer_ids": [
+     "s30"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q7",
+    "text": "What happened to my old TD debit card?",
+    "type": "current",
+    "answer_ids": [
+     "s15"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q8",
+    "text": "When did my passport expire, as it stood in November 2025?",
+    "type": "past",
+    "answer_ids": [
+     "s1"
+    ],
+    "as_of": "2025-11-01"
+   },
+   {
+    "id": "q9",
+    "text": "What was my licence class in December 2025?",
+    "type": "past",
+    "answer_ids": [
+     "s2"
+    ],
+    "as_of": "2025-12-01"
+   },
+   {
+    "id": "q10",
+    "text": "What were my Toronto trip dates, as booked in early December 2025 after the change?",
+    "type": "past",
+    "answer_ids": [
+     "s8"
+    ],
+    "as_of": "2025-12-10"
+   },
+   {
+    "id": "q11",
+    "text": "What was my india travel plan in February 2026?",
+    "type": "past",
+    "answer_ids": [
+     "s12"
+    ],
+    "as_of": "2026-02-10"
+   },
+   {
+    "id": "q12",
+    "text": "Which replacement cards did I get after losing my wallet?",
+    "type": "multi",
+    "answer_ids": [
+     "s15",
+     "s16"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q13",
+    "text": "Which trips have I completed?",
+    "type": "multi",
+    "answer_ids": [
+     "s9",
+     "s24",
+     "s29"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q14",
+    "text": "Which insurance policies did I buy for india?",
+    "type": "multi",
+    "answer_ids": [
+     "s11",
+     "s21"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q15",
+    "text": "Do I have a US visa?",
+    "type": "absent",
+    "answer_ids": [],
+    "as_of": null
+   },
+   {
+    "id": "q16",
+    "text": "What is my health card number?",
+    "type": "absent",
+    "answer_ids": [],
+    "as_of": null
+   }
+  ]
+ },
+ {
+  "scenario": "mateo-calgary-devices",
+  "today": "2026-11-08",
+  "statements": [
+   {
+    "id": "s1",
+    "date": "2025-09-05",
+    "text": "I have a Pixel 8 Pro as my main phone, 128GB in Bay colour, and I use it for everything lol",
+    "replaces": []
+   },
+   {
+    "id": "s2",
+    "date": "2025-09-12",
+    "text": "my laptop is a ThinkPad X1 Carbon Gen 11 w/ 16GB RAM and a 512GB SSD, mostly for coding at home",
+    "replaces": []
+   },
+   {
+    "id": "s3",
+    "date": "2025-09-19",
+    "text": "Im on Rogers for my mobile plan, 60GB for $65/mo, coverage in Calgary is ok i guess",
+    "replaces": []
+   },
+   {
+    "id": "s4",
+    "date": "2025-10-03",
+    "text": "my headphones are Sony WH-1000XM4s, black, I wear em on the C-Train every day",
+    "replaces": []
+   },
+   {
+    "id": "s5",
+    "date": "2025-10-11",
+    "text": "I wear a Pixel Watch 2 as my smartwatch, its the wifi model in a silver case",
+    "replaces": []
+   },
+   {
+    "id": "s6",
+    "date": "2025-10-24",
+    "text": "i got a black silicone strap for my Pixel Watch 2, just a detail bc the stock band was itchy tbh",
+    "replaces": []
+   },
+   {
+    "id": "s7",
+    "date": "2025-11-02",
+    "text": "my sister Sofia has a Pixel 7 as her phone, she lives in Edmonton and texts me pics of her cat",
+    "replaces": []
+   },
+   {
+    "id": "s8",
+    "date": "2025-11-15",
+    "text": "i dropped my Pixel 8 Pro outside Chinook Centre today and cracked the corner of the screen, one-off disaster ngl",
+    "replaces": []
+   },
+   {
+    "id": "s9",
+    "date": "2025-12-06",
+    "text": "i traded in my Pixel 8 Pro and my main phone is now a Pixel 9 Pro XL, 256GB",
+    "replaces": [
+     "s1"
+    ]
+   },
+   {
+    "id": "s10",
+    "date": "2025-12-20",
+    "text": "ich habe meinen ThinkPad auf 32GB RAM und 1TB SSD aufgeruestet, mein Laptop ist jetzt viel schneller",
+    "replaces": [
+     "s2"
+    ]
+   },
+   {
+    "id": "s11",
+    "date": "2026-01-09",
+    "text": "I switched my carrier from Rogers to Telus, my new plan is 100GB for $70/mo",
+    "replaces": [
+     "s3"
+    ]
+   },
+   {
+    "id": "s12",
+    "date": "2026-01-24",
+    "text": "I bought an iPad Air M2 tablet, 11 inch, I use it for recipes in my kitchen, brand new addition to my setup",
+    "replaces": []
+   },
+   {
+    "id": "s13",
+    "date": "2026-02-07",
+    "text": "i lost my Sony WH-1000XM4 headphones on the C-Train today, so i have no headphones rn ugh",
+    "replaces": [
+     "s4"
+    ]
+   },
+   {
+    "id": "s14",
+    "date": "2026-02-14",
+    "text": "I bought Sony WH-1000XM5 headphones to replace the lost ones, so my headphones are now the XM5s",
+    "replaces": [
+     "s13"
+    ]
+   },
+   {
+    "id": "s15",
+    "date": "2026-02-28",
+    "text": "i swapped to a blue nylon strap on my Pixel Watch 2, just the strap colour changed, same watch",
+    "replaces": []
+   },
+   {
+    "id": "s16",
+    "date": "2026-03-13",
+    "text": "my sister Sofia switched her phone from a Pixel 7 to an iPhone 15, she says FaceTime is better",
+    "replaces": [
+     "s7"
+    ]
+   },
+   {
+    "id": "s17",
+    "date": "2026-03-27",
+    "text": "I bought a Kobo Libra Colour e-reader, new gadget for reading in bed, didnt replace anything else i own",
+    "replaces": []
+   },
+   {
+    "id": "s18",
+    "date": "2026-04-10",
+    "text": "i sold my Pixel 9 Pro XL and my main phone is now an iPhone 16 Pro, 256GB",
+    "replaces": [
+     "s9"
+    ]
+   },
+   {
+    "id": "s19",
+    "date": "2026-04-25",
+    "text": "I replaced my ThinkPad X1 Carbon with a Framework Laptop 13, my laptop is now the Framework w/ 32GB RAM",
+    "replaces": [
+     "s10"
+    ]
+   },
+   {
+    "id": "s20",
+    "date": "2026-05-08",
+    "text": "I switched my carrier from Telus to Freedom Mobile, my plan is now 75GB for $45/mo",
+    "replaces": [
+     "s11"
+    ]
+   },
+   {
+    "id": "s21",
+    "date": "2026-05-22",
+    "text": "ich habe ein gruene Lederarmband fuer meine Pixel Watch 2 gekauft, nur das Armband, die Uhr bleibt gleich",
+    "replaces": []
+   },
+   {
+    "id": "s22",
+    "date": "2026-06-05",
+    "text": "i traded in my iPhone 16 Pro and my main phone is now a Pixel 10 Pro, 256GB, back on Android yay",
+    "replaces": [
+     "s18"
+    ]
+   },
+   {
+    "id": "s23",
+    "date": "2026-06-19",
+    "text": "I replaced my Sony WH-1000XM5 headphones with Bose QuietComfort Ultra headphones, my headphones are now the Bose ones",
+    "replaces": [
+     "s14"
+    ]
+   },
+   {
+    "id": "s24",
+    "date": "2026-07-03",
+    "text": "I upgraded my Freedom Mobile plan to 120GB for $55/mo, same carrier, bigger plan",
+    "replaces": [
+     "s20"
+    ]
+   },
+   {
+    "id": "s25",
+    "date": "2026-08-14",
+    "text": "I replaced my Framework Laptop 13 with a MacBook Pro 14 inch M4, my laptop is now the MacBook Pro",
+    "replaces": [
+     "s19"
+    ]
+   },
+   {
+    "id": "s26",
+    "date": "2026-09-11",
+    "text": "i took my Pixel 10 Pro to a repair shop in Kensington for a free battery health check today, just a one-off visit",
+    "replaces": []
+   },
+   {
+    "id": "s27",
+    "date": "2026-09-26",
+    "text": "mein iPad Air hat jetzt eine dunkelblaue Huelle, ich habe nur die Huelle gekauft, das Tablet ist dasselbe",
+    "replaces": []
+   },
+   {
+    "id": "s28",
+    "date": "2026-10-17",
+    "text": "I bought a small USB-C dock for my MacBook Pro for my desk at home, extra accessory, my laptop itself didnt change",
+    "replaces": []
+   }
+  ],
+  "questions": [
+   {
+    "id": "q1",
+    "text": "What is my main phone right now?",
+    "type": "current",
+    "answer_ids": [
+     "s22"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q2",
+    "text": "What is my laptop right now?",
+    "type": "current",
+    "answer_ids": [
+     "s25"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q3",
+    "text": "What is my current mobile carrier plan?",
+    "type": "current",
+    "answer_ids": [
+     "s24"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q4",
+    "text": "What headphones do I have right now?",
+    "type": "current",
+    "answer_ids": [
+     "s23"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q5",
+    "text": "What tablet do I have?",
+    "type": "current",
+    "answer_ids": [
+     "s12"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q6",
+    "text": "What phone does my sister Sofia have right now?",
+    "type": "current",
+    "answer_ids": [
+     "s16"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q7",
+    "text": "What e-reader do I have?",
+    "type": "current",
+    "answer_ids": [
+     "s17"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q8",
+    "text": "What was my main phone on 2025-10-01?",
+    "type": "past",
+    "answer_ids": [
+     "s1"
+    ],
+    "as_of": "2025-10-01"
+   },
+   {
+    "id": "q9",
+    "text": "What was my laptop on 2026-02-01?",
+    "type": "past",
+    "answer_ids": [
+     "s10"
+    ],
+    "as_of": "2026-02-01"
+   },
+   {
+    "id": "q10",
+    "text": "What was my carrier plan on 2026-02-01?",
+    "type": "past",
+    "answer_ids": [
+     "s11"
+    ],
+    "as_of": "2026-02-01"
+   },
+   {
+    "id": "q11",
+    "text": "What headphones did I have on 2025-11-01?",
+    "type": "past",
+    "answer_ids": [
+     "s4"
+    ],
+    "as_of": "2025-11-01"
+   },
+   {
+    "id": "q12",
+    "text": "Which of my main devices do I have today, including my phone, laptop, tablet and e-reader?",
+    "type": "multi",
+    "answer_ids": [
+     "s22",
+     "s25",
+     "s12",
+     "s17"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q13",
+    "text": "What smartwatch and headphones do I have today?",
+    "type": "multi",
+    "answer_ids": [
+     "s5",
+     "s23"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q14",
+    "text": "What tablet and e-reader do I own today?",
+    "type": "multi",
+    "answer_ids": [
+     "s12",
+     "s17"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q15",
+    "text": "What AirPods model do I own?",
+    "type": "absent",
+    "answer_ids": [],
+    "as_of": null
+   },
+   {
+    "id": "q16",
+    "text": "What is my second work phone?",
+    "type": "absent",
+    "answer_ids": [],
+    "as_of": null
+   }
+  ]
+ },
+ {
+  "scenario": "mateo-calgary-fitness",
+  "today": "2026-11-08",
+  "statements": [
+   {
+    "id": "s1",
+    "date": "2025-09-06",
+    "text": "I eat a regular omnivore diet, lots of chicken and eggs, no restrictions really",
+    "replaces": []
+   },
+   {
+    "id": "s2",
+    "date": "2025-09-13",
+    "text": "Im a member at GoodLife Fitness in Brentwood, I go there for weights 3x a week",
+    "replaces": []
+   },
+   {
+    "id": "s3",
+    "date": "2025-09-20",
+    "text": "my 5k running PB is 28:40, I set it at the Bow River pathway run",
+    "replaces": []
+   },
+   {
+    "id": "s4",
+    "date": "2025-09-27",
+    "text": "my race goal is to finish a 10k race in Calgary next spring, thats what Im training for",
+    "replaces": []
+   },
+   {
+    "id": "s5",
+    "date": "2025-10-04",
+    "text": "I run 4 times a week as my normal training routine, mostly mornings before work",
+    "replaces": []
+   },
+   {
+    "id": "s6",
+    "date": "2025-10-18",
+    "text": "i switched my diet to vegetarian, no meat anymore, still eating eggs and dairy tho",
+    "replaces": [
+     "s1"
+    ]
+   },
+   {
+    "id": "s7",
+    "date": "2025-11-01",
+    "text": "ich habe meine 5k Bestzeit auf 27:15 verbessert, mein neuer PB ist 27:15",
+    "replaces": [
+     "s3"
+    ]
+   },
+   {
+    "id": "s8",
+    "date": "2025-11-15",
+    "text": "I switched my gym membership from GoodLife to Anytime Fitness in Dalhousie, closer to my place",
+    "replaces": [
+     "s2"
+    ]
+   },
+   {
+    "id": "s9",
+    "date": "2025-11-29",
+    "text": "i added a Saturday yoga class at my gym, extra thing on top of my usual training, nothing else changed",
+    "replaces": []
+   },
+   {
+    "id": "s10",
+    "date": "2025-12-13",
+    "text": "my friend Jonas eats a keto diet, he told me he lost 5kg on it",
+    "replaces": []
+   },
+   {
+    "id": "s11",
+    "date": "2026-01-03",
+    "text": "I changed my race goal from a 10k to a half marathon, my goal is now the Calgary half marathon",
+    "replaces": [
+     "s4"
+    ]
+   },
+   {
+    "id": "s12",
+    "date": "2026-01-17",
+    "text": "my 5k PB is now 26:02, i beat my old time at a winter fun run lol",
+    "replaces": [
+     "s7"
+    ]
+   },
+   {
+    "id": "s13",
+    "date": "2026-01-31",
+    "text": "i sprained my ankle on an icy sidewalk in Kensington and Im sidelined, I cant run at all rn",
+    "replaces": [
+     "s5"
+    ]
+   },
+   {
+    "id": "s14",
+    "date": "2026-02-14",
+    "text": "my friend Jonas quit keto and his diet is now regular omnivore again, he missed bread too much",
+    "replaces": [
+     "s10"
+    ]
+   },
+   {
+    "id": "s15",
+    "date": "2026-02-28",
+    "text": "I ran a one-off charity 5k in a costume at Prince's Island Park today, just for fun, not a PB attempt",
+    "replaces": []
+   },
+   {
+    "id": "s16",
+    "date": "2026-03-14",
+    "text": "mein Knochel ist geheilt und ich laufe wieder, Im back to running 4 times a week as my training routine",
+    "replaces": [
+     "s13"
+    ]
+   },
+   {
+    "id": "s17",
+    "date": "2026-03-28",
+    "text": "i went back to a regular omnivore diet, eating meat again, vegetarian didnt work for me",
+    "replaces": [
+     "s6"
+    ]
+   },
+   {
+    "id": "s18",
+    "date": "2026-04-11",
+    "text": "my 5k PB is now 24:48, smashed it at the spring pathway race",
+    "replaces": [
+     "s12"
+    ]
+   },
+   {
+    "id": "s19",
+    "date": "2026-04-25",
+    "text": "I cancelled my Anytime Fitness membership and my gym is now a home gym in my garage, I train at home",
+    "replaces": [
+     "s8"
+    ]
+   },
+   {
+    "id": "s20",
+    "date": "2026-05-09",
+    "text": "I added swimming on Sundays at the YMCA pool, extra cross-training I just started, my running stays the same",
+    "replaces": []
+   },
+   {
+    "id": "s21",
+    "date": "2026-05-23",
+    "text": "i switched my diet to vegan, no meat, eggs or dairy at all now",
+    "replaces": [
+     "s17"
+    ]
+   },
+   {
+    "id": "s22",
+    "date": "2026-06-06",
+    "text": "I changed my race goal from a half marathon to a full marathon, my goal is now a full marathon",
+    "replaces": [
+     "s11"
+    ]
+   },
+   {
+    "id": "s23",
+    "date": "2026-06-20",
+    "text": "my running shoes are bright orange Nike Pegasus, just noting the colour bc I keep losing em in pics",
+    "replaces": []
+   },
+   {
+    "id": "s24",
+    "date": "2026-07-04",
+    "text": "my 5k PB is now 23:57, new best at the Canada Day run in Calgary",
+    "replaces": [
+     "s18"
+    ]
+   },
+   {
+    "id": "s25",
+    "date": "2026-08-15",
+    "text": "I rejoined a gym and Im now a member at F45 Training in Bridgeland, I left my home gym setup behind",
+    "replaces": [
+     "s19"
+    ]
+   },
+   {
+    "id": "s26",
+    "date": "2026-09-12",
+    "text": "ich bin wieder zu einer vegetarischen Ernaehrung zurueck, mein diet is vegetarian again, no meat but eggs and dairy ok",
+    "replaces": [
+     "s21"
+    ]
+   },
+   {
+    "id": "s27",
+    "date": "2026-09-26",
+    "text": "I bought a foam roller for recovery at home, small addition, my training and diet didnt change bc of it",
+    "replaces": []
+   },
+   {
+    "id": "s28",
+    "date": "2026-10-24",
+    "text": "i did a one-off cold plunge at a lake near Calgary today, brutal and fun, just a single time thing",
+    "replaces": []
+   }
+  ],
+  "questions": [
+   {
+    "id": "q1",
+    "text": "What is my current diet style?",
+    "type": "current",
+    "answer_ids": [
+     "s26"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q2",
+    "text": "What gym am I a member of right now?",
+    "type": "current",
+    "answer_ids": [
+     "s25"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q3",
+    "text": "What is my current 5k running PB?",
+    "type": "current",
+    "answer_ids": [
+     "s24"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q4",
+    "text": "What is my current race goal?",
+    "type": "current",
+    "answer_ids": [
+     "s22"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q5",
+    "text": "What is my normal training routine right now?",
+    "type": "current",
+    "answer_ids": [
+     "s16"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q6",
+    "text": "What diet does my friend Jonas follow right now?",
+    "type": "current",
+    "answer_ids": [
+     "s14"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q7",
+    "text": "What extra cross-training did I add on Sundays?",
+    "type": "current",
+    "answer_ids": [
+     "s20"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q8",
+    "text": "What was my diet on 2025-09-20?",
+    "type": "past",
+    "answer_ids": [
+     "s1"
+    ],
+    "as_of": "2025-09-20"
+   },
+   {
+    "id": "q9",
+    "text": "What was my 5k PB on 2025-12-01?",
+    "type": "past",
+    "answer_ids": [
+     "s7"
+    ],
+    "as_of": "2025-12-01"
+   },
+   {
+    "id": "q10",
+    "text": "What gym was I a member of on 2026-01-01?",
+    "type": "past",
+    "answer_ids": [
+     "s8"
+    ],
+    "as_of": "2026-01-01"
+   },
+   {
+    "id": "q11",
+    "text": "What was my race goal on 2025-11-01?",
+    "type": "past",
+    "answer_ids": [
+     "s4"
+    ],
+    "as_of": "2025-11-01"
+   },
+   {
+    "id": "q12",
+    "text": "What are my current diet and race goal?",
+    "type": "multi",
+    "answer_ids": [
+     "s26",
+     "s22"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q13",
+    "text": "What are my current gym and 5k PB?",
+    "type": "multi",
+    "answer_ids": [
+     "s25",
+     "s24"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q14",
+    "text": "Which extra activities did I add, my yoga class and my Sunday swimming?",
+    "type": "multi",
+    "answer_ids": [
+     "s9",
+     "s20"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q15",
+    "text": "What is my current marathon finishing time?",
+    "type": "absent",
+    "answer_ids": [],
+    "as_of": null
+   },
+   {
+    "id": "q16",
+    "text": "What protein powder brand do I use every day?",
+    "type": "absent",
+    "answer_ids": [],
+    "as_of": null
+   }
+  ]
+ },
+ {
+  "scenario": "mateo-calgary-dog-garden",
+  "today": "2026-11-08",
+  "statements": [
+   {
+    "id": "s1",
+    "date": "2025-09-07",
+    "text": "my dog is Nala, a 3 year old Australian shepherd, shes my dog and lives with me in Calgary",
+    "replaces": []
+   },
+   {
+    "id": "s2",
+    "date": "2025-09-14",
+    "text": "Nala's vet is Dr. Patel at Brentwood Veterinary Clinic, thats where I take my dog",
+    "replaces": []
+   },
+   {
+    "id": "s3",
+    "date": "2025-09-21",
+    "text": "my garden's main bed is growing tomatoes this season, thats my main crop in bed 1",
+    "replaces": []
+   },
+   {
+    "id": "s4",
+    "date": "2025-09-28",
+    "text": "my favourite bakery is Manuel Latruwe in Kensington, I go there for sourdough every weekend",
+    "replaces": []
+   },
+   {
+    "id": "s5",
+    "date": "2025-10-05",
+    "text": "Nala only knows sit as a command, her training level is basically beginner, my dog hasnt learned much yet",
+    "replaces": []
+   },
+   {
+    "id": "s6",
+    "date": "2025-10-19",
+    "text": "my neighbour Mr. Henderson next door drives a red pickup truck, I see it on our street in Dalhousie",
+    "replaces": []
+   },
+   {
+    "id": "s7",
+    "date": "2025-11-02",
+    "text": "Nala eats Acana kibble as her dog food, thats the brand I feed my dog",
+    "replaces": []
+   },
+   {
+    "id": "s8",
+    "date": "2025-11-16",
+    "text": "i added a second raised bed to my garden, brand new bed 2, my first bed didnt change",
+    "replaces": []
+   },
+   {
+    "id": "s9",
+    "date": "2025-11-30",
+    "text": "Nala graduated from beginner training and my dog now knows sit, stay and recall reliably, she completed basic training",
+    "replaces": [
+     "s5"
+    ]
+   },
+   {
+    "id": "s10",
+    "date": "2025-12-14",
+    "text": "ich habe einen Kompostbehaelter fuer meinen Garten gekauft, eine neue Ergaenzung, meine Beete bleiben gleich",
+    "replaces": []
+   },
+   {
+    "id": "s11",
+    "date": "2026-01-11",
+    "text": "I switched Nala's vet to Dr. Nguyen at Dalhousie Pet Clinic, my dog's vet is now Dr. Nguyen",
+    "replaces": [
+     "s2"
+    ]
+   },
+   {
+    "id": "s12",
+    "date": "2026-01-25",
+    "text": "my neighbour Mr. Henderson sold his red pickup and he now drives a blue SUV",
+    "replaces": [
+     "s6"
+    ]
+   },
+   {
+    "id": "s13",
+    "date": "2026-02-08",
+    "text": "Nala escaped my yard for an hour today and I found her at the dog park, scary one-off event tbh",
+    "replaces": []
+   },
+   {
+    "id": "s14",
+    "date": "2026-02-22",
+    "text": "for this spring season my garden's main bed is growing carrots, I replaced the tomatoes in bed 1 with carrots",
+    "replaces": [
+     "s3"
+    ]
+   },
+   {
+    "id": "s15",
+    "date": "2026-03-08",
+    "text": "my favourite bakery Manuel Latruwe closed down permanently, so I have no favourite bakery rn, it shut last week",
+    "replaces": [
+     "s4"
+    ]
+   },
+   {
+    "id": "s16",
+    "date": "2026-03-22",
+    "text": "my new favourite bakery is Corbeaux Bakehouse downtown, I go there now for sourdough",
+    "replaces": [
+     "s15"
+    ]
+   },
+   {
+    "id": "s17",
+    "date": "2026-04-05",
+    "text": "I switched Nala's food from Acana to Orijen kibble, my dog now eats Orijen",
+    "replaces": [
+     "s7"
+    ]
+   },
+   {
+    "id": "s18",
+    "date": "2026-04-19",
+    "text": "Nala learned advanced off-leash heel work and my dog completed advanced training, her training level is now advanced",
+    "replaces": [
+     "s9"
+    ]
+   },
+   {
+    "id": "s19",
+    "date": "2026-05-03",
+    "text": "my neighbour Mr. Henderson moved away and my new neighbour is Mrs. Kowalski, she moved in next door",
+    "replaces": [
+     "s6"
+    ]
+   },
+   {
+    "id": "s20",
+    "date": "2026-05-17",
+    "text": "for this summer season my garden's main bed is growing zucchini, I replaced the carrots in bed 1 with zucchini",
+    "replaces": [
+     "s14"
+    ]
+   },
+   {
+    "id": "s21",
+    "date": "2026-05-31",
+    "text": "Nala has a purple collar now, I bought her a new collar colour, just a detail about my dog",
+    "replaces": []
+   },
+   {
+    "id": "s22",
+    "date": "2026-06-14",
+    "text": "I switched Nala's vet to Dr. Smith at Bow Trail Animal Hospital, my dog's vet is now Dr. Smith",
+    "replaces": [
+     "s11"
+    ]
+   },
+   {
+    "id": "s23",
+    "date": "2026-06-28",
+    "text": "i added a bird feeder to my garden, new little addition, my beds and crops didnt change",
+    "replaces": []
+   },
+   {
+    "id": "s24",
+    "date": "2026-07-12",
+    "text": "meine neue Nachbarin Mrs. Kowalski faehrt ein weisses Fahrrad, ich sehe es jeden Morgen vor ihrem Haus",
+    "replaces": []
+   },
+   {
+    "id": "s25",
+    "date": "2026-08-09",
+    "text": "for this fall season my garden's main bed is growing kale, I replaced the zucchini in bed 1 with kale",
+    "replaces": [
+     "s20"
+    ]
+   },
+   {
+    "id": "s26",
+    "date": "2026-08-23",
+    "text": "my new neighbour Mrs. Kowalski now drives a grey hatchback car, she sold her white bicycle",
+    "replaces": [
+     "s24"
+    ]
+   },
+   {
+    "id": "s27",
+    "date": "2026-09-20",
+    "text": "I took Nala to a one-off sheep herding trial near Cochrane today, just a fun single day for my dog",
+    "replaces": []
+   },
+   {
+    "id": "s28",
+    "date": "2026-10-18",
+    "text": "my garden shed is painted green now, I repainted it last weekend, just the shed colour detail",
+    "replaces": []
+   }
+  ],
+  "questions": [
+   {
+    "id": "q1",
+    "text": "Who is my dog's current vet?",
+    "type": "current",
+    "answer_ids": [
+     "s22"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q2",
+    "text": "What is my dog's current training level?",
+    "type": "current",
+    "answer_ids": [
+     "s18"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q3",
+    "text": "What is growing in my garden's main bed this season?",
+    "type": "current",
+    "answer_ids": [
+     "s25"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q4",
+    "text": "What is my favourite bakery right now?",
+    "type": "current",
+    "answer_ids": [
+     "s16"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q5",
+    "text": "What food does my dog Nala eat right now?",
+    "type": "current",
+    "answer_ids": [
+     "s17"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q6",
+    "text": "Who is my neighbour right now?",
+    "type": "current",
+    "answer_ids": [
+     "s19"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q7",
+    "text": "What does my neighbour Mrs. Kowalski drive right now?",
+    "type": "current",
+    "answer_ids": [
+     "s26"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q8",
+    "text": "Who was my dog's vet on 2025-11-01?",
+    "type": "past",
+    "answer_ids": [
+     "s2"
+    ],
+    "as_of": "2025-11-01"
+   },
+   {
+    "id": "q9",
+    "text": "What was growing in my garden's main bed on 2025-10-01?",
+    "type": "past",
+    "answer_ids": [
+     "s3"
+    ],
+    "as_of": "2025-10-01"
+   },
+   {
+    "id": "q10",
+    "text": "What was my favourite bakery on 2025-11-01?",
+    "type": "past",
+    "answer_ids": [
+     "s4"
+    ],
+    "as_of": "2025-11-01"
+   },
+   {
+    "id": "q11",
+    "text": "What was my dog's training level on 2025-10-10?",
+    "type": "past",
+    "answer_ids": [
+     "s5"
+    ],
+    "as_of": "2025-10-10"
+   },
+   {
+    "id": "q12",
+    "text": "Who is my dog and what is her current training level?",
+    "type": "multi",
+    "answer_ids": [
+     "s1",
+     "s18"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q13",
+    "text": "What are my current favourite bakery and my dog's current vet?",
+    "type": "multi",
+    "answer_ids": [
+     "s16",
+     "s22"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q14",
+    "text": "Which garden additions did I make, my second raised bed and my bird feeder?",
+    "type": "multi",
+    "answer_ids": [
+     "s8",
+     "s23"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q15",
+    "text": "What is my cat's name?",
+    "type": "absent",
+    "answer_ids": [],
+    "as_of": null
+   },
+   {
+    "id": "q16",
+    "text": "What is my community garden plot number in another neighbourhood?",
+    "type": "absent",
+    "answer_ids": [],
+    "as_of": null
+   }
+  ]
+ }
+]

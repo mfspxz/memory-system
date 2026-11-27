@@ -1,0 +1,13 @@
+{
+  "by_kind": {
+    "entity-swap": 66,
+    "negation": 67,
+    "paraphrase": 67
+  },
+  "items": 200,
+  "label_balance": "67/67/66 of 200 — within +/-5% of the 1/3 share",
+  "protocol": "Frozen before first use: this set has not been scored by any system at freeze time.",
+  "set_file": "items.json",
+  "sha256": "2324c944261d05129122fe7b188ce995589c05cfd1872f00a88fbfb429fc66d5",
+  "source": "blind-estate/v3/parts/author_{a,b,c,d}.json (unfrozen authoring parts)"
+}

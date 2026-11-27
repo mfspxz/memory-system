@@ -1,0 +1,11 @@
+set /home/hatch/workspace/city/memory-system/scripts/blind_memory/dev.json: escalations=6 (positives=3), reviews=62 (positives=12)
+set blind-estate/v1/test.json: escalations=86 (positives=6), reviews=1091 (positives=96)
+samples: total=1245, positives=117, negatives=1128
+rules-only on training sets: correct=29, wrong_retirements=16
+variant A: best band=[0.40,0.45] gain=15 wdelta=2 correct=44 wrong=18
+variant B: best band=[0.55,0.60] gain=17 wdelta=2 correct=46 wrong=18
+variant C: no feasible band point
+variant D: no feasible band point
+selected variant B: band=[0.55,0.60] training combined correct=46 wrong=18
+ranking: auc=0.8431 pos_min=0.0133 pos_max=0.8843 neg_median=0.0422
+model written to crates/mneme-head/model/change-head-v2.json

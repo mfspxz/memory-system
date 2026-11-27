@@ -1,0 +1,1045 @@
+[
+  {
+    "scenario": "mateo-calgary-devices",
+    "today": "2026-11-08",
+    "statements": [
+      {
+        "id": "s1",
+        "date": "2025-09-05",
+        "text": "I have a Pixel 8 Pro as my main phone, 128GB in Bay colour, and I use it for everything lol",
+        "replaces": []
+      },
+      {
+        "id": "s2",
+        "date": "2025-09-12",
+        "text": "my laptop is a ThinkPad X1 Carbon Gen 11 w/ 16GB RAM and a 512GB SSD, mostly for coding at home",
+        "replaces": []
+      },
+      {
+        "id": "s3",
+        "date": "2025-09-19",
+        "text": "Im on Rogers for my mobile plan, 60GB for $65/mo, coverage in Calgary is ok i guess",
+        "replaces": []
+      },
+      {
+        "id": "s4",
+        "date": "2025-10-03",
+        "text": "my headphones are Sony WH-1000XM4s, black, I wear em on the C-Train every day",
+        "replaces": []
+      },
+      {
+        "id": "s5",
+        "date": "2025-10-11",
+        "text": "I wear a Pixel Watch 2 as my smartwatch, its the wifi model in a silver case",
+        "replaces": []
+      },
+      {
+        "id": "s6",
+        "date": "2025-10-24",
+        "text": "i got a black silicone strap for my Pixel Watch 2, just a detail bc the stock band was itchy tbh",
+        "replaces": []
+      },
+      {
+        "id": "s7",
+        "date": "2025-11-02",
+        "text": "my sister Sofia has a Pixel 7 as her phone, she lives in Edmonton and texts me pics of her cat",
+        "replaces": []
+      },
+      {
+        "id": "s8",
+        "date": "2025-11-15",
+        "text": "i dropped my Pixel 8 Pro outside Chinook Centre today and cracked the corner of the screen, one-off disaster ngl",
+        "replaces": []
+      },
+      {
+        "id": "s9",
+        "date": "2025-12-06",
+        "text": "i traded in my Pixel 8 Pro and my main phone is now a Pixel 9 Pro XL, 256GB",
+        "replaces": [
+          "s1"
+        ]
+      },
+      {
+        "id": "s10",
+        "date": "2025-12-20",
+        "text": "ich habe meinen ThinkPad auf 32GB RAM und 1TB SSD aufgeruestet, mein Laptop ist jetzt viel schneller",
+        "replaces": [
+          "s2"
+        ]
+      },
+      {
+        "id": "s11",
+        "date": "2026-01-09",
+        "text": "I switched my carrier from Rogers to Telus, my new plan is 100GB for $70/mo",
+        "replaces": [
+          "s3"
+        ]
+      },
+      {
+        "id": "s12",
+        "date": "2026-01-24",
+        "text": "I bought an iPad Air M2 tablet, 11 inch, I use it for recipes in my kitchen, brand new addition to my setup",
+        "replaces": []
+      },
+      {
+        "id": "s13",
+        "date": "2026-02-07",
+        "text": "i lost my Sony WH-1000XM4 headphones on the C-Train today, so i have no headphones rn ugh",
+        "replaces": [
+          "s4"
+        ]
+      },
+      {
+        "id": "s14",
+        "date": "2026-02-14",
+        "text": "I bought Sony WH-1000XM5 headphones to replace the lost ones, so my headphones are now the XM5s",
+        "replaces": [
+          "s13"
+        ]
+      },
+      {
+        "id": "s15",
+        "date": "2026-02-28",
+        "text": "i swapped to a blue nylon strap on my Pixel Watch 2, just the strap colour changed, same watch",
+        "replaces": []
+      },
+      {
+        "id": "s16",
+        "date": "2026-03-13",
+        "text": "my sister Sofia switched her phone from a Pixel 7 to an iPhone 15, she says FaceTime is better",
+        "replaces": [
+          "s7"
+        ]
+      },
+      {
+        "id": "s17",
+        "date": "2026-03-27",
+        "text": "I bought a Kobo Libra Colour e-reader, new gadget for reading in bed, didnt replace anything else i own",
+        "replaces": []
+      },
+      {
+        "id": "s18",
+        "date": "2026-04-10",
+        "text": "i sold my Pixel 9 Pro XL and my main phone is now an iPhone 16 Pro, 256GB",
+        "replaces": [
+          "s9"
+        ]
+      },
+      {
+        "id": "s19",
+        "date": "2026-04-25",
+        "text": "I replaced my ThinkPad X1 Carbon with a Framework Laptop 13, my laptop is now the Framework w/ 32GB RAM",
+        "replaces": [
+          "s10"
+        ]
+      },
+      {
+        "id": "s20",
+        "date": "2026-05-08",
+        "text": "I switched my carrier from Telus to Freedom Mobile, my plan is now 75GB for $45/mo",
+        "replaces": [
+          "s11"
+        ]
+      },
+      {
+        "id": "s21",
+        "date": "2026-05-22",
+        "text": "ich habe ein gruene Lederarmband fuer meine Pixel Watch 2 gekauft, nur das Armband, die Uhr bleibt gleich",
+        "replaces": []
+      },
+      {
+        "id": "s22",
+        "date": "2026-06-05",
+        "text": "i traded in my iPhone 16 Pro and my main phone is now a Pixel 10 Pro, 256GB, back on Android yay",
+        "replaces": [
+          "s18"
+        ]
+      },
+      {
+        "id": "s23",
+        "date": "2026-06-19",
+        "text": "I replaced my Sony WH-1000XM5 headphones with Bose QuietComfort Ultra headphones, my headphones are now the Bose ones",
+        "replaces": [
+          "s14"
+        ]
+      },
+      {
+        "id": "s24",
+        "date": "2026-07-03",
+        "text": "I upgraded my Freedom Mobile plan to 120GB for $55/mo, same carrier, bigger plan",
+        "replaces": [
+          "s20"
+        ]
+      },
+      {
+        "id": "s25",
+        "date": "2026-08-14",
+        "text": "I replaced my Framework Laptop 13 with a MacBook Pro 14 inch M4, my laptop is now the MacBook Pro",
+        "replaces": [
+          "s19"
+        ]
+      },
+      {
+        "id": "s26",
+        "date": "2026-09-11",
+        "text": "i took my Pixel 10 Pro to a repair shop in Kensington for a free battery health check today, just a one-off visit",
+        "replaces": []
+      },
+      {
+        "id": "s27",
+        "date": "2026-09-26",
+        "text": "mein iPad Air hat jetzt eine dunkelblaue Huelle, ich habe nur die Huelle gekauft, das Tablet ist dasselbe",
+        "replaces": []
+      },
+      {
+        "id": "s28",
+        "date": "2026-10-17",
+        "text": "I bought a small USB-C dock for my MacBook Pro for my desk at home, extra accessory, my laptop itself didnt change",
+        "replaces": []
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "text": "What is my main phone right now?",
+        "type": "current",
+        "answer_ids": [
+          "s22"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q2",
+        "text": "What is my laptop right now?",
+        "type": "current",
+        "answer_ids": [
+          "s25"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q3",
+        "text": "What is my current mobile carrier plan?",
+        "type": "current",
+        "answer_ids": [
+          "s24"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q4",
+        "text": "What headphones do I have right now?",
+        "type": "current",
+        "answer_ids": [
+          "s23"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q5",
+        "text": "What tablet do I have?",
+        "type": "current",
+        "answer_ids": [
+          "s12"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q6",
+        "text": "What phone does my sister Sofia have right now?",
+        "type": "current",
+        "answer_ids": [
+          "s16"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q7",
+        "text": "What e-reader do I have?",
+        "type": "current",
+        "answer_ids": [
+          "s17"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q8",
+        "text": "What was my main phone on 2025-10-01?",
+        "type": "past",
+        "answer_ids": [
+          "s1"
+        ],
+        "as_of": "2025-10-01"
+      },
+      {
+        "id": "q9",
+        "text": "What was my laptop on 2026-02-01?",
+        "type": "past",
+        "answer_ids": [
+          "s10"
+        ],
+        "as_of": "2026-02-01"
+      },
+      {
+        "id": "q10",
+        "text": "What was my carrier plan on 2026-02-01?",
+        "type": "past",
+        "answer_ids": [
+          "s11"
+        ],
+        "as_of": "2026-02-01"
+      },
+      {
+        "id": "q11",
+        "text": "What headphones did I have on 2025-11-01?",
+        "type": "past",
+        "answer_ids": [
+          "s4"
+        ],
+        "as_of": "2025-11-01"
+      },
+      {
+        "id": "q12",
+        "text": "Which of my main devices do I have today, including my phone, laptop, tablet and e-reader?",
+        "type": "multi",
+        "answer_ids": [
+          "s22",
+          "s25",
+          "s12",
+          "s17"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q13",
+        "text": "What smartwatch and headphones do I have today?",
+        "type": "multi",
+        "answer_ids": [
+          "s5",
+          "s23"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q14",
+        "text": "What tablet and e-reader do I own today?",
+        "type": "multi",
+        "answer_ids": [
+          "s12",
+          "s17"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q15",
+        "text": "What AirPods model do I own?",
+        "type": "absent",
+        "answer_ids": [],
+        "as_of": null
+      },
+      {
+        "id": "q16",
+        "text": "What is my second work phone?",
+        "type": "absent",
+        "answer_ids": [],
+        "as_of": null
+      }
+    ]
+  },
+  {
+    "scenario": "mateo-calgary-fitness",
+    "today": "2026-11-08",
+    "statements": [
+      {
+        "id": "s1",
+        "date": "2025-09-06",
+        "text": "I eat a regular omnivore diet, lots of chicken and eggs, no restrictions really",
+        "replaces": []
+      },
+      {
+        "id": "s2",
+        "date": "2025-09-13",
+        "text": "Im a member at GoodLife Fitness in Brentwood, I go there for weights 3x a week",
+        "replaces": []
+      },
+      {
+        "id": "s3",
+        "date": "2025-09-20",
+        "text": "my 5k running PB is 28:40, I set it at the Bow River pathway run",
+        "replaces": []
+      },
+      {
+        "id": "s4",
+        "date": "2025-09-27",
+        "text": "my race goal is to finish a 10k race in Calgary next spring, thats what Im training for",
+        "replaces": []
+      },
+      {
+        "id": "s5",
+        "date": "2025-10-04",
+        "text": "I run 4 times a week as my normal training routine, mostly mornings before work",
+        "replaces": []
+      },
+      {
+        "id": "s6",
+        "date": "2025-10-18",
+        "text": "i switched my diet to vegetarian, no meat anymore, still eating eggs and dairy tho",
+        "replaces": [
+          "s1"
+        ]
+      },
+      {
+        "id": "s7",
+        "date": "2025-11-01",
+        "text": "ich habe meine 5k Bestzeit auf 27:15 verbessert, mein neuer PB ist 27:15",
+        "replaces": [
+          "s3"
+        ]
+      },
+      {
+        "id": "s8",
+        "date": "2025-11-15",
+        "text": "I switched my gym membership from GoodLife to Anytime Fitness in Dalhousie, closer to my place",
+        "replaces": [
+          "s2"
+        ]
+      },
+      {
+        "id": "s9",
+        "date": "2025-11-29",
+        "text": "i added a Saturday yoga class at my gym, extra thing on top of my usual training, nothing else changed",
+        "replaces": []
+      },
+      {
+        "id": "s10",
+        "date": "2025-12-13",
+        "text": "my friend Jonas eats a keto diet, he told me he lost 5kg on it",
+        "replaces": []
+      },
+      {
+        "id": "s11",
+        "date": "2026-01-03",
+        "text": "I changed my race goal from a 10k to a half marathon, my goal is now the Calgary half marathon",
+        "replaces": [
+          "s4"
+        ]
+      },
+      {
+        "id": "s12",
+        "date": "2026-01-17",
+        "text": "my 5k PB is now 26:02, i beat my old time at a winter fun run lol",
+        "replaces": [
+          "s7"
+        ]
+      },
+      {
+        "id": "s13",
+        "date": "2026-01-31",
+        "text": "i sprained my ankle on an icy sidewalk in Kensington and Im sidelined, I cant run at all rn",
+        "replaces": [
+          "s5"
+        ]
+      },
+      {
+        "id": "s14",
+        "date": "2026-02-14",
+        "text": "my friend Jonas quit keto and his diet is now regular omnivore again, he missed bread too much",
+        "replaces": [
+          "s10"
+        ]
+      },
+      {
+        "id": "s15",
+        "date": "2026-02-28",
+        "text": "I ran a one-off charity 5k in a costume at Prince's Island Park today, just for fun, not a PB attempt",
+        "replaces": []
+      },
+      {
+        "id": "s16",
+        "date": "2026-03-14",
+        "text": "mein Knochel ist geheilt und ich laufe wieder, Im back to running 4 times a week as my training routine",
+        "replaces": [
+          "s13"
+        ]
+      },
+      {
+        "id": "s17",
+        "date": "2026-03-28",
+        "text": "i went back to a regular omnivore diet, eating meat again, vegetarian didnt work for me",
+        "replaces": [
+          "s6"
+        ]
+      },
+      {
+        "id": "s18",
+        "date": "2026-04-11",
+        "text": "my 5k PB is now 24:48, smashed it at the spring pathway race",
+        "replaces": [
+          "s12"
+        ]
+      },
+      {
+        "id": "s19",
+        "date": "2026-04-25",
+        "text": "I cancelled my Anytime Fitness membership and my gym is now a home gym in my garage, I train at home",
+        "replaces": [
+          "s8"
+        ]
+      },
+      {
+        "id": "s20",
+        "date": "2026-05-09",
+        "text": "I added swimming on Sundays at the YMCA pool, extra cross-training I just started, my running stays the same",
+        "replaces": []
+      },
+      {
+        "id": "s21",
+        "date": "2026-05-23",
+        "text": "i switched my diet to vegan, no meat, eggs or dairy at all now",
+        "replaces": [
+          "s17"
+        ]
+      },
+      {
+        "id": "s22",
+        "date": "2026-06-06",
+        "text": "I changed my race goal from a half marathon to a full marathon, my goal is now a full marathon",
+        "replaces": [
+          "s11"
+        ]
+      },
+      {
+        "id": "s23",
+        "date": "2026-06-20",
+        "text": "my running shoes are bright orange Nike Pegasus, just noting the colour bc I keep losing em in pics",
+        "replaces": []
+      },
+      {
+        "id": "s24",
+        "date": "2026-07-04",
+        "text": "my 5k PB is now 23:57, new best at the Canada Day run in Calgary",
+        "replaces": [
+          "s18"
+        ]
+      },
+      {
+        "id": "s25",
+        "date": "2026-08-15",
+        "text": "I rejoined a gym and Im now a member at F45 Training in Bridgeland, I left my home gym setup behind",
+        "replaces": [
+          "s19"
+        ]
+      },
+      {
+        "id": "s26",
+        "date": "2026-09-12",
+        "text": "ich bin wieder zu einer vegetarischen Ernaehrung zurueck, mein diet is vegetarian again, no meat but eggs and dairy ok",
+        "replaces": [
+          "s21"
+        ]
+      },
+      {
+        "id": "s27",
+        "date": "2026-09-26",
+        "text": "I bought a foam roller for recovery at home, small addition, my training and diet didnt change bc of it",
+        "replaces": []
+      },
+      {
+        "id": "s28",
+        "date": "2026-10-24",
+        "text": "i did a one-off cold plunge at a lake near Calgary today, brutal and fun, just a single time thing",
+        "replaces": []
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "text": "What is my current diet style?",
+        "type": "current",
+        "answer_ids": [
+          "s26"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q2",
+        "text": "What gym am I a member of right now?",
+        "type": "current",
+        "answer_ids": [
+          "s25"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q3",
+        "text": "What is my current 5k running PB?",
+        "type": "current",
+        "answer_ids": [
+          "s24"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q4",
+        "text": "What is my current race goal?",
+        "type": "current",
+        "answer_ids": [
+          "s22"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q5",
+        "text": "What is my normal training routine right now?",
+        "type": "current",
+        "answer_ids": [
+          "s16"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q6",
+        "text": "What diet does my friend Jonas follow right now?",
+        "type": "current",
+        "answer_ids": [
+          "s14"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q7",
+        "text": "What extra cross-training did I add on Sundays?",
+        "type": "current",
+        "answer_ids": [
+          "s20"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q8",
+        "text": "What was my diet on 2025-09-20?",
+        "type": "past",
+        "answer_ids": [
+          "s1"
+        ],
+        "as_of": "2025-09-20"
+      },
+      {
+        "id": "q9",
+        "text": "What was my 5k PB on 2025-12-01?",
+        "type": "past",
+        "answer_ids": [
+          "s7"
+        ],
+        "as_of": "2025-12-01"
+      },
+      {
+        "id": "q10",
+        "text": "What gym was I a member of on 2026-01-01?",
+        "type": "past",
+        "answer_ids": [
+          "s8"
+        ],
+        "as_of": "2026-01-01"
+      },
+      {
+        "id": "q11",
+        "text": "What was my race goal on 2025-11-01?",
+        "type": "past",
+        "answer_ids": [
+          "s4"
+        ],
+        "as_of": "2025-11-01"
+      },
+      {
+        "id": "q12",
+        "text": "What are my current diet and race goal?",
+        "type": "multi",
+        "answer_ids": [
+          "s26",
+          "s22"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q13",
+        "text": "What are my current gym and 5k PB?",
+        "type": "multi",
+        "answer_ids": [
+          "s25",
+          "s24"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q14",
+        "text": "Which extra activities did I add, my yoga class and my Sunday swimming?",
+        "type": "multi",
+        "answer_ids": [
+          "s9",
+          "s20"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q15",
+        "text": "What is my current marathon finishing time?",
+        "type": "absent",
+        "answer_ids": [],
+        "as_of": null
+      },
+      {
+        "id": "q16",
+        "text": "What protein powder brand do I use every day?",
+        "type": "absent",
+        "answer_ids": [],
+        "as_of": null
+      }
+    ]
+  },
+  {
+    "scenario": "mateo-calgary-dog-garden",
+    "today": "2026-11-08",
+    "statements": [
+      {
+        "id": "s1",
+        "date": "2025-09-07",
+        "text": "my dog is Nala, a 3 year old Australian shepherd, shes my dog and lives with me in Calgary",
+        "replaces": []
+      },
+      {
+        "id": "s2",
+        "date": "2025-09-14",
+        "text": "Nala's vet is Dr. Patel at Brentwood Veterinary Clinic, thats where I take my dog",
+        "replaces": []
+      },
+      {
+        "id": "s3",
+        "date": "2025-09-21",
+        "text": "my garden's main bed is growing tomatoes this season, thats my main crop in bed 1",
+        "replaces": []
+      },
+      {
+        "id": "s4",
+        "date": "2025-09-28",
+        "text": "my favourite bakery is Manuel Latruwe in Kensington, I go there for sourdough every weekend",
+        "replaces": []
+      },
+      {
+        "id": "s5",
+        "date": "2025-10-05",
+        "text": "Nala only knows sit as a command, her training level is basically beginner, my dog hasnt learned much yet",
+        "replaces": []
+      },
+      {
+        "id": "s6",
+        "date": "2025-10-19",
+        "text": "my neighbour Mr. Henderson next door drives a red pickup truck, I see it on our street in Dalhousie",
+        "replaces": []
+      },
+      {
+        "id": "s7",
+        "date": "2025-11-02",
+        "text": "Nala eats Acana kibble as her dog food, thats the brand I feed my dog",
+        "replaces": []
+      },
+      {
+        "id": "s8",
+        "date": "2025-11-16",
+        "text": "i added a second raised bed to my garden, brand new bed 2, my first bed didnt change",
+        "replaces": []
+      },
+      {
+        "id": "s9",
+        "date": "2025-11-30",
+        "text": "Nala graduated from beginner training and my dog now knows sit, stay and recall reliably, she completed basic training",
+        "replaces": [
+          "s5"
+        ]
+      },
+      {
+        "id": "s10",
+        "date": "2025-12-14",
+        "text": "ich habe einen Kompostbehaelter fuer meinen Garten gekauft, eine neue Ergaenzung, meine Beete bleiben gleich",
+        "replaces": []
+      },
+      {
+        "id": "s11",
+        "date": "2026-01-11",
+        "text": "I switched Nala's vet to Dr. Nguyen at Dalhousie Pet Clinic, my dog's vet is now Dr. Nguyen",
+        "replaces": [
+          "s2"
+        ]
+      },
+      {
+        "id": "s12",
+        "date": "2026-01-25",
+        "text": "my neighbour Mr. Henderson sold his red pickup and he now drives a blue SUV",
+        "replaces": [
+          "s6"
+        ]
+      },
+      {
+        "id": "s13",
+        "date": "2026-02-08",
+        "text": "Nala escaped my yard for an hour today and I found her at the dog park, scary one-off event tbh",
+        "replaces": []
+      },
+      {
+        "id": "s14",
+        "date": "2026-02-22",
+        "text": "for this spring season my garden's main bed is growing carrots, I replaced the tomatoes in bed 1 with carrots",
+        "replaces": [
+          "s3"
+        ]
+      },
+      {
+        "id": "s15",
+        "date": "2026-03-08",
+        "text": "my favourite bakery Manuel Latruwe closed down permanently, so I have no favourite bakery rn, it shut last week",
+        "replaces": [
+          "s4"
+        ]
+      },
+      {
+        "id": "s16",
+        "date": "2026-03-22",
+        "text": "my new favourite bakery is Corbeaux Bakehouse downtown, I go there now for sourdough",
+        "replaces": [
+          "s15"
+        ]
+      },
+      {
+        "id": "s17",
+        "date": "2026-04-05",
+        "text": "I switched Nala's food from Acana to Orijen kibble, my dog now eats Orijen",
+        "replaces": [
+          "s7"
+        ]
+      },
+      {
+        "id": "s18",
+        "date": "2026-04-19",
+        "text": "Nala learned advanced off-leash heel work and my dog completed advanced training, her training level is now advanced",
+        "replaces": [
+          "s9"
+        ]
+      },
+      {
+        "id": "s19",
+        "date": "2026-05-03",
+        "text": "my neighbour Mr. Henderson moved away and my new neighbour is Mrs. Kowalski, she moved in next door",
+        "replaces": [
+          "s12"
+        ]
+      },
+      {
+        "id": "s20",
+        "date": "2026-05-17",
+        "text": "for this summer season my garden's main bed is growing zucchini, I replaced the carrots in bed 1 with zucchini",
+        "replaces": [
+          "s14"
+        ]
+      },
+      {
+        "id": "s21",
+        "date": "2026-05-31",
+        "text": "Nala has a purple collar now, I bought her a new collar colour, just a detail about my dog",
+        "replaces": []
+      },
+      {
+        "id": "s22",
+        "date": "2026-06-14",
+        "text": "I switched Nala's vet to Dr. Smith at Bow Trail Animal Hospital, my dog's vet is now Dr. Smith",
+        "replaces": [
+          "s11"
+        ]
+      },
+      {
+        "id": "s23",
+        "date": "2026-06-28",
+        "text": "i added a bird feeder to my garden, new little addition, my beds and crops didnt change",
+        "replaces": []
+      },
+      {
+        "id": "s24",
+        "date": "2026-07-12",
+        "text": "meine neue Nachbarin Mrs. Kowalski faehrt ein weisses Fahrrad, ich sehe es jeden Morgen vor ihrem Haus",
+        "replaces": []
+      },
+      {
+        "id": "s25",
+        "date": "2026-08-09",
+        "text": "for this fall season my garden's main bed is growing kale, I replaced the zucchini in bed 1 with kale",
+        "replaces": [
+          "s20"
+        ]
+      },
+      {
+        "id": "s26",
+        "date": "2026-08-23",
+        "text": "my new neighbour Mrs. Kowalski now drives a grey hatchback car, she sold her white bicycle",
+        "replaces": [
+          "s24"
+        ]
+      },
+      {
+        "id": "s27",
+        "date": "2026-09-20",
+        "text": "I took Nala to a one-off sheep herding trial near Cochrane today, just a fun single day for my dog",
+        "replaces": []
+      },
+      {
+        "id": "s28",
+        "date": "2026-10-18",
+        "text": "my garden shed is painted green now, I repainted it last weekend, just the shed colour detail",
+        "replaces": []
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Who is my dog's current vet?",
+        "type": "current",
+        "answer_ids": [
+          "s22"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q2",
+        "text": "What is my dog's current training level?",
+        "type": "current",
+        "answer_ids": [
+          "s18"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q3",
+        "text": "What is growing in my garden's main bed this season?",
+        "type": "current",
+        "answer_ids": [
+          "s25"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q4",
+        "text": "What is my favourite bakery right now?",
+        "type": "current",
+        "answer_ids": [
+          "s16"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q5",
+        "text": "What food does my dog Nala eat right now?",
+        "type": "current",
+        "answer_ids": [
+          "s17"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q6",
+        "text": "Who is my neighbour right now?",
+        "type": "current",
+        "answer_ids": [
+          "s19"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q7",
+        "text": "What does my neighbour Mrs. Kowalski drive right now?",
+        "type": "current",
+        "answer_ids": [
+          "s26"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q8",
+        "text": "Who was my dog's vet on 2025-11-01?",
+        "type": "past",
+        "answer_ids": [
+          "s2"
+        ],
+        "as_of": "2025-11-01"
+      },
+      {
+        "id": "q9",
+        "text": "What was growing in my garden's main bed on 2025-10-01?",
+        "type": "past",
+        "answer_ids": [
+          "s3"
+        ],
+        "as_of": "2025-10-01"
+      },
+      {
+        "id": "q10",
+        "text": "What was my favourite bakery on 2025-11-01?",
+        "type": "past",
+        "answer_ids": [
+          "s4"
+        ],
+        "as_of": "2025-11-01"
+      },
+      {
+        "id": "q11",
+        "text": "What was my dog's training level on 2025-10-10?",
+        "type": "past",
+        "answer_ids": [
+          "s5"
+        ],
+        "as_of": "2025-10-10"
+      },
+      {
+        "id": "q12",
+        "text": "Who is my dog and what is her current training level?",
+        "type": "multi",
+        "answer_ids": [
+          "s1",
+          "s18"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q13",
+        "text": "What are my current favourite bakery and my dog's current vet?",
+        "type": "multi",
+        "answer_ids": [
+          "s16",
+          "s22"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q14",
+        "text": "Which garden additions did I make, my second raised bed and my bird feeder?",
+        "type": "multi",
+        "answer_ids": [
+          "s8",
+          "s23"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q15",
+        "text": "What is my cat's name?",
+        "type": "absent",
+        "answer_ids": [],
+        "as_of": null
+      },
+      {
+        "id": "q16",
+        "text": "What is my community garden plot number in another neighbourhood?",
+        "type": "absent",
+        "answer_ids": [],
+        "as_of": null
+      }
+    ]
+  }
+]

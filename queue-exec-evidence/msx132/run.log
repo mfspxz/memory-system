@@ -1,0 +1,8 @@
+A = system=hybrid mode=question
+B = system=mem0 mode=question
+paired questions: 192 (A 192, B 192)
+top1       n=192  A 0.5312  B 0.3906  diff +0.1406  95% CI [+0.0469, +0.2344]  p=0.0050
+top3       n=192  A 0.6823  B 0.7188  diff -0.0365  95% CI [-0.1042, +0.0312]  p=0.3332
+hit@10     n=167  A -0.0000  B 0.1078  diff -0.1078  95% CI [-0.1737, -0.0479]  p=0.0010
+recall@10  n=167  A 0.7889  B 0.9182  diff -0.1292  95% CI [-0.1931, -0.0674]  p=0.0000
+wrote queue-exec-evidence/msx132/paired-bootstrap.json

@@ -1,0 +1,14 @@
+{
+  "frozen_at": "2026-11-23T10:25:34Z",
+  "protocol": "Frozen before any scored run on this set. Scored once per decision; per-item misses on this split are refused by the harness.",
+  "questions": 195,
+  "questions_by_type": {
+    "absent": 24,
+    "current": 93,
+    "multi": 24,
+    "past": 54
+  },
+  "set_file": "test_donor_v2.json",
+  "sha256": "edbf8faee254bc5b2d7bb4ae47e756cce977ae17d0cf8a0db1c26925232c8c94",
+  "summary": "12 scenarios, 309 statements, 112 replaces-pairs, 195 questions"
+}

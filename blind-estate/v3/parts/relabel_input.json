@@ -1,0 +1,2606 @@
+[
+ {
+  "questions": [
+   {
+    "answer_ids": [],
+    "as_of": null,
+    "id": "q1",
+    "text": "What days and times do you currently sell at the market?",
+    "type": "current"
+   },
+   {
+    "answer_ids": [],
+    "as_of": null,
+    "id": "q2",
+    "text": "What day do you currently do your delivery round to the cafes?",
+    "type": "current"
+   },
+   {
+    "answer_ids": [],
+    "as_of": null,
+    "id": "q3",
+    "text": "What days did you sell at the market back in February 2026?",
+    "type": "past"
+   },
+   {
+    "answer_ids": [],
+    "as_of": null,
+    "id": "q4",
+    "text": "Which recurring commitments do you currently have for prep shifts and the delivery round?",
+    "type": "multi"
+   },
+   {
+    "answer_ids": [],
+    "as_of": null,
+    "id": "q5",
+    "text": "What is your regular Sunday market selling schedule?",
+    "type": "absent"
+   }
+  ],
+  "scenario": "ruth-winnipeg-bakery",
+  "statements": [
+   {
+    "date": "2026-02-02",
+    "id": "s1",
+    "replaces": [],
+    "text": "I sell at the St. Boniface market every Wednesday and Saturday from 8am to 2pm."
+   },
+   {
+    "date": "2026-02-06",
+    "id": "s2",
+    "replaces": [],
+    "text": "I take my blood pressure pill every morning at 7am before breakfast."
+   },
+   {
+    "date": "2026-02-09",
+    "id": "s3",
+    "replaces": [],
+    "text": "I am allergic to peanuts, so I keep peanut products out of my stall entirely and carry my EpiPen on market days."
+   },
+   {
+    "date": "2026-02-13",
+    "id": "s4",
+    "replaces": [],
+    "text": "I do my flour and bread delivery round to the cafes every Tuesday, starting at 7:30am."
+   },
+   {
+    "date": "2026-02-17",
+    "id": "s5",
+    "replaces": [],
+    "text": "My prep shifts at the community kitchen are every Monday and Thursday evening."
+   },
+   {
+    "date": "2026-02-21",
+    "id": "s6",
+    "replaces": [],
+    "text": "My sister Marie sells at the market every Friday. That is her stall day, not mine."
+   },
+   {
+    "date": "2026-02-25",
+    "id": "s7",
+    "replaces": [],
+    "text": "Saturday market was busy again. I brought extra rye loaves, like I usually do on Saturdays."
+   },
+   {
+    "date": "2026-03-04",
+    "id": "s8",
+    "replaces": [],
+    "text": "For this week only, I swapped my Saturday market spot to Sunday because of a family wedding. It is just a one-week temporary swap."
+   },
+   {
+    "date": "2026-03-11",
+    "id": "s9",
+    "replaces": [],
+    "text": "I did a one-off pop-up stall at the library fair on Sunday, March 15. It was a single guest spot, not a regular thing."
+   },
+   {
+    "date": "2026-03-18",
+    "id": "s10",
+    "replaces": [],
+    "text": "Starting in April, the market is moving my days. I will sell every Tuesday and Saturday from 8am to 2pm instead of Wednesdays."
+   },
+   {
+    "date": "2026-03-25",
+    "id": "s11",
+    "replaces": [],
+    "text": "I teach a sourdough class every Sunday afternoon at 2pm at the community centre."
+   },
+   {
+    "date": "2026-04-03",
+    "id": "s12",
+    "replaces": [],
+    "text": "I meet my bookkeeper every first Friday morning of the month to go over the stall accounts."
+   },
+   {
+    "date": "2026-04-10",
+    "id": "s13",
+    "replaces": [],
+    "text": "Tuesday delivery round went well today. The cafe on Corydon took extra sourdough, as they often do."
+   },
+   {
+    "date": "2026-04-17",
+    "id": "s14",
+    "replaces": [],
+    "text": "I strained my wrist. The doctor said no lifting trays heavier than five kilos until it heals."
+   },
+   {
+    "date": "2026-04-24",
+    "id": "s15",
+    "replaces": [],
+    "text": "Monday evening prep at the community kitchen was cancelled this week only because of the holiday. Back to normal next week."
+   },
+   {
+    "date": "2026-05-06",
+    "id": "s16",
+    "replaces": [],
+    "text": "From this month, my delivery round moves from Tuesday to every Thursday, still starting at 7:30am, because the cafes changed their ordering day."
+   },
+   {
+    "date": "2026-05-13",
+    "id": "s17",
+    "replaces": [],
+    "text": "Tuesday market felt strange at first but the morning crowd found me fine and the rye sold out."
+   },
+   {
+    "date": "2026-05-20",
+    "id": "s18",
+    "replaces": [],
+    "text": "The doctor moved my blood pressure pill. I now take it every evening at 8pm with supper, not in the morning."
+   },
+   {
+    "date": "2026-06-03",
+    "id": "s19",
+    "replaces": [],
+    "text": "This week only, my Thursday delivery round slipped to Friday because the truck was in for repair. Temporary, just this once."
+   },
+   {
+    "date": "2026-07-08",
+    "id": "s20",
+    "replaces": [],
+    "text": "I sell at the St. Boniface market every Friday and Saturday from 9am to 3pm."
+   },
+   {
+    "date": "2026-07-15",
+    "id": "s21",
+    "replaces": [],
+    "text": "Sunday class had a full room today. The students finally got their starters to rise properly."
+   },
+   {
+    "date": "2026-07-22",
+    "id": "s22",
+    "replaces": [],
+    "text": "My neighbour Tom sells at the market every Wednesday. He waves me over for coffee when I drop off his loaf."
+   },
+   {
+    "date": "2026-08-05",
+    "id": "s23",
+    "replaces": [],
+    "text": "I took a one-off guest stall at the folk festival on Saturday, August 8. Just that single day."
+   },
+   {
+    "date": "2026-08-19",
+    "id": "s24",
+    "replaces": [],
+    "text": "My sourdough class has moved. I now teach it every Wednesday evening at 6:30pm at the community centre, instead of Sunday afternoons."
+   },
+   {
+    "date": "2026-09-02",
+    "id": "s25",
+    "replaces": [],
+    "text": "Prep at the community kitchen was hectic tonight. Thursday's crew left us extra onions to work through, as usual."
+   },
+   {
+    "date": "2026-09-16",
+    "id": "s26",
+    "replaces": [],
+    "text": "The doctor cleared my wrist today. I can lift normal trays again with no weight restriction."
+   },
+   {
+    "date": "2026-09-30",
+    "id": "s27",
+    "replaces": [],
+    "text": "A customer asked about nuts again. I told her I still keep peanuts out of everything because of my allergy."
+   },
+   {
+    "date": "2026-10-07",
+    "id": "s28",
+    "replaces": [],
+    "text": "Bookkeeper meeting went fine on Friday morning. She says the stall is ahead of last year."
+   },
+   {
+    "date": "2026-10-21",
+    "id": "s29",
+    "replaces": [],
+    "text": "Thursday delivery round is my favourite drive now. The autumn light on the river road is lovely."
+   }
+  ],
+  "today": "2026-11-01"
+ },
+ {
+  "questions": [
+   {
+    "answer_ids": [],
+    "as_of": null,
+    "id": "q1",
+    "text": "When and where does the choir currently rehearse?",
+    "type": "current"
+   },
+   {
+    "answer_ids": [],
+    "as_of": null,
+    "id": "q2",
+    "text": "What day does the alto sectional currently meet?",
+    "type": "current"
+   },
+   {
+    "answer_ids": [],
+    "as_of": null,
+    "id": "q3",
+    "text": "When did choir rehearsals happen back in February 2026?",
+    "type": "past"
+   },
+   {
+    "answer_ids": [],
+    "as_of": null,
+    "id": "q4",
+    "text": "Which recurring singing commitments do you currently have with the main choir and the care home group?",
+    "type": "multi"
+   },
+   {
+    "answer_ids": [],
+    "as_of": null,
+    "id": "q5",
+    "text": "What is your regular Friday evening choir rehearsal schedule?",
+    "type": "absent"
+   }
+  ],
+  "scenario": "ruth-winnipeg-choir",
+  "statements": [
+   {
+    "date": "2026-02-03",
+    "id": "s1",
+    "replaces": [],
+    "text": "Choir rehearses every Tuesday and Thursday from 7pm to 9pm at St. Mary's church hall."
+   },
+   {
+    "date": "2026-02-07",
+    "id": "s2",
+    "replaces": [],
+    "text": "I take an antihistamine tablet every rehearsal evening at 6pm because the hall dust sets off my allergies."
+   },
+   {
+    "date": "2026-02-11",
+    "id": "s3",
+    "replaces": [],
+    "text": "I am allergic to lilies, so the choir keeps lilies off the stage and out of the hall for me."
+   },
+   {
+    "date": "2026-02-15",
+    "id": "s4",
+    "replaces": [],
+    "text": "Our alto sectional rehearses every Monday at 6pm in the small room at the hall."
+   },
+   {
+    "date": "2026-02-19",
+    "id": "s5",
+    "replaces": [],
+    "text": "I sing with the care home group every Saturday at 10am. We do the old hymns for the residents."
+   },
+   {
+    "date": "2026-02-23",
+    "id": "s6",
+    "replaces": [],
+    "text": "Helen, our conductor, runs her other choir every Wednesday evening. That is her group, I do not sing in it."
+   },
+   {
+    "date": "2026-02-27",
+    "id": "s7",
+    "replaces": [],
+    "text": "Tuesday rehearsal ran long tonight. We finally nailed the bridge in the Faure piece."
+   },
+   {
+    "date": "2026-03-05",
+    "id": "s8",
+    "replaces": [],
+    "text": "For this week only, Thursday rehearsal moved to Friday because the hall was booked for a funeral. Temporary, just this week."
+   },
+   {
+    "date": "2026-03-12",
+    "id": "s9",
+    "replaces": [],
+    "text": "I made a one-off guest appearance with the university choir on Sunday, March 15. A single concert, not a regular commitment."
+   },
+   {
+    "date": "2026-03-19",
+    "id": "s10",
+    "replaces": [],
+    "text": "Starting in April, choir rehearsals change. We will rehearse every Monday and Thursday from 7pm to 9pm at St. Mary's church hall, instead of Tuesdays."
+   },
+   {
+    "date": "2026-03-26",
+    "id": "s11",
+    "replaces": [],
+    "text": "Saturday at the care home was sweet. Mrs. Kowalski sang along to every hymn this week."
+   },
+   {
+    "date": "2026-04-02",
+    "id": "s12",
+    "replaces": [],
+    "text": "Thursday rehearsal was cancelled this week only because Helen had the flu. Just the one cancellation."
+   },
+   {
+    "date": "2026-04-09",
+    "id": "s13",
+    "replaces": [],
+    "text": "The choir committee, which I sit on, meets every first Tuesday of the month at 5pm before rehearsal season planning."
+   },
+   {
+    "date": "2026-04-16",
+    "id": "s14",
+    "replaces": [],
+    "text": "I twisted my knee on the ice. The doctor said I must sit during long rehearsals and not stand for more than twenty minutes at a time."
+   },
+   {
+    "date": "2026-04-23",
+    "id": "s15",
+    "replaces": [],
+    "text": "Monday sectional focused on the alto line in the second movement today. Tricky interval, but we got it."
+   },
+   {
+    "date": "2026-05-07",
+    "id": "s16",
+    "replaces": [],
+    "text": "Our alto sectional has moved from Monday. It now meets every Wednesday at 6pm in the small room."
+   },
+   {
+    "date": "2026-05-14",
+    "id": "s17",
+    "replaces": [],
+    "text": "This Saturday only, care home singing moved to Sunday morning because of their family day. A one-time swap."
+   },
+   {
+    "date": "2026-05-21",
+    "id": "s18",
+    "replaces": [],
+    "text": "The doctor switched my antihistamine routine. I now take the tablet every morning at 8am, not on rehearsal evenings."
+   },
+   {
+    "date": "2026-06-04",
+    "id": "s19",
+    "replaces": [],
+    "text": "Rehearsal started an hour early this Thursday only, at 6pm, so we could finish before the storm. Just this once."
+   },
+   {
+    "date": "2026-07-09",
+    "id": "s20",
+    "replaces": [],
+    "text": "Choir rehearses every Monday and Thursday from 7:30pm to 9:30pm at the community arts centre on Portage."
+   },
+   {
+    "date": "2026-07-16",
+    "id": "s21",
+    "replaces": [],
+    "text": "My friend Agnes sings in a barbershop group every Friday evening. I just go to watch sometimes."
+   },
+   {
+    "date": "2026-07-23",
+    "id": "s22",
+    "replaces": [],
+    "text": "Wednesday sectional was small this week, only five altos, but the blend was lovely."
+   },
+   {
+    "date": "2026-08-06",
+    "id": "s23",
+    "replaces": [],
+    "text": "I sang a one-off solo at the summer festival on Saturday, August 8. Just that single performance."
+   },
+   {
+    "date": "2026-08-20",
+    "id": "s24",
+    "replaces": [],
+    "text": "Care home singing was moved indoors today because of the rain. The residents still joined in from their chairs."
+   },
+   {
+    "date": "2026-09-03",
+    "id": "s25",
+    "replaces": [],
+    "text": "The choir committee now meets every first Monday of the month at 5pm, instead of the first Tuesday."
+   },
+   {
+    "date": "2026-09-17",
+    "id": "s26",
+    "replaces": [],
+    "text": "Physio discharged my knee today. I can stand through full rehearsals again with no time limit."
+   },
+   {
+    "date": "2026-09-24",
+    "id": "s27",
+    "replaces": [],
+    "text": "Someone brought lilies to the arts centre and I had to ask them to take them out. My lily allergy is still very much a thing."
+   },
+   {
+    "date": "2026-10-08",
+    "id": "s28",
+    "replaces": [],
+    "text": "Thursday rehearsal at the arts centre is settling in. The acoustics in the big room are much kinder to the altos."
+   },
+   {
+    "date": "2026-10-22",
+    "id": "s29",
+    "replaces": [],
+    "text": "Saturday care home singing had a birthday in it today. We added Happy Birthday to the hymns."
+   }
+  ],
+  "today": "2026-11-01"
+ },
+ {
+  "questions": [
+   {
+    "answer_ids": [],
+    "as_of": null,
+    "id": "q1",
+    "text": "When and where are your league games currently played?",
+    "type": "current"
+   },
+   {
+    "answer_ids": [],
+    "as_of": null,
+    "id": "q2",
+    "text": "What days do you currently work your warehouse shifts?",
+    "type": "current"
+   },
+   {
+    "answer_ids": [],
+    "as_of": null,
+    "id": "q3",
+    "text": "When were your league games back in February 2026?",
+    "type": "past"
+   },
+   {
+    "answer_ids": [],
+    "as_of": null,
+    "id": "q4",
+    "text": "Which recurring hockey commitments do you currently have for team practice and the goalie clinic?",
+    "type": "multi"
+   },
+   {
+    "answer_ids": [],
+    "as_of": null,
+    "id": "q5",
+    "text": "What is your regular Thursday league game schedule?",
+    "type": "absent"
+   }
+  ],
+  "scenario": "pavel-regina-hockey",
+  "statements": [
+   {
+    "date": "2026-02-02",
+    "id": "s1",
+    "replaces": [],
+    "text": "Our league games are every Wednesday and Friday at 9pm at Eastview Arena."
+   },
+   {
+    "date": "2026-02-05",
+    "id": "s2",
+    "replaces": [],
+    "text": "I use my asthma inhaler thirty minutes before every game, as the doctor told me to."
+   },
+   {
+    "date": "2026-02-09",
+    "id": "s3",
+    "replaces": [],
+    "text": "I am allergic to shellfish, so I skip the shrimp at team dinners and tell the restaurant every time."
+   },
+   {
+    "date": "2026-02-12",
+    "id": "s4",
+    "replaces": [],
+    "text": "My warehouse shifts are every Monday, Tuesday, Thursday and Friday from 6am to 2pm."
+   },
+   {
+    "date": "2026-02-16",
+    "id": "s5",
+    "replaces": [],
+    "text": "Team practice is every Sunday at 7pm at Eastview Arena."
+   },
+   {
+    "date": "2026-02-20",
+    "id": "s6",
+    "replaces": [],
+    "text": "My brother Anton plays in his league every Tuesday night. That is his team, not mine."
+   },
+   {
+    "date": "2026-02-24",
+    "id": "s7",
+    "replaces": [],
+    "text": "Wednesday's game went to overtime. My legs were dead by the third period, like most Wednesdays."
+   },
+   {
+    "date": "2026-03-03",
+    "id": "s8",
+    "replaces": [],
+    "text": "For this week only, our Friday game moved to Saturday because of a tournament booking. Temporary, just this week."
+   },
+   {
+    "date": "2026-03-10",
+    "id": "s9",
+    "replaces": [],
+    "text": "I refereed a one-off kids' game on Sunday, March 15 as a favour. A single time, not a regular job."
+   },
+   {
+    "date": "2026-03-17",
+    "id": "s10",
+    "replaces": [],
+    "text": "Starting in April, our league games change. We will play every Tuesday and Friday at 9pm at Eastview Arena, instead of Wednesdays."
+   },
+   {
+    "date": "2026-03-24",
+    "id": "s11",
+    "replaces": [],
+    "text": "I go to a goalie clinic every Saturday morning at 9am at the community rink."
+   },
+   {
+    "date": "2026-04-01",
+    "id": "s12",
+    "replaces": [],
+    "text": "Sunday practice was cancelled this week only because the ice plant broke down. Just the one week."
+   },
+   {
+    "date": "2026-04-08",
+    "id": "s13",
+    "replaces": [],
+    "text": "Friday warehouse shift was brutal today. The truck was late again, same as most Fridays lately."
+   },
+   {
+    "date": "2026-04-15",
+    "id": "s14",
+    "replaces": [],
+    "text": "I hurt my shoulder at practice. The doctor said no body checking and no overhead lifting at the warehouse until it heals."
+   },
+   {
+    "date": "2026-04-22",
+    "id": "s15",
+    "replaces": [],
+    "text": "Tuesday's game was chippy. We won 3-2 and I stayed out of the corners to protect my shoulder."
+   },
+   {
+    "date": "2026-05-05",
+    "id": "s16",
+    "replaces": [],
+    "text": "My warehouse shifts have changed. I now work every Monday, Wednesday and Friday from 6am to 2pm, instead of four days a week."
+   },
+   {
+    "date": "2026-05-12",
+    "id": "s17",
+    "replaces": [],
+    "text": "Saturday clinic worked on glove saves today. Coach says my recovery is getting quicker."
+   },
+   {
+    "date": "2026-05-19",
+    "id": "s18",
+    "replaces": [],
+    "text": "The respirologist said I no longer need the inhaler before games. I only carry it now in case I need it."
+   },
+   {
+    "date": "2026-06-02",
+    "id": "s19",
+    "replaces": [],
+    "text": "This week only, my Wednesday warehouse shift swapped to Thursday for a stock count. Temporary, just this once."
+   },
+   {
+    "date": "2026-07-07",
+    "id": "s20",
+    "replaces": [],
+    "text": "Our league games are every Tuesday and Saturday at 8pm at the Co-operators Centre."
+   },
+   {
+    "date": "2026-07-14",
+    "id": "s21",
+    "replaces": [],
+    "text": "My teammate Derek works warehouse nights every Monday and Thursday. Different rotation from mine, he prefers nights."
+   },
+   {
+    "date": "2026-07-21",
+    "id": "s22",
+    "replaces": [],
+    "text": "Sunday practice ran drills on breakouts today. The new defenceman is fitting in well."
+   },
+   {
+    "date": "2026-08-04",
+    "id": "s23",
+    "replaces": [],
+    "text": "I played a one-off charity game on Saturday, August 8. Just that single game for the fundraiser."
+   },
+   {
+    "date": "2026-08-18",
+    "id": "s24",
+    "replaces": [],
+    "text": "Team practice has moved. It is now every Monday at 7pm at Eastview Arena, instead of Sundays."
+   },
+   {
+    "date": "2026-09-01",
+    "id": "s25",
+    "replaces": [],
+    "text": "A teammate brought shrimp dip to the dressing room and I had to pass. My shellfish allergy has not changed."
+   },
+   {
+    "date": "2026-09-15",
+    "id": "s26",
+    "replaces": [],
+    "text": "The doctor cleared my shoulder today. I can play full contact and lift overhead at work again, no restrictions."
+   },
+   {
+    "date": "2026-09-29",
+    "id": "s27",
+    "replaces": [],
+    "text": "Tuesday game at the new rink felt fast. The ice at the Co-operators Centre is harder and quicker."
+   },
+   {
+    "date": "2026-10-06",
+    "id": "s28",
+    "replaces": [],
+    "text": "Monday practice is working better for everyone. More guys can make it after work now."
+   },
+   {
+    "date": "2026-10-20",
+    "id": "s29",
+    "replaces": [],
+    "text": "Saturday clinic had a guest coach from Saskatoon today. One visit, but he left us good drills."
+   }
+  ],
+  "today": "2026-11-01"
+ },
+ {
+  "questions": [
+   {
+    "answer_ids": [],
+    "as_of": null,
+    "id": "q1",
+    "text": "What time is my weekday morning Route 12 first pickup now?",
+    "type": "current"
+   },
+   {
+    "answer_ids": [],
+    "as_of": null,
+    "id": "q2",
+    "text": "When and where does the quilting circle meet now?",
+    "type": "current"
+   },
+   {
+    "answer_ids": [],
+    "as_of": null,
+    "id": "q3",
+    "text": "When and where did the quilting circle meet before it moved?",
+    "type": "past"
+   },
+   {
+    "answer_ids": [],
+    "as_of": null,
+    "id": "q4",
+    "text": "When do I take my asthma inhaler now?",
+    "type": "current"
+   },
+   {
+    "answer_ids": [],
+    "as_of": null,
+    "id": "q5",
+    "text": "What day is my pottery class?",
+    "type": "absent"
+   }
+  ],
+  "scenario": "ingrid-thunderbay-school",
+  "statements": [
+   {
+    "date": "2026-02-02",
+    "id": "s1",
+    "replaces": [],
+    "text": "I drive Route 12 on weekday mornings, first pickup at 6:45 a.m. at the Arthur Street stop."
+   },
+   {
+    "date": "2026-02-03",
+    "id": "s2",
+    "replaces": [],
+    "text": "Our quilting circle meets on Tuesday evenings at 7 p.m. in the church hall on Bay Street."
+   },
+   {
+    "date": "2026-02-05",
+    "id": "s3",
+    "replaces": [],
+    "text": "My afternoon school run leaves the school at 3:10 p.m. on weekdays."
+   },
+   {
+    "date": "2026-02-09",
+    "id": "s4",
+    "replaces": [],
+    "text": "I am allergic to peanuts, so I never keep peanut snacks on the bus."
+   },
+   {
+    "date": "2026-02-11",
+    "id": "s5",
+    "replaces": [],
+    "text": "I take my asthma inhaler at 6 a.m. every morning before my route."
+   },
+   {
+    "date": "2026-02-16",
+    "id": "s6",
+    "replaces": [],
+    "text": "I covered Route 9 just for today because Tom was sick."
+   },
+   {
+    "date": "2026-02-20",
+    "id": "s7",
+    "replaces": [],
+    "text": "Quilting circle meets on Tuesday evenings at 7 p.m. in the church hall, and now we bring our own mugs for tea."
+   },
+   {
+    "date": "2026-02-24",
+    "id": "s8",
+    "replaces": [],
+    "text": "Margaret's quilting group meets on Thursday evenings at 7 p.m. at the library, separate from ours."
+   },
+   {
+    "date": "2026-03-02",
+    "id": "s9",
+    "replaces": [],
+    "text": "For this week only, my morning route starts 15 minutes earlier for roadwork on Arthur Street; it goes back to normal next week."
+   },
+   {
+    "date": "2026-03-09",
+    "id": "s10",
+    "replaces": [],
+    "text": "I volunteer at the school library on Friday afternoons at 1 p.m."
+   },
+   {
+    "date": "2026-03-15",
+    "id": "s11",
+    "replaces": [],
+    "text": "We had a guest night at quilting last Tuesday with a speaker from Dryden, just that one night."
+   },
+   {
+    "date": "2026-03-22",
+    "id": "s12",
+    "replaces": [],
+    "text": "I drive the Saturday farmers market shuttle at 9 a.m. on Saturdays."
+   },
+   {
+    "date": "2026-04-06",
+    "id": "s13",
+    "replaces": [],
+    "text": "Starting today, my weekday morning Route 12 first pickup is at 6:30 a.m. at the Arthur Street stop."
+   },
+   {
+    "date": "2026-04-10",
+    "id": "s14",
+    "replaces": [],
+    "text": "I take my asthma inhaler at 6 a.m. every morning before my route, and I keep a spare in the glove box."
+   },
+   {
+    "date": "2026-04-18",
+    "id": "s15",
+    "replaces": [],
+    "text": "One quilting session was cancelled last Tuesday because of the snowstorm."
+   },
+   {
+    "date": "2026-05-04",
+    "id": "s16",
+    "replaces": [],
+    "text": "Quilting circle meets on Wednesday evenings at 7:30 p.m. in the public library on Wiggins Street."
+   },
+   {
+    "date": "2026-05-11",
+    "id": "s17",
+    "replaces": [],
+    "text": "My afternoon school run leaves the school at 3:10 p.m. on weekdays, and I drop at the community centre last."
+   },
+   {
+    "date": "2026-05-20",
+    "id": "s18",
+    "replaces": [],
+    "text": "I sprained my wrist, so I am not lifting heavy quilting frames until the doctor clears me."
+   },
+   {
+    "date": "2026-06-02",
+    "id": "s19",
+    "replaces": [],
+    "text": "The doctor cleared my wrist today, so I can lift quilting frames again."
+   },
+   {
+    "date": "2026-06-08",
+    "id": "s20",
+    "replaces": [],
+    "text": "My Friday library volunteering is still at 1 p.m. on Friday afternoons."
+   },
+   {
+    "date": "2026-06-15",
+    "id": "s21",
+    "replaces": [],
+    "text": "Starting this month, my afternoon school run leaves at 3:25 p.m. on weekdays."
+   },
+   {
+    "date": "2026-07-06",
+    "id": "s22",
+    "replaces": [],
+    "text": "I bought new gloves today for winter driving."
+   },
+   {
+    "date": "2026-07-13",
+    "id": "s23",
+    "replaces": [],
+    "text": "I covered the airport shuttle on Sunday just for that one day."
+   },
+   {
+    "date": "2026-08-10",
+    "id": "s24",
+    "replaces": [],
+    "text": "The allergist retested me today and confirmed I am no longer allergic to peanuts."
+   },
+   {
+    "date": "2026-08-17",
+    "id": "s25",
+    "replaces": [],
+    "text": "My doctor moved my asthma inhaler to 7 p.m. in the evening instead of the morning."
+   },
+   {
+    "date": "2026-09-07",
+    "id": "s26",
+    "replaces": [],
+    "text": "I finished a blue quilt today for my niece."
+   },
+   {
+    "date": "2026-09-14",
+    "id": "s27",
+    "replaces": [],
+    "text": "For this week only, quilting is on Monday because the library is closed Wednesday; it returns to Wednesday next week."
+   },
+   {
+    "date": "2026-09-21",
+    "id": "s28",
+    "replaces": [],
+    "text": "I still drive the Saturday market shuttle at 9 a.m. on Saturdays."
+   },
+   {
+    "date": "2026-10-05",
+    "id": "s29",
+    "replaces": [],
+    "text": "School board training is on the first Monday morning of each month at 10 a.m."
+   }
+  ],
+  "today": "2026-11-01"
+ },
+ {
+  "questions": [
+   {
+    "answer_ids": [],
+    "as_of": null,
+    "id": "q1",
+    "text": "When does the beginner open-water class meet now?",
+    "type": "current"
+   },
+   {
+    "answer_ids": [],
+    "as_of": null,
+    "id": "q2",
+    "text": "When does the advanced wreck diving class meet now?",
+    "type": "current"
+   },
+   {
+    "answer_ids": [],
+    "as_of": null,
+    "id": "q3",
+    "text": "When did the advanced wreck diving class meet before it changed?",
+    "type": "past"
+   },
+   {
+    "answer_ids": [],
+    "as_of": null,
+    "id": "q4",
+    "text": "Which recurring commitments do I have on Saturdays now?",
+    "type": "multi"
+   },
+   {
+    "answer_ids": [],
+    "as_of": null,
+    "id": "q5",
+    "text": "What day is my yoga instructor class?",
+    "type": "absent"
+   }
+  ],
+  "scenario": "mateo-victoria-diving",
+  "statements": [
+   {
+    "date": "2026-02-02",
+    "id": "s1",
+    "replaces": [],
+    "text": "I teach the beginner open-water class on Saturday mornings at 9 a.m. at the Esquimalt pool."
+   },
+   {
+    "date": "2026-02-04",
+    "id": "s2",
+    "replaces": [],
+    "text": "Our advanced wreck diving class meets on Sunday afternoons at 2 p.m. at the shop."
+   },
+   {
+    "date": "2026-02-07",
+    "id": "s3",
+    "replaces": [],
+    "text": "I run the shop's equipment check every Friday at 4 p.m."
+   },
+   {
+    "date": "2026-02-10",
+    "id": "s4",
+    "replaces": [],
+    "text": "I am allergic to latex, so I use silicone seals on my drysuit."
+   },
+   {
+    "date": "2026-02-12",
+    "id": "s5",
+    "replaces": [],
+    "text": "I take my blood pressure medication at 8 p.m. every evening."
+   },
+   {
+    "date": "2026-02-18",
+    "id": "s6",
+    "replaces": [],
+    "text": "I covered Luis's Thursday evening class just for that one night."
+   },
+   {
+    "date": "2026-02-25",
+    "id": "s7",
+    "replaces": [],
+    "text": "The beginner open-water class is on Saturday mornings at 9 a.m. at the Esquimalt pool, and students should bring a towel."
+   },
+   {
+    "date": "2026-03-03",
+    "id": "s8",
+    "replaces": [],
+    "text": "Sofia teaches a beginner class on Tuesday mornings at 9 a.m. at a different pool in Saanich."
+   },
+   {
+    "date": "2026-03-10",
+    "id": "s9",
+    "replaces": [],
+    "text": "For this week only, my Friday equipment check is at 3 p.m. because of a delivery; it returns to 4 p.m. next week."
+   },
+   {
+    "date": "2026-03-17",
+    "id": "s10",
+    "replaces": [],
+    "text": "I lead a night dive on the first Friday of each month at 8 p.m."
+   },
+   {
+    "date": "2026-03-24",
+    "id": "s11",
+    "replaces": [],
+    "text": "We cancelled one advanced class last Sunday because of high winds, just that once."
+   },
+   {
+    "date": "2026-04-01",
+    "id": "s12",
+    "replaces": [],
+    "text": "I host the Saturday afternoon gear clinic at 1 p.m. on Saturdays."
+   },
+   {
+    "date": "2026-04-08",
+    "id": "s13",
+    "replaces": [],
+    "text": "Starting today, the beginner open-water class meets on Saturday mornings at 10 a.m. at the Esquimalt pool."
+   },
+   {
+    "date": "2026-04-15",
+    "id": "s14",
+    "replaces": [],
+    "text": "I take my blood pressure medication at 8 p.m. every evening, with a glass of water."
+   },
+   {
+    "date": "2026-04-22",
+    "id": "s15",
+    "replaces": [],
+    "text": "A guest instructor ran a photography dive last weekend, just a one-off."
+   },
+   {
+    "date": "2026-05-06",
+    "id": "s16",
+    "replaces": [],
+    "text": "Advanced wreck diving class meets on Monday evenings at 6 p.m. at the shop."
+   },
+   {
+    "date": "2026-05-13",
+    "id": "s17",
+    "replaces": [],
+    "text": "My Friday equipment check is still at 4 p.m. on Fridays, and I check the regulators first."
+   },
+   {
+    "date": "2026-05-20",
+    "id": "s18",
+    "replaces": [],
+    "text": "I injured my shoulder, so I must not carry twin tanks until I am cleared."
+   },
+   {
+    "date": "2026-06-03",
+    "id": "s19",
+    "replaces": [],
+    "text": "The physiotherapist cleared my shoulder today, so I can carry twin tanks again."
+   },
+   {
+    "date": "2026-06-10",
+    "id": "s20",
+    "replaces": [],
+    "text": "I lead the night dive on the first Friday of each month at 8 p.m., meeting at the dock office."
+   },
+   {
+    "date": "2026-06-17",
+    "id": "s21",
+    "replaces": [],
+    "text": "Starting this week, I take my blood pressure medication at 7 a.m. every morning instead of the evening."
+   },
+   {
+    "date": "2026-07-08",
+    "id": "s22",
+    "replaces": [],
+    "text": "I taught a one-off rescue refresher on Wednesday evening for the lifeguards."
+   },
+   {
+    "date": "2026-07-15",
+    "id": "s23",
+    "replaces": [],
+    "text": "The shop's Tuesday rental counter shift is mine, Tuesdays at noon."
+   },
+   {
+    "date": "2026-08-05",
+    "id": "s24",
+    "replaces": [],
+    "text": "The allergist said today my earlier latex allergy test was a false positive and I have no latex allergy."
+   },
+   {
+    "date": "2026-08-12",
+    "id": "s25",
+    "replaces": [],
+    "text": "I bought a new wetsuit hood today for winter."
+   },
+   {
+    "date": "2026-09-02",
+    "id": "s26",
+    "replaces": [],
+    "text": "For this week only, the beginner class is on Sunday because the pool is closed Saturday; it returns to Saturday next week."
+   },
+   {
+    "date": "2026-09-09",
+    "id": "s27",
+    "replaces": [],
+    "text": "I still host the Saturday gear clinic at 1 p.m. on Saturdays."
+   },
+   {
+    "date": "2026-09-23",
+    "id": "s28",
+    "replaces": [],
+    "text": "I run a children's snorkel session on Wednesday afternoons at 3 p.m."
+   },
+   {
+    "date": "2026-10-07",
+    "id": "s29",
+    "replaces": [],
+    "text": "Our dive club social is on the last Thursday evening of each month at 7 p.m."
+   }
+  ],
+  "today": "2026-11-01"
+ },
+ {
+  "questions": [
+   {
+    "answer_ids": [],
+    "as_of": null,
+    "id": "q1",
+    "text": "When do I water my community garden plot now?",
+    "type": "current"
+   },
+   {
+    "answer_ids": [],
+    "as_of": null,
+    "id": "q2",
+    "text": "When and where does the garden committee meet now?",
+    "type": "current"
+   },
+   {
+    "answer_ids": [],
+    "as_of": null,
+    "id": "q3",
+    "text": "When and where did the garden committee meet before it changed?",
+    "type": "past"
+   },
+   {
+    "answer_ids": [],
+    "as_of": null,
+    "id": "q4",
+    "text": "When does the garden market stall run now?",
+    "type": "current"
+   },
+   {
+    "answer_ids": [],
+    "as_of": null,
+    "id": "q5",
+    "text": "What day is my greenhouse glazing class?",
+    "type": "absent"
+   }
+  ],
+  "scenario": "ingrid-thunderbay-garden",
+  "statements": [
+   {
+    "date": "2026-02-03",
+    "id": "s1",
+    "replaces": [],
+    "text": "I water my community garden plot on Tuesday mornings at 7 a.m."
+   },
+   {
+    "date": "2026-02-05",
+    "id": "s2",
+    "replaces": [],
+    "text": "The garden market stall runs on Saturday mornings at 9 a.m. at the garden gate."
+   },
+   {
+    "date": "2026-02-08",
+    "id": "s3",
+    "replaces": [],
+    "text": "Our garden committee meets on Wednesday evenings at 6 p.m. in the shed."
+   },
+   {
+    "date": "2026-02-11",
+    "id": "s4",
+    "replaces": [],
+    "text": "I am allergic to bee stings, so I carry an EpiPen when I garden."
+   },
+   {
+    "date": "2026-02-14",
+    "id": "s5",
+    "replaces": [],
+    "text": "I take my joint medication at noon every day with lunch."
+   },
+   {
+    "date": "2026-02-19",
+    "id": "s6",
+    "replaces": [],
+    "text": "I watered Helen's plot just for today while she was away."
+   },
+   {
+    "date": "2026-02-26",
+    "id": "s7",
+    "replaces": [],
+    "text": "I water my community garden plot on Tuesday mornings at 7 a.m., and I start with the tomato bed."
+   },
+   {
+    "date": "2026-03-04",
+    "id": "s8",
+    "replaces": [],
+    "text": "Helen waters her plot on Friday mornings at 7 a.m., separate from my rotation."
+   },
+   {
+    "date": "2026-03-11",
+    "id": "s9",
+    "replaces": [],
+    "text": "For this week only, I water on Wednesday morning because Tuesday is a holiday; it returns to Tuesday next week."
+   },
+   {
+    "date": "2026-03-18",
+    "id": "s10",
+    "replaces": [],
+    "text": "I do compost duty on Sunday mornings at 10 a.m."
+   },
+   {
+    "date": "2026-03-25",
+    "id": "s11",
+    "replaces": [],
+    "text": "The market stall was cancelled one Saturday last month because of rain, just that once."
+   },
+   {
+    "date": "2026-04-02",
+    "id": "s12",
+    "replaces": [],
+    "text": "Our seed swap is on the first Saturday afternoon of each month at 2 p.m."
+   },
+   {
+    "date": "2026-04-09",
+    "id": "s13",
+    "replaces": [],
+    "text": "I water my community garden plot on Monday mornings at 7:30 a.m."
+   },
+   {
+    "date": "2026-04-16",
+    "id": "s14",
+    "replaces": [],
+    "text": "I take my joint medication at noon every day with lunch, usually soup."
+   },
+   {
+    "date": "2026-04-23",
+    "id": "s15",
+    "replaces": [],
+    "text": "A guest gardener gave a talk on herbs last Wednesday evening, just a one-off."
+   },
+   {
+    "date": "2026-05-07",
+    "id": "s16",
+    "replaces": [],
+    "text": "Starting today, our garden committee meets on Thursday evenings at 6:30 p.m. in the library room."
+   },
+   {
+    "date": "2026-05-14",
+    "id": "s17",
+    "replaces": [],
+    "text": "The garden market stall runs on Saturday mornings at 9 a.m. at the garden gate, and I bring extra bags."
+   },
+   {
+    "date": "2026-05-21",
+    "id": "s18",
+    "replaces": [],
+    "text": "I hurt my knee, so I must not dig or kneel in the garden until I am cleared."
+   },
+   {
+    "date": "2026-06-04",
+    "id": "s19",
+    "replaces": [],
+    "text": "The doctor cleared my knee today, so I can dig and kneel in the garden again."
+   },
+   {
+    "date": "2026-06-11",
+    "id": "s20",
+    "replaces": [],
+    "text": "I do compost duty on Sunday mornings at 10 a.m., and I turn the bins first."
+   },
+   {
+    "date": "2026-06-18",
+    "id": "s21",
+    "replaces": [],
+    "text": "Starting this week, I take my joint medication at 8 a.m. every morning with breakfast instead of at noon."
+   },
+   {
+    "date": "2026-07-09",
+    "id": "s22",
+    "replaces": [],
+    "text": "I helped with a one-off school visit to the garden on a Friday morning."
+   },
+   {
+    "date": "2026-07-16",
+    "id": "s23",
+    "replaces": [],
+    "text": "I check the herb bed on Friday afternoons at 4 p.m."
+   },
+   {
+    "date": "2026-08-06",
+    "id": "s24",
+    "replaces": [],
+    "text": "I still carry an EpiPen for my bee sting allergy when I garden."
+   },
+   {
+    "date": "2026-08-13",
+    "id": "s25",
+    "replaces": [],
+    "text": "The garden market stall runs on Sunday mornings at 10 a.m. at the garden gate."
+   },
+   {
+    "date": "2026-09-03",
+    "id": "s26",
+    "replaces": [],
+    "text": "For this week only, the market stall is on Saturday because of a Sunday parade; it returns to Sunday next week."
+   },
+   {
+    "date": "2026-09-10",
+    "id": "s27",
+    "replaces": [],
+    "text": "I picked a basket of beans today for supper."
+   },
+   {
+    "date": "2026-09-24",
+    "id": "s28",
+    "replaces": [],
+    "text": "Our harvest supper planning group meets on Tuesday evenings at 5 p.m. in October."
+   },
+   {
+    "date": "2026-10-08",
+    "id": "s29",
+    "replaces": [],
+    "text": "I order seeds by mail on the last Friday of each month."
+   }
+  ],
+  "today": "2026-11-01"
+ },
+ {
+  "questions": [
+   {
+    "answer_ids": [],
+    "as_of": null,
+    "id": "q1",
+    "text": "What days, times and place do I sell at the farmers' market now?",
+    "type": "current"
+   },
+   {
+    "answer_ids": [],
+    "as_of": null,
+    "id": "q2",
+    "text": "When do I check the irrigation lines now?",
+    "type": "current"
+   },
+   {
+    "answer_ids": [],
+    "as_of": null,
+    "id": "q3",
+    "text": "What day did I sell at the market back in February?",
+    "type": "past"
+   },
+   {
+    "answer_ids": [],
+    "as_of": null,
+    "id": "q4",
+    "text": "Which evening commitments do I have during the week?",
+    "type": "multi"
+   },
+   {
+    "answer_ids": [],
+    "as_of": null,
+    "id": "q5",
+    "text": "Do I regularly sell at a Sunday farmers' market?",
+    "type": "absent"
+   }
+  ],
+  "scenario": "hana-kelowna-orchard",
+  "statements": [
+   {
+    "date": "2026-02-02",
+    "id": "s1",
+    "replaces": [],
+    "text": "Pruning crew starts at 7:30 in the morning, Monday to Thursday, at the packing shed."
+   },
+   {
+    "date": "2026-02-06",
+    "id": "s2",
+    "replaces": [],
+    "text": "I sell apples at the Kelowna Farmers' Market on Saturdays from 8 in the morning until 1."
+   },
+   {
+    "date": "2026-02-10",
+    "id": "s3",
+    "replaces": [],
+    "text": "I take my levothyroxine at 6 in the morning every day, half an hour before breakfast."
+   },
+   {
+    "date": "2026-02-13",
+    "id": "s4",
+    "replaces": [],
+    "text": "I am allergic to wasp stings, so I carry my EpiPen in my apron pocket while I am in the orchard."
+   },
+   {
+    "date": "2026-02-17",
+    "id": "s5",
+    "replaces": [],
+    "text": "Seed swap at the library is on Tuesday evenings at 6:30, and I go most weeks."
+   },
+   {
+    "date": "2026-02-21",
+    "id": "s6",
+    "replaces": [],
+    "text": "Today's Saturday market was rained out, so we packed up at 10 and went home."
+   },
+   {
+    "date": "2026-02-25",
+    "id": "s7",
+    "replaces": [],
+    "text": "Pruning crew still starts at 7:30, Monday to Thursday at the packing shed, and now I bring coffee for everyone."
+   },
+   {
+    "date": "2026-03-03",
+    "id": "s8",
+    "replaces": [],
+    "text": "Mr. Patel next door sells at the market on Sundays from 9 until 2."
+   },
+   {
+    "date": "2026-03-09",
+    "id": "s9",
+    "replaces": [],
+    "text": "Blossom thinning crew starts at 8 in the morning, Monday to Friday, in the north block."
+   },
+   {
+    "date": "2026-03-14",
+    "id": "s10",
+    "replaces": [],
+    "text": "Next week only, the market is on Sunday instead of Saturday because of the spring parade. Just that one week."
+   },
+   {
+    "date": "2026-03-22",
+    "id": "s11",
+    "replaces": [],
+    "text": "I check the irrigation lines on Friday evenings at 6."
+   },
+   {
+    "date": "2026-04-02",
+    "id": "s12",
+    "replaces": [],
+    "text": "My doctor moved my levothyroxine to 9 in the evening, so I take it at night now instead of in the morning."
+   },
+   {
+    "date": "2026-04-11",
+    "id": "s13",
+    "replaces": [],
+    "text": "I did one extra Easter market on Sunday this weekend, just the one day."
+   },
+   {
+    "date": "2026-04-20",
+    "id": "s14",
+    "replaces": [],
+    "text": "Thinning crew finished for the season today and we had cake at the shed."
+   },
+   {
+    "date": "2026-05-04",
+    "id": "s15",
+    "replaces": [],
+    "text": "Cherry picking crew starts at 5:30 in the morning, Monday to Saturday, at the cherry block."
+   },
+   {
+    "date": "2026-05-12",
+    "id": "s16",
+    "replaces": [],
+    "text": "I sell at the Kelowna Farmers' Market on Wednesdays and Saturdays from 8 in the morning until 1."
+   },
+   {
+    "date": "2026-05-20",
+    "id": "s17",
+    "replaces": [],
+    "text": "I sprained my right wrist, so no lifting crates over five kilos until it heals."
+   },
+   {
+    "date": "2026-06-06",
+    "id": "s18",
+    "replaces": [],
+    "text": "Market days are Wednesdays and Saturdays, 8 until 1, and my stall is now two down from the coffee truck."
+   },
+   {
+    "date": "2026-06-15",
+    "id": "s19",
+    "replaces": [],
+    "text": "For this week only, cherry picking starts at 6:30 because of the spray schedule. Back to normal next week."
+   },
+   {
+    "date": "2026-06-24",
+    "id": "s20",
+    "replaces": [],
+    "text": "The doctor cleared my wrist today. I can lift crates normally again."
+   },
+   {
+    "date": "2026-07-03",
+    "id": "s21",
+    "replaces": [],
+    "text": "Cherry picking crew now starts at 5 in the morning because of the heat."
+   },
+   {
+    "date": "2026-07-18",
+    "id": "s22",
+    "replaces": [],
+    "text": "I covered one Sunday market for my cousin today, just that once."
+   },
+   {
+    "date": "2026-08-08",
+    "id": "s23",
+    "replaces": [],
+    "text": "Apple picking crew starts at 6 in the morning, Monday to Friday, at the main gate."
+   },
+   {
+    "date": "2026-08-20",
+    "id": "s24",
+    "replaces": [],
+    "text": "I sell at the Kelowna Farmers' Market on Wednesdays and Saturdays from 8 until 1, now at the Parkinson Recreation Centre lot."
+   },
+   {
+    "date": "2026-09-05",
+    "id": "s25",
+    "replaces": [],
+    "text": "I check the irrigation lines on Thursday evenings at 6."
+   },
+   {
+    "date": "2026-09-18",
+    "id": "s26",
+    "replaces": [],
+    "text": "Seed swap is still on Tuesday evenings at 6:30 at the library, and I brought tomato seeds this week."
+   },
+   {
+    "date": "2026-10-03",
+    "id": "s27",
+    "replaces": [],
+    "text": "Still carrying my EpiPen every day in the orchard for the wasp allergy."
+   },
+   {
+    "date": "2026-10-12",
+    "id": "s28",
+    "replaces": [],
+    "text": "Apple picking crew still starts at 6, Monday to Friday, and we finish the Gala block this week."
+   },
+   {
+    "date": "2026-10-24",
+    "id": "s29",
+    "replaces": [],
+    "text": "Took my levothyroxine at 9 tonight, same as every night now."
+   }
+  ],
+  "today": "2026-11-01"
+ },
+ {
+  "questions": [
+   {
+    "answer_ids": [],
+    "as_of": null,
+    "id": "q1",
+    "text": "What evenings are theatre rehearsals on now, and where?",
+    "type": "current"
+   },
+   {
+    "answer_ids": [],
+    "as_of": null,
+    "id": "q2",
+    "text": "When and where is the repair cafe now?",
+    "type": "current"
+   },
+   {
+    "answer_ids": [],
+    "as_of": null,
+    "id": "q3",
+    "text": "What evenings were rehearsals on back in February?",
+    "type": "past"
+   },
+   {
+    "answer_ids": [],
+    "as_of": null,
+    "id": "q4",
+    "text": "Which weekend commitments do I have?",
+    "type": "multi"
+   },
+   {
+    "answer_ids": [],
+    "as_of": null,
+    "id": "q5",
+    "text": "Do I regularly run a repair cafe on Sundays?",
+    "type": "absent"
+   }
+  ],
+  "scenario": "felix-sherbrooke-theatre",
+  "statements": [
+   {
+    "date": "2026-02-03",
+    "id": "s1",
+    "replaces": [],
+    "text": "Community theatre rehearsals are on Tuesday and Thursday evenings at 7 at the community hall."
+   },
+   {
+    "date": "2026-02-07",
+    "id": "s2",
+    "replaces": [],
+    "text": "I volunteer at the repair cafe on Saturdays from 10 in the morning until 2 at the public library."
+   },
+   {
+    "date": "2026-02-11",
+    "id": "s3",
+    "replaces": [],
+    "text": "I have asthma, so I use my inhaler before dusty set-building work."
+   },
+   {
+    "date": "2026-02-15",
+    "id": "s4",
+    "replaces": [],
+    "text": "I am allergic to latex, so I wear nitrile gloves at the repair cafe."
+   },
+   {
+    "date": "2026-02-19",
+    "id": "s5",
+    "replaces": [],
+    "text": "Set building is on Sunday afternoons at 1 in the hall basement."
+   },
+   {
+    "date": "2026-02-22",
+    "id": "s6",
+    "replaces": [],
+    "text": "The repair cafe was cancelled this Saturday because of the snowstorm, just this once."
+   },
+   {
+    "date": "2026-02-27",
+    "id": "s7",
+    "replaces": [],
+    "text": "Rehearsals are still Tuesday and Thursday evenings at 7 at the community hall, and I bring the script binder now."
+   },
+   {
+    "date": "2026-03-05",
+    "id": "s8",
+    "replaces": [],
+    "text": "Sophie rehearses with the youth theatre on Friday evenings at 7."
+   },
+   {
+    "date": "2026-03-12",
+    "id": "s9",
+    "replaces": [],
+    "text": "Next week only, our rehearsal moves to Friday because the hall is used for an election. Just that one week."
+   },
+   {
+    "date": "2026-03-20",
+    "id": "s10",
+    "replaces": [],
+    "text": "Props workshop is on Wednesday afternoons at 4 at the hall."
+   },
+   {
+    "date": "2026-04-04",
+    "id": "s11",
+    "replaces": [],
+    "text": "We had one guest rehearsal with a visiting director on Sunday, just that one time."
+   },
+   {
+    "date": "2026-04-18",
+    "id": "s12",
+    "replaces": [],
+    "text": "Repair cafe is still Saturdays, 10 until 2 at the library, and we fixed three toasters today."
+   },
+   {
+    "date": "2026-05-02",
+    "id": "s13",
+    "replaces": [],
+    "text": "I hurt my knee, so no climbing ladders to the lighting rig until it heals."
+   },
+   {
+    "date": "2026-05-14",
+    "id": "s14",
+    "replaces": [],
+    "text": "I volunteer at the repair cafe on Saturdays from 9 in the morning until 1 at the public library."
+   },
+   {
+    "date": "2026-05-28",
+    "id": "s15",
+    "replaces": [],
+    "text": "Rehearsals are on Tuesday and Thursday evenings at 7, now at the school auditorium instead of the community hall."
+   },
+   {
+    "date": "2026-06-09",
+    "id": "s16",
+    "replaces": [],
+    "text": "The doctor cleared my knee today. I can climb ladders to the lighting rig again."
+   },
+   {
+    "date": "2026-06-20",
+    "id": "s17",
+    "replaces": [],
+    "text": "I did one extra repair cafe on Sunday for the bike special, just that once."
+   },
+   {
+    "date": "2026-07-07",
+    "id": "s18",
+    "replaces": [],
+    "text": "Set building is still Sunday afternoons at 1, and we started the tavern set today."
+   },
+   {
+    "date": "2026-07-18",
+    "id": "s19",
+    "replaces": [],
+    "text": "Used my inhaler before set building again today, same as always with the dust."
+   },
+   {
+    "date": "2026-08-12",
+    "id": "s20",
+    "replaces": [],
+    "text": "We painted the tavern set and I wore my nitrile gloves for the latex paint, like always."
+   },
+   {
+    "date": "2026-09-03",
+    "id": "s21",
+    "replaces": [],
+    "text": "Rehearsals are on Monday and Wednesday evenings at 7 at the school auditorium."
+   },
+   {
+    "date": "2026-09-15",
+    "id": "s22",
+    "replaces": [],
+    "text": "I volunteer at the repair cafe on Saturdays from 9 until 1, now at the community centre instead of the library."
+   },
+   {
+    "date": "2026-09-26",
+    "id": "s23",
+    "replaces": [],
+    "text": "Props workshop is on Thursday afternoons at 4 at the hall."
+   },
+   {
+    "date": "2026-10-02",
+    "id": "s24",
+    "replaces": [],
+    "text": "For next week only, set building is on Saturday afternoon because the basement is being cleaned on Sunday. Just that week."
+   },
+   {
+    "date": "2026-10-10",
+    "id": "s25",
+    "replaces": [],
+    "text": "Still wearing nitrile gloves at the repair cafe because of the latex allergy."
+   },
+   {
+    "date": "2026-10-17",
+    "id": "s26",
+    "replaces": [],
+    "text": "I covered one Thursday evening repair session for Marc today, just that once."
+   },
+   {
+    "date": "2026-10-22",
+    "id": "s27",
+    "replaces": [],
+    "text": "Props workshop is still Thursday afternoons at 4, and we finished the fake swords today."
+   },
+   {
+    "date": "2026-10-27",
+    "id": "s28",
+    "replaces": [],
+    "text": "Opening night is in three weeks and the cast did a full run-through tonight."
+   },
+   {
+    "date": "2026-10-30",
+    "id": "s29",
+    "replaces": [],
+    "text": "I fixed two lamps at home this evening and put my repair tools back in their box."
+   }
+  ],
+  "today": "2026-11-01"
+ },
+ {
+  "questions": [
+   {
+    "answer_ids": [],
+    "as_of": null,
+    "id": "q1",
+    "text": "What days, times and place is masters swim practice now?",
+    "type": "current"
+   },
+   {
+    "answer_ids": [],
+    "as_of": null,
+    "id": "q2",
+    "text": "When is dryland training now?",
+    "type": "current"
+   },
+   {
+    "answer_ids": [],
+    "as_of": null,
+    "id": "q3",
+    "text": "What days was masters practice on back in February?",
+    "type": "past"
+   },
+   {
+    "answer_ids": [],
+    "as_of": null,
+    "id": "q4",
+    "text": "Which regular morning training commitments do I have?",
+    "type": "multi"
+   },
+   {
+    "answer_ids": [],
+    "as_of": null,
+    "id": "q5",
+    "text": "Do I have a regular Wednesday evening swim practice?",
+    "type": "absent"
+   }
+  ],
+  "scenario": "hana-kelowna-swim",
+  "statements": [
+   {
+    "date": "2026-02-02",
+    "id": "s1",
+    "replaces": [],
+    "text": "Masters swim practice is on Monday, Wednesday and Friday mornings at 6 at the H2O centre pool."
+   },
+   {
+    "date": "2026-02-04",
+    "id": "s2",
+    "replaces": [],
+    "text": "Dryland training is on Sunday mornings at 9 in the club room."
+   },
+   {
+    "date": "2026-02-09",
+    "id": "s3",
+    "replaces": [],
+    "text": "My shoulder is injured, so no butterfly stroke until the physio clears me."
+   },
+   {
+    "date": "2026-02-12",
+    "id": "s4",
+    "replaces": [],
+    "text": "I have exercise asthma, so I use my inhaler 15 minutes before morning practice."
+   },
+   {
+    "date": "2026-02-18",
+    "id": "s5",
+    "replaces": [],
+    "text": "Practice is still Monday, Wednesday and Friday mornings at 6 at the H2O pool, and I am in lane 3 now."
+   },
+   {
+    "date": "2026-02-23",
+    "id": "s6",
+    "replaces": [],
+    "text": "Coach Lena swims on Sunday mornings at 7 before she coaches us."
+   },
+   {
+    "date": "2026-03-02",
+    "id": "s7",
+    "replaces": [],
+    "text": "Practice was cancelled this Monday because the pool closed for snow, just that one day."
+   },
+   {
+    "date": "2026-03-10",
+    "id": "s8",
+    "replaces": [],
+    "text": "Next week only, practice is at 7 in the morning because of pool maintenance. Back to normal the week after."
+   },
+   {
+    "date": "2026-03-19",
+    "id": "s9",
+    "replaces": [],
+    "text": "The physio cleared my shoulder today. I can swim butterfly again."
+   },
+   {
+    "date": "2026-04-06",
+    "id": "s10",
+    "replaces": [],
+    "text": "Club time trials are on the first Saturday morning of each month at 8."
+   },
+   {
+    "date": "2026-04-20",
+    "id": "s11",
+    "replaces": [],
+    "text": "I covered one Tuesday evening lesson for a friend today, just that once."
+   },
+   {
+    "date": "2026-05-05",
+    "id": "s12",
+    "replaces": [],
+    "text": "Masters practice moved outdoors for the summer: Monday, Wednesday and Friday mornings at 6 at the outdoor pool."
+   },
+   {
+    "date": "2026-05-19",
+    "id": "s13",
+    "replaces": [],
+    "text": "Dryland training is still Sunday mornings at 9 in the club room, and we did core work today."
+   },
+   {
+    "date": "2026-06-08",
+    "id": "s14",
+    "replaces": [],
+    "text": "Used my inhaler before practice again this morning, same routine as always."
+   },
+   {
+    "date": "2026-06-22",
+    "id": "s15",
+    "replaces": [],
+    "text": "Masters swim practice is on Monday, Wednesday and Friday mornings at 5:45 at the outdoor pool."
+   },
+   {
+    "date": "2026-07-10",
+    "id": "s16",
+    "replaces": [],
+    "text": "I did one sunrise swim at the lake on Saturday, just that one time."
+   },
+   {
+    "date": "2026-07-27",
+    "id": "s17",
+    "replaces": [],
+    "text": "I have an ear infection, so no diving until the doctor says it has cleared."
+   },
+   {
+    "date": "2026-08-10",
+    "id": "s18",
+    "replaces": [],
+    "text": "The doctor said my ear has cleared. I can dive again."
+   },
+   {
+    "date": "2026-08-24",
+    "id": "s19",
+    "replaces": [],
+    "text": "Time trials are still the first Saturday morning of each month at 8, and I swam a personal best today."
+   },
+   {
+    "date": "2026-09-07",
+    "id": "s20",
+    "replaces": [],
+    "text": "Masters swim practice is on Tuesday, Thursday and Saturday mornings at 6:30 at the H2O centre pool."
+   },
+   {
+    "date": "2026-09-20",
+    "id": "s21",
+    "replaces": [],
+    "text": "Dryland training is on Sunday mornings at 10 in the club room."
+   },
+   {
+    "date": "2026-10-01",
+    "id": "s22",
+    "replaces": [],
+    "text": "Still using my inhaler 15 minutes before practice for my asthma."
+   },
+   {
+    "date": "2026-10-08",
+    "id": "s23",
+    "replaces": [],
+    "text": "A guest coach ran practice this Thursday, just that one session."
+   },
+   {
+    "date": "2026-10-15",
+    "id": "s24",
+    "replaces": [],
+    "text": "I bought a new swim cap and goggles after practice today."
+   },
+   {
+    "date": "2026-10-19",
+    "id": "s25",
+    "replaces": [],
+    "text": "The club social is on Friday evening this month at the pub near the pool."
+   },
+   {
+    "date": "2026-10-23",
+    "id": "s26",
+    "replaces": [],
+    "text": "Time trials next month are on the first Saturday at 8, same as usual."
+   },
+   {
+    "date": "2026-10-26",
+    "id": "s27",
+    "replaces": [],
+    "text": "I did my physio shoulder exercises at home this evening, just maintenance now."
+   },
+   {
+    "date": "2026-10-28",
+    "id": "s28",
+    "replaces": [],
+    "text": "We are collecting money for new lane ropes at the club this week."
+   },
+   {
+    "date": "2026-10-30",
+    "id": "s29",
+    "replaces": [],
+    "text": "I washed all my swim towels and hung my suit up to dry tonight."
+   }
+  ],
+  "today": "2026-11-01"
+ },
+ {
+  "questions": [
+   {
+    "answer_ids": [],
+    "as_of": null,
+    "id": "q1",
+    "text": "What are Greta's current clinic reception days and hours?",
+    "type": "current"
+   },
+   {
+    "answer_ids": [],
+    "as_of": null,
+    "id": "q2",
+    "text": "When and where are the current dog sled club run nights?",
+    "type": "current"
+   },
+   {
+    "answer_ids": [],
+    "as_of": null,
+    "id": "q3",
+    "text": "What was Greta's original clinic schedule in February 2026?",
+    "type": "past"
+   },
+   {
+    "answer_ids": [],
+    "as_of": null,
+    "id": "q4",
+    "text": "Which evening classes and circles does Greta attend on Fridays and Thursdays?",
+    "type": "multi"
+   },
+   {
+    "answer_ids": [],
+    "as_of": null,
+    "id": "q5",
+    "text": "What veterinary clinic shift does Greta work on Sundays?",
+    "type": "absent"
+   }
+  ],
+  "scenario": "greta-whitehorse-clinic",
+  "statements": [
+   {
+    "date": "2026-02-02",
+    "id": "s1",
+    "replaces": [],
+    "text": "I work reception at Yukon Dental Clinic on Mondays, Wednesdays, and Fridays from 8:30 to 4:30."
+   },
+   {
+    "date": "2026-02-04",
+    "id": "s2",
+    "replaces": [],
+    "text": "Dog sled club run nights are Tuesdays and Thursdays at 6 p.m. at the Takhini trails, and I run my team then."
+   },
+   {
+    "date": "2026-02-09",
+    "id": "s3",
+    "replaces": [],
+    "text": "I am allergic to penicillin, so the clinic keeps that on my staff health form."
+   },
+   {
+    "date": "2026-02-11",
+    "id": "s4",
+    "replaces": [],
+    "text": "I take my thyroid medication first thing in the morning, at least 30 minutes before breakfast."
+   },
+   {
+    "date": "2026-02-18",
+    "id": "s5",
+    "replaces": [],
+    "text": "Tonight's sled run was cancelled because of a storm, just this once."
+   },
+   {
+    "date": "2026-02-25",
+    "id": "s6",
+    "replaces": [],
+    "text": "I covered a Saturday reception shift for Jonas at the clinic, just that one Saturday."
+   },
+   {
+    "date": "2026-03-03",
+    "id": "s7",
+    "replaces": [],
+    "text": "My clinic shifts are still Mondays, Wednesdays, and Fridays from 8:30 to 4:30, and now I also lock up the front office."
+   },
+   {
+    "date": "2026-03-10",
+    "id": "s8",
+    "replaces": [],
+    "text": "Marta, the other receptionist, works Tuesdays and Thursdays from 8:30 to 4:30 at the clinic."
+   },
+   {
+    "date": "2026-03-17",
+    "id": "s9",
+    "replaces": [],
+    "text": "On Sunday mornings I help at the sled club kennel from 10 to noon, separate from the weeknight runs."
+   },
+   {
+    "date": "2026-03-24",
+    "id": "s10",
+    "replaces": [],
+    "text": "Starting in April, my clinic rotation changes to Tuesdays, Wednesdays, and Thursdays from 9 to 5."
+   },
+   {
+    "date": "2026-04-02",
+    "id": "s11",
+    "replaces": [],
+    "text": "I sprained my wrist, so I must not lift anything over five kilograms with my left hand until I am cleared."
+   },
+   {
+    "date": "2026-04-09",
+    "id": "s12",
+    "replaces": [],
+    "text": "We had a guest musher join us for one special Sunday sled run, just that day."
+   },
+   {
+    "date": "2026-04-16",
+    "id": "s13",
+    "replaces": [],
+    "text": "For the week of April 20 only, I am swapping to Monday and Friday clinic shifts for a training course; it is temporary and my usual rotation returns after that week."
+   },
+   {
+    "date": "2026-05-05",
+    "id": "s14",
+    "replaces": [],
+    "text": "I live in a small house on Hanson Street in Whitehorse with my two sled dogs, Birk and Sola."
+   },
+   {
+    "date": "2026-05-12",
+    "id": "s15",
+    "replaces": [],
+    "text": "Sled club run nights move to Mondays and Wednesdays at 6:30 p.m. at the Takhini trails starting this week."
+   },
+   {
+    "date": "2026-05-19",
+    "id": "s16",
+    "replaces": [],
+    "text": "The clinic dentist, Dr. Patel, holds staff huddles on Wednesday mornings before we open."
+   },
+   {
+    "date": "2026-05-26",
+    "id": "s17",
+    "replaces": [],
+    "text": "I saw the allergy specialist and after testing she removed penicillin from my allergy list; I am not allergic to it after all."
+   },
+   {
+    "date": "2026-06-02",
+    "id": "s18",
+    "replaces": [],
+    "text": "I take Birk to the vet on the first Saturday of each month for his checkup."
+   },
+   {
+    "date": "2026-06-09",
+    "id": "s19",
+    "replaces": [],
+    "text": "My wrist is healed and my doctor cleared me to lift normally again with my left hand."
+   },
+   {
+    "date": "2026-06-16",
+    "id": "s20",
+    "replaces": [],
+    "text": "I work reception at Yukon Dental Clinic on Tuesdays, Wednesdays, and Thursdays from 9 to 5, and I now file the insurance forms on Thursdays."
+   },
+   {
+    "date": "2026-06-23",
+    "id": "s21",
+    "replaces": [],
+    "text": "For one evening only, the sled club did a solstice run at midnight on June 21."
+   },
+   {
+    "date": "2026-07-07",
+    "id": "s22",
+    "replaces": [],
+    "text": "I started taking a pottery class on Friday evenings at 7 p.m."
+   },
+   {
+    "date": "2026-07-14",
+    "id": "s23",
+    "replaces": [],
+    "text": "My sister Ingrid works the Monday and Wednesday evening runs as a handler for the sled club, on the same nights I run now."
+   },
+   {
+    "date": "2026-07-21",
+    "id": "s24",
+    "replaces": [],
+    "text": "I work reception at Yukon Dental Clinic on Mondays, Tuesdays, and Thursdays from 8 to 4."
+   },
+   {
+    "date": "2026-08-04",
+    "id": "s25",
+    "replaces": [],
+    "text": "Dog sled club run nights are Wednesdays and Saturdays at 7 p.m. at the Chadburn Lake trails."
+   },
+   {
+    "date": "2026-08-18",
+    "id": "s26",
+    "replaces": [],
+    "text": "I still take my thyroid medication first thing in the morning before breakfast, same as before."
+   },
+   {
+    "date": "2026-09-08",
+    "id": "s27",
+    "replaces": [],
+    "text": "I covered one Tuesday evening sled club run for the junior team as a one-off fill-in."
+   },
+   {
+    "date": "2026-09-22",
+    "id": "s28",
+    "replaces": [],
+    "text": "On Thursday evenings I go to a knitting circle at the library at 6 p.m."
+   },
+   {
+    "date": "2026-10-13",
+    "id": "s29",
+    "replaces": [],
+    "text": "I planted garlic in my garden beds for next spring and covered them with straw."
+   }
+  ],
+  "today": "2026-11-01"
+ },
+ {
+  "questions": [
+   {
+    "answer_ids": [],
+    "as_of": null,
+    "id": "q1",
+    "text": "What are Sam's current ferry deckhand days and crossing times?",
+    "type": "current"
+   },
+   {
+    "answer_ids": [],
+    "as_of": null,
+    "id": "q2",
+    "text": "When and where are Sam's current fiddle lessons?",
+    "type": "current"
+   },
+   {
+    "answer_ids": [],
+    "as_of": null,
+    "id": "q3",
+    "text": "What was Sam's original ferry schedule in February 2026?",
+    "type": "past"
+   },
+   {
+    "answer_ids": [],
+    "as_of": null,
+    "id": "q4",
+    "text": "Which evening activities does Sam do on Tuesdays and Wednesdays?",
+    "type": "multi"
+   },
+   {
+    "answer_ids": [],
+    "as_of": null,
+    "id": "q5",
+    "text": "What regular ferry shift does Sam work on Sundays?",
+    "type": "absent"
+   }
+  ],
+  "scenario": "sam-charlottetown-ferry",
+  "statements": [
+   {
+    "date": "2026-02-03",
+    "id": "s1",
+    "replaces": [],
+    "text": "I work as a deckhand on the Wood Islands ferry, on the 6:30 a.m., 10 a.m., and 2 p.m. crossings on Mondays, Wednesdays, and Fridays."
+   },
+   {
+    "date": "2026-02-05",
+    "id": "s2",
+    "replaces": [],
+    "text": "My fiddle lessons are on Tuesday evenings at 6 p.m. at the music school in Charlottetown."
+   },
+   {
+    "date": "2026-02-10",
+    "id": "s3",
+    "replaces": [],
+    "text": "I am allergic to shellfish, so I do not eat in the ferry galley when shellfish is served."
+   },
+   {
+    "date": "2026-02-12",
+    "id": "s4",
+    "replaces": [],
+    "text": "I take my asthma inhaler 15 minutes before each ferry shift starts."
+   },
+   {
+    "date": "2026-02-19",
+    "id": "s5",
+    "replaces": [],
+    "text": "One crossing on February 18 was cancelled in a storm, just that day."
+   },
+   {
+    "date": "2026-02-26",
+    "id": "s6",
+    "replaces": [],
+    "text": "I covered one Saturday ferry shift for Luc, just that once."
+   },
+   {
+    "date": "2026-03-04",
+    "id": "s7",
+    "replaces": [],
+    "text": "I work the 6:30 a.m., 10 a.m., and 2 p.m. crossings on Mondays, Wednesdays, and Fridays, and now I also check the life jackets."
+   },
+   {
+    "date": "2026-03-11",
+    "id": "s8",
+    "replaces": [],
+    "text": "Luc, another deckhand, works the same crossings on Tuesdays and Thursdays."
+   },
+   {
+    "date": "2026-03-18",
+    "id": "s9",
+    "replaces": [],
+    "text": "On Sunday afternoons I play fiddle at the ceilidh at the hall from 3 to 5 p.m."
+   },
+   {
+    "date": "2026-03-25",
+    "id": "s10",
+    "replaces": [],
+    "text": "Starting in April, my ferry rotation changes to Tuesdays, Thursdays, and Saturdays on the 7 a.m., 11 a.m., and 3 p.m. crossings."
+   },
+   {
+    "date": "2026-04-03",
+    "id": "s11",
+    "replaces": [],
+    "text": "I hurt my shoulder and must not haul ropes with my right arm until I am cleared."
+   },
+   {
+    "date": "2026-04-10",
+    "id": "s12",
+    "replaces": [],
+    "text": "A visiting fiddler gave one special workshop on a Sunday, just that day."
+   },
+   {
+    "date": "2026-04-17",
+    "id": "s13",
+    "replaces": [],
+    "text": "For the week of April 20 only, I am on Monday and Wednesday crossings for training; it is temporary and my usual rotation returns after that week."
+   },
+   {
+    "date": "2026-05-01",
+    "id": "s14",
+    "replaces": [],
+    "text": "I live in a flat on Kent Street in Charlottetown near the harbour."
+   },
+   {
+    "date": "2026-05-08",
+    "id": "s15",
+    "replaces": [],
+    "text": "My fiddle lessons move to Thursday evenings at 7 p.m. at the community hall starting this week."
+   },
+   {
+    "date": "2026-05-15",
+    "id": "s16",
+    "replaces": [],
+    "text": "The ferry captain holds safety briefings on Saturday mornings before the first crossing."
+   },
+   {
+    "date": "2026-05-22",
+    "id": "s17",
+    "replaces": [],
+    "text": "My doctor changed my asthma inhaler timing: I now take it in the evening before bed instead of before each shift."
+   },
+   {
+    "date": "2026-06-05",
+    "id": "s18",
+    "replaces": [],
+    "text": "I take my boat safety refresher on the first Monday of each month."
+   },
+   {
+    "date": "2026-06-12",
+    "id": "s19",
+    "replaces": [],
+    "text": "My shoulder is healed and I am cleared to haul ropes with my right arm again."
+   },
+   {
+    "date": "2026-06-19",
+    "id": "s20",
+    "replaces": [],
+    "text": "I work as a deckhand on Tuesdays, Thursdays, and Saturdays on the 7 a.m., 11 a.m., and 3 p.m. crossings, and now I help with docking on Saturdays."
+   },
+   {
+    "date": "2026-06-26",
+    "id": "s21",
+    "replaces": [],
+    "text": "We ran one extra late crossing at 9 p.m. for Canada Day traffic, just that once."
+   },
+   {
+    "date": "2026-07-03",
+    "id": "s22",
+    "replaces": [],
+    "text": "I joined a Tuesday evening darts league at the Legion at 8 p.m."
+   },
+   {
+    "date": "2026-07-10",
+    "id": "s23",
+    "replaces": [],
+    "text": "My cousin Rene works Thursday evening fiddle lessons as a tutor assistant, the same evening as my lesson now."
+   },
+   {
+    "date": "2026-07-24",
+    "id": "s24",
+    "replaces": [],
+    "text": "I work as a deckhand on the ferry on Mondays, Tuesdays, and Fridays on the 8 a.m., noon, and 4 p.m. crossings."
+   },
+   {
+    "date": "2026-08-07",
+    "id": "s25",
+    "replaces": [],
+    "text": "My fiddle lessons are on Monday evenings at 6:30 p.m. at the music school in Charlottetown."
+   },
+   {
+    "date": "2026-08-21",
+    "id": "s26",
+    "replaces": [],
+    "text": "I am still allergic to shellfish and carry it on my crew medical card, same as before."
+   },
+   {
+    "date": "2026-09-04",
+    "id": "s27",
+    "replaces": [],
+    "text": "I filled in for one Wednesday evening fiddle class as a one-off cover for the tutor."
+   },
+   {
+    "date": "2026-09-18",
+    "id": "s28",
+    "replaces": [],
+    "text": "On Wednesday evenings I go to a Gaelic study group at 7 p.m."
+   },
+   {
+    "date": "2026-10-09",
+    "id": "s29",
+    "replaces": [],
+    "text": "I bought a new set of fiddle strings and a winter coat for the ferry deck."
+   }
+  ],
+  "today": "2026-11-01"
+ },
+ {
+  "questions": [
+   {
+    "answer_ids": [],
+    "as_of": null,
+    "id": "q1",
+    "text": "What are Greta's current library front desk volunteer days and hours?",
+    "type": "current"
+   },
+   {
+    "answer_ids": [],
+    "as_of": null,
+    "id": "q2",
+    "text": "When is the current children's storytime at the library?",
+    "type": "current"
+   },
+   {
+    "answer_ids": [],
+    "as_of": null,
+    "id": "q3",
+    "text": "What was Greta's original library desk schedule in February 2026?",
+    "type": "past"
+   },
+   {
+    "answer_ids": [],
+    "as_of": null,
+    "id": "q4",
+    "text": "Which library groups does Greta attend on Friday mornings and Thursday evenings?",
+    "type": "multi"
+   },
+   {
+    "answer_ids": [],
+    "as_of": null,
+    "id": "q5",
+    "text": "What library front desk shift does Greta work on Sundays?",
+    "type": "absent"
+   }
+  ],
+  "scenario": "greta-whitehorse-library",
+  "statements": [
+   {
+    "date": "2026-02-02",
+    "id": "s1",
+    "replaces": [],
+    "text": "I volunteer at the Whitehorse public library front desk on Tuesdays and Thursdays from 10 a.m. to 1 p.m."
+   },
+   {
+    "date": "2026-02-06",
+    "id": "s2",
+    "replaces": [],
+    "text": "I run the children's storytime at the library on Saturday mornings at 10:30 a.m."
+   },
+   {
+    "date": "2026-02-10",
+    "id": "s3",
+    "replaces": [],
+    "text": "I am allergic to latex, so the library keeps non-latex gloves for me at the desk."
+   },
+   {
+    "date": "2026-02-13",
+    "id": "s4",
+    "replaces": [],
+    "text": "I use my eye drops at noon each day, so I step away from the desk at noon on my shift days."
+   },
+   {
+    "date": "2026-02-20",
+    "id": "s5",
+    "replaces": [],
+    "text": "The library closed for one day on February 19 because of a burst pipe, just that day."
+   },
+   {
+    "date": "2026-02-27",
+    "id": "s6",
+    "replaces": [],
+    "text": "I covered one Friday desk shift for Priya at the library, just that once."
+   },
+   {
+    "date": "2026-03-05",
+    "id": "s7",
+    "replaces": [],
+    "text": "I volunteer at the library front desk on Tuesdays and Thursdays from 10 a.m. to 1 p.m., and now I also answer the phone at the desk."
+   },
+   {
+    "date": "2026-03-12",
+    "id": "s8",
+    "replaces": [],
+    "text": "Priya, another volunteer, works the front desk on Mondays and Wednesdays from 10 a.m. to 1 p.m."
+   },
+   {
+    "date": "2026-03-19",
+    "id": "s9",
+    "replaces": [],
+    "text": "On Wednesday evenings I attend the library book club from 6 to 7:30 p.m."
+   },
+   {
+    "date": "2026-03-26",
+    "id": "s10",
+    "replaces": [],
+    "text": "Starting in April, my library desk shifts change to Mondays and Wednesdays from 9 a.m. to noon."
+   },
+   {
+    "date": "2026-04-04",
+    "id": "s11",
+    "replaces": [],
+    "text": "I strained my back, so I must not lift book bins over seven kilograms until I am cleared."
+   },
+   {
+    "date": "2026-04-11",
+    "id": "s12",
+    "replaces": [],
+    "text": "A guest author gave one special reading on a Sunday afternoon, just that day."
+   },
+   {
+    "date": "2026-04-18",
+    "id": "s13",
+    "replaces": [],
+    "text": "For the week of April 20 only, I am on a Friday desk shift for inventory; it is temporary and my usual shifts return after that week."
+   },
+   {
+    "date": "2026-05-02",
+    "id": "s14",
+    "replaces": [],
+    "text": "I live in a small house on Hanson Street in Whitehorse and walk to the library."
+   },
+   {
+    "date": "2026-05-09",
+    "id": "s15",
+    "replaces": [],
+    "text": "Children's storytime moves to Sunday mornings at 11 a.m. at the library starting this week."
+   },
+   {
+    "date": "2026-05-16",
+    "id": "s16",
+    "replaces": [],
+    "text": "The head librarian, Ms. Chen, holds volunteer check-ins on Monday mornings before opening."
+   },
+   {
+    "date": "2026-05-23",
+    "id": "s17",
+    "replaces": [],
+    "text": "After allergy testing, the clinic told me I am not allergic to latex after all and removed it from my record."
+   },
+   {
+    "date": "2026-06-06",
+    "id": "s18",
+    "replaces": [],
+    "text": "I sort returned books on the first Friday of each month in the afternoon."
+   },
+   {
+    "date": "2026-06-13",
+    "id": "s19",
+    "replaces": [],
+    "text": "My back is healed and I am cleared to lift book bins normally again."
+   },
+   {
+    "date": "2026-06-20",
+    "id": "s20",
+    "replaces": [],
+    "text": "I volunteer at the library front desk on Mondays and Wednesdays from 9 a.m. to noon, and now I also shelve holds on Wednesdays."
+   },
+   {
+    "date": "2026-06-27",
+    "id": "s21",
+    "replaces": [],
+    "text": "The library held one extra late opening until 9 p.m. for the solstice festival, just that once."
+   },
+   {
+    "date": "2026-07-04",
+    "id": "s22",
+    "replaces": [],
+    "text": "I started a Friday morning French conversation group at the library at 9:30 a.m."
+   },
+   {
+    "date": "2026-07-11",
+    "id": "s23",
+    "replaces": [],
+    "text": "My friend Ana runs a storytime on Sunday mornings as a helper, the same time as my storytime now."
+   },
+   {
+    "date": "2026-07-25",
+    "id": "s24",
+    "replaces": [],
+    "text": "I volunteer at the Whitehorse public library front desk on Tuesdays and Fridays from 1 to 4 p.m."
+   },
+   {
+    "date": "2026-08-08",
+    "id": "s25",
+    "replaces": [],
+    "text": "Children's storytime is on Saturday mornings at 9:30 a.m. at the Whitehorse public library."
+   },
+   {
+    "date": "2026-08-22",
+    "id": "s26",
+    "replaces": [],
+    "text": "I still use my eye drops at noon each day, same as before."
+   },
+   {
+    "date": "2026-09-05",
+    "id": "s27",
+    "replaces": [],
+    "text": "I covered one Monday evening book club session as a one-off fill-in leader."
+   },
+   {
+    "date": "2026-09-19",
+    "id": "s28",
+    "replaces": [],
+    "text": "On Thursday evenings I help with the library's chess club from 6 to 8 p.m."
+   },
+   {
+    "date": "2026-10-10",
+    "id": "s29",
+    "replaces": [],
+    "text": "I donated a box of my old novels to the library book sale this fall."
+   }
+  ],
+  "today": "2026-11-01"
+ }
+]

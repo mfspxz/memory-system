@@ -1,0 +1,10 @@
+{
+  "frozen_at": "2026-11-24T14:54:26Z",
+  "manifest": "FROZEN.sha256",
+  "protocol": "Blind-Estate v3 change split. Authored by 4 blind writers (new personas disjoint from v1/v2), independently relabelled by 2 agents, disputes adjudicated case-by-case before freezing. Frozen before any scored run on this set. Targets event-shaped standing facts: standing facts phrased as recurring events (shifts, rehearsals, market days, rotations) that later genuinely change.",
+  "questions": 60,
+  "set_file": "test.json",
+  "sha256": "37c1eed2ca6670393f36e43b9839a63c17b699341b473015bed467c09396fcbb",
+  "summary": "12 scenarios, 348 statements, 84 replaces-pairs, 60 questions",
+  "split": "change"
+}

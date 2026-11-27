@@ -1,0 +1,8 @@
+fixture chain lines: 13
+duration_s=60
+iterations=13174
+panics=0
+accepted=201
+accepted_roundtrip_identical=199
+accepted_roundtrip_mismatch=2
+Error: "FUZZ FAILURE: 2 accepted inputs did not re-serialize identically"

@@ -1,0 +1,85 @@
+scenario: ingrid-bergen-nurse
+total_gold: 9
+caught: 1
+missed: 8
+all_gold_by_bucket:
+  coexist/no_conflict: 3
+  coexist/additive_marker: 1
+  coexist/event_never_retires: 1
+  coexist/multi_valued_slot: 1
+  escalate/slot_change_unsettled: 1
+  not_a_candidate: 1
+  supersede/slot_transition: 1
+missed_gold_by_bucket:
+  coexist/no_conflict: 3
+  coexist/additive_marker: 1
+  coexist/event_never_retires: 1
+  coexist/multi_valued_slot: 1
+  escalate/slot_change_unsettled: 1
+  not_a_candidate: 1
+missed_coexist_predicates:
+  different_value: 6
+  attribute_anchor: 0
+  same_slot: 1
+  shared_anchor_nonempty: 6
+  transition: 3
+all_coexist_predicates:
+  different_value: 31
+  attribute_anchor: 0
+  same_slot: 2
+  shared_anchor_nonempty: 31
+  transition: 9
+all_coexist_total: 31
+scenario: kofi-toronto-gradstudent
+total_gold: 9
+caught: 1
+missed: 8
+all_gold_by_bucket:
+  not_a_candidate: 5
+  coexist/no_conflict: 2
+  coexist/different_subject: 1
+  supersede/slot_transition: 1
+missed_gold_by_bucket:
+  not_a_candidate: 5
+  coexist/no_conflict: 2
+  coexist/different_subject: 1
+missed_coexist_predicates:
+  different_value: 3
+  attribute_anchor: 0
+  same_slot: 0
+  shared_anchor_nonempty: 3
+  transition: 0
+all_coexist_predicates:
+  different_value: 23
+  attribute_anchor: 0
+  same_slot: 0
+  shared_anchor_nonempty: 23
+  transition: 6
+all_coexist_total: 23
+scenario: mateo-monterrey-taqueria
+total_gold: 9
+caught: 0
+missed: 9
+all_gold_by_bucket:
+  coexist/no_conflict: 4
+  coexist/different_subject: 2
+  escalate/slot_change_unsettled: 2
+  coexist/event_never_retires: 1
+missed_gold_by_bucket:
+  coexist/no_conflict: 4
+  coexist/different_subject: 2
+  escalate/slot_change_unsettled: 2
+  coexist/event_never_retires: 1
+missed_coexist_predicates:
+  different_value: 7
+  attribute_anchor: 0
+  same_slot: 0
+  shared_anchor_nonempty: 7
+  transition: 5
+all_coexist_predicates:
+  different_value: 25
+  attribute_anchor: 0
+  same_slot: 2
+  shared_anchor_nonempty: 23
+  transition: 8
+all_coexist_total: 25

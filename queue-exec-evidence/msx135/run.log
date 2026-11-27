@@ -1,0 +1,5 @@
+N=0   R@10=0.7889 (answerable n=167)
+N=1   R@10=0.7485 (answerable n=167)
+N=5   R@10=0.7485 (answerable n=167)
+N=20  R@10=0.5968 (answerable n=167)
+monotone_non_increasing=true

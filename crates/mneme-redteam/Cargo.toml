@@ -1,0 +1,34 @@
+[package]
+name = "mneme-redteam"
+version = "0.1.0"
+edition = "2021"
+description = "WO-M17 adversarial acceptance suite: the steering prompt section 9 red-team, executed against the built memory system over its real APIs. Attack code lives in tests/ and one kill-test bin; the lib target is intentionally empty. Findings are pinned by assertion: a test that demonstrates a successful attack passes today and fails loudly the day the hole is fixed, which is what a findings regression suite is for."
+
+[dependencies]
+mneme-spine = { path = "../mneme-spine" }
+mneme-raw = { path = "../mneme-raw" }
+ref-graph-store = { path = "../../../organelles/crates/ref-graph-store", default-features = false }
+serde_json = "1"
+
+[dev-dependencies]
+mneme-gate = { path = "../mneme-gate" }
+mneme-rail = { path = "../mneme-rail" }
+mneme-perspective = { path = "../mneme-perspective" }
+mneme-mcp = { path = "../mneme-mcp" }
+mneme-write = { path = "../mneme-write" }
+mneme-spine = { path = "../mneme-spine" }
+mneme-raw = { path = "../mneme-raw" }
+mneme-observer = { path = "../mneme-observer" }
+mneme-manual = { path = "../mneme-manual" }
+mneme-boot = { path = "../mneme-boot" }
+mneme-boot-manual = { path = "../mneme-boot-manual" }
+mneme-verify = { path = "../mneme-verify" }
+mneme-index = { path = "../mneme-index" }
+mneme-filter = { path = "../mneme-filter" }
+ref-credential-broker = { path = "../../../organelles/crates/ref-credential-broker", default-features = false, features = ["native"] }
+ref-replay-registry = { path = "../../../organelles/crates/ref-replay-registry", default-features = false }
+ref-graph-store = { path = "../../../organelles/crates/ref-graph-store", default-features = false }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+hex = "0.4"

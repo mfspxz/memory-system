@@ -1,0 +1,37 @@
+{
+ "entries": [
+  {
+   "frozen_at": "2026-11-23T10:32:04Z",
+   "path": "blind-estate/v1/test.json",
+   "sha256": "d84c6314b5dd799bdd9f8731b8ab425f1c4ebe0dfaa753184ab19989a25da00a"
+  },
+  {
+   "frozen_at": "2026-11-23T10:32:04Z",
+   "path": "blind-estate/v1/partition_s.json",
+   "sha256": "8d9f1ef229b890f55ccec9ec35567b916737fd79733771e67e9daee4a9514683"
+  },
+  {
+   "frozen_at": "2026-11-23T11:44:59Z",
+   "path": "blind-estate/v2/test.json",
+   "sha256": "c2a9953f2bb01e5fd569f552adb8b5da3de65fd5429adfe60b4aabd1f7052987"
+  },
+  {
+   "frozen_at": "2026-11-24T14:46:00Z",
+   "path": "data/longmemeval_oracle.json",
+   "sha256": "821a2034d219ab45846873dd14c14f12cfe7776e73527a483f9dac095d38620c",
+   "source": "LongMemEval official cleaned release (huggingface.co/datasets/xiaowu0162/longmemeval-cleaned), obtained + hash-verified under MSX-149; frozen_at is the verification date recorded by that order"
+  },
+  {
+   "frozen_at": "2026-11-24T15:35:00Z",
+   "path": "blind-estate/v2-full/test.json",
+   "sha256": "6d3f7c20b0c19983846ca4e0029388293c1ece500c6ea7b276ce1a5b62320c5e",
+   "source": "Blind-Estate v2 FULL retrieval set built under MSX-147 over the frozen v2 statements; frozen_at is this order's freeze date"
+  },
+  {
+   "frozen_at": "2026-11-24T15:16:13Z",
+   "path": "blind-estate/v3/test.json",
+   "sha256": "37c1eed2ca6670393f36e43b9839a63c17b699341b473015bed467c09396fcbb"
+  }
+ ],
+ "ledger": "Dataset provenance ledger for every benchmark artifact loaded by the memory-system harness (MSX-140). Loading a governed dataset refuses on hash mismatch or a missing entry; see crates/mneme-bench/src/provenance.rs."
+}

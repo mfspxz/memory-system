@@ -1,0 +1,15 @@
+[package]
+name = "mneme-boot-manual"
+version = "0.1.0"
+edition = "2021"
+description = "Adapter wiring mneme-manual's catalog/resolve behind mneme-boot's ManualResolver trait. Boot depends on the trait only; mneme-manual knows nothing of boot; this crate depends on both."
+
+[dependencies]
+mneme-boot = { path = "../mneme-boot" }
+mneme-manual = { path = "../mneme-manual" }
+
+[dev-dependencies]
+serde_json = "1"
+mneme-gate = { path = "../mneme-gate" }
+ref-credential-broker = { path = "../../../organelles/crates/ref-credential-broker", default-features = false, features = ["native"] }
+ref-replay-registry = { path = "../../../organelles/crates/ref-replay-registry", default-features = false }

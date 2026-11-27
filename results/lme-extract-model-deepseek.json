@@ -1,0 +1,54 @@
+{
+  "dataset": "/home/hatch/workspace/city/memory-system/system_one/data/lme_e2e/lme_e2e.json",
+  "dataset_sha256": "7389ca446328738a9147193c589f07a400a393c45a4ce646d6c2fa2ddf48e555",
+  "errored_turns": 0,
+  "lane": "model",
+  "matcher": "mneme-write eval::score_cases token-Jaccard, greedy best-first one-to-one, micro-averaged",
+  "n_scenarios": 136,
+  "n_turns_scored": 1219,
+  "pin": "deepseek/deepseek-chat",
+  "served_models": {
+    "deepseek-flash": 1219
+  },
+  "subsets": {
+    "all": {
+      "f1": 0.507391130643228,
+      "fn": 877,
+      "fp": 1589,
+      "n_turns": 1219,
+      "precision": 0.4442112626792585,
+      "recall": 0.5915230554261761,
+      "tp": 1270
+    },
+    "all_excluding_errored_turns": {
+      "f1": 0.507391130643228,
+      "fn": 877,
+      "fp": 1589,
+      "n_turns": 1219,
+      "precision": 0.4442112626792585,
+      "recall": 0.5915230554261761,
+      "tp": 1270
+    },
+    "multi_fact_turns": {
+      "f1": 0.5058561070831009,
+      "fn": 616,
+      "fp": 1156,
+      "n_turns": 595,
+      "precision": 0.43965099369849736,
+      "recall": 0.5955351280367696,
+      "tp": 907
+    },
+    "single_fact_turns": {
+      "f1": 0.5112676056338029,
+      "fn": 261,
+      "fp": 433,
+      "n_turns": 624,
+      "precision": 0.45603015075376885,
+      "recall": 0.5817307692307693,
+      "tp": 363
+    }
+  },
+  "substituted_calls": 1219,
+  "threshold": 0.5,
+  "via": "deepseek"
+}

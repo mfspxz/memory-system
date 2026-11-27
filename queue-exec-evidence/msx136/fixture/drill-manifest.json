@@ -1,0 +1,32 @@
+{
+  "chain_head_seal": "43795af1d65add9705ba2b089d6af64c7aa3dccff59d28f18bf6048c7d7ae138",
+  "chain_height": 26,
+  "format": "mneme-spine-backup/1",
+  "segments": [
+    {
+      "bytes": 36864,
+      "path": "graph.sqlite",
+      "sha256": "279867e11e1e59f033040d5dcb3ddd6face26ace5d9cf695644d679e9477b261"
+    },
+    {
+      "bytes": 16720,
+      "path": "head-witness.jsonl",
+      "sha256": "9cfd5e2827c8ef3112f9e6fb429b78093f81248e8bdf6321b7bf174ffc38fda7"
+    },
+    {
+      "bytes": 271,
+      "path": "raw/records.jsonl",
+      "sha256": "2fe30cf0e73d19d888e2a4489799c7a46ca2f686cd7558443b474f521794ce2c"
+    },
+    {
+      "bytes": 17691,
+      "path": "receipts.jsonl",
+      "sha256": "4e00d944961c7e5dc78951cb0beea45fd3a74620661fe9cf892c2a8195a641b0"
+    },
+    {
+      "bytes": 50,
+      "path": "schema.json",
+      "sha256": "4748797e816b79924ee4365268dd19e9036b38096fc8bc32ac7798ea735070ef"
+    }
+  ]
+}

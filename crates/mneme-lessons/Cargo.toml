@@ -1,0 +1,20 @@
+[package]
+name = "mneme-lessons"
+version = "0.1.0"
+edition = "2021"
+description = "MNEME WO-M12 lessons & skills (C13): the procedural layer over the WO-M02 spine. Lessons are distilled rules that must cite raw evidence byte-exactly or be refused; skills are named procedures that cannot be filed without a recorded execution receipt. Both live in the spine as assertions (predicate lesson/skill); recall runs through mneme-index and the WO-A02 projection machinery; supersession goes through mneme-conflict. The layer records outcome links — it never judges them."
+
+[dependencies]
+mneme-conflict = { path = "../mneme-conflict" }
+mneme-filter = { path = "../mneme-filter" }
+mneme-index = { path = "../mneme-index" }
+mneme-raw = { path = "../mneme-raw" }
+mneme-spine = { path = "../mneme-spine" }
+ref-graph-store = { path = "../../../organelles/crates/ref-graph-store", default-features = false }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+sha2 = "0.10"
+hex = "0.4"
+
+[dev-dependencies]
+mneme-perspective = { path = "../mneme-perspective" }

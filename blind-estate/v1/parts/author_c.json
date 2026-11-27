@@ -1,0 +1,1049 @@
+[
+  {
+    "scenario": "harpreet-montreal-tenancy",
+    "today": "2026-11-12",
+    "statements": [
+      {
+        "id": "s1",
+        "date": "2025-09-05",
+        "text": "my rent is $950 a month for my flat on rue Saint-Denis",
+        "replaces": []
+      },
+      {
+        "id": "s2",
+        "date": "2025-09-07",
+        "text": "my landlord is Marc Tremblay and i deal with him directly for everything, no manager in between",
+        "replaces": []
+      },
+      {
+        "id": "s3",
+        "date": "2025-09-15",
+        "text": "i pay my rent by e-transfer on the 1st of every month",
+        "replaces": []
+      },
+      {
+        "id": "s4",
+        "date": "2025-09-22",
+        "text": "heating is included in my rent, i dont pay hydro for heat on top",
+        "replaces": []
+      },
+      {
+        "id": "s5",
+        "date": "2025-10-01",
+        "text": "i moved in today, my lease runs til june 30 2026",
+        "replaces": []
+      },
+      {
+        "id": "s6",
+        "date": "2025-10-10",
+        "text": "storage locker 4 in the basement is mine, thats where my bike stuff goes",
+        "replaces": []
+      },
+      {
+        "id": "s7",
+        "date": "2025-10-22",
+        "text": "my upstairs neighbour is Aline, she works nights at a hospital",
+        "replaces": []
+      },
+      {
+        "id": "s8",
+        "date": "2025-11-04",
+        "text": "marc gave me locker 9 as a second locker, extra space on top of locker 4",
+        "replaces": []
+      },
+      {
+        "id": "s9",
+        "date": "2025-11-20",
+        "text": "i bought a big rug for the living room, brand new, makes the place way warmer feeling",
+        "replaces": []
+      },
+      {
+        "id": "s10",
+        "date": "2025-12-02",
+        "text": "the bathroom tap is dripping bad, like all night drip drip",
+        "replaces": []
+      },
+      {
+        "id": "s11",
+        "date": "2025-12-09",
+        "text": "marc said he will fix the bathroom tap by dec 15, thats his promise",
+        "replaces": []
+      },
+      {
+        "id": "s12",
+        "date": "2025-12-16",
+        "text": "tap is still dripping and marc missed the dec 15 fix date, so that plan is dead",
+        "replaces": [
+          "s11"
+        ]
+      },
+      {
+        "id": "s13",
+        "date": "2026-01-06",
+        "text": "got a rent increase notice today, my rent will go up to $1010 a month from july 1",
+        "replaces": [
+          "s1"
+        ]
+      },
+      {
+        "id": "s14",
+        "date": "2026-01-20",
+        "text": "main tribunal jaan da faisla kar leya hai, eh rent increase mainu theek nahi lagda",
+        "replaces": []
+      },
+      {
+        "id": "s15",
+        "date": "2026-02-03",
+        "text": "i filed an application at the TAL to contest the rent increase, my file number is TAL-8841",
+        "replaces": []
+      },
+      {
+        "id": "s16",
+        "date": "2026-02-18",
+        "text": "my TAL hearing is scheduled for march 20 2026",
+        "replaces": []
+      },
+      {
+        "id": "s17",
+        "date": "2026-03-05",
+        "text": "hearing got moved, my TAL hearing is now april 14 2026",
+        "replaces": [
+          "s16"
+        ]
+      },
+      {
+        "id": "s18",
+        "date": "2026-03-22",
+        "text": "aline moved out last week, she took a job in Quebec City and left Montreal",
+        "replaces": []
+      },
+      {
+        "id": "s19",
+        "date": "2026-04-02",
+        "text": "hearing moved again ugh, my TAL hearing is now may 27 2026",
+        "replaces": [
+          "s17"
+        ]
+      },
+      {
+        "id": "s20",
+        "date": "2026-04-15",
+        "text": "marc hired a property manager named Sophie Lachance, now i deal with sophie for everything not marc",
+        "replaces": [
+          "s2"
+        ]
+      },
+      {
+        "id": "s21",
+        "date": "2026-04-28",
+        "text": "i went to a tenants info night at the community centre on april 27, just a one evening thing",
+        "replaces": []
+      },
+      {
+        "id": "s22",
+        "date": "2026-05-10",
+        "text": "i filed repair documents at the TAL for the tap and a mould spot, with dated photos, file add-on TAL-8841-B",
+        "replaces": []
+      },
+      {
+        "id": "s23",
+        "date": "2026-05-20",
+        "text": "the bathroom tap finally got repaired on may 19, no more dripping",
+        "replaces": [
+          "s10",
+          "s12"
+        ]
+      },
+      {
+        "id": "s24",
+        "date": "2026-05-27",
+        "text": "mera hearing ajj ho gaya, may 27 nu, decision is pending, hun bas wait karna hai",
+        "replaces": []
+      },
+      {
+        "id": "s25",
+        "date": "2026-06-15",
+        "text": "tribunal decision came, my rent is set at $975 a month from july 1, not the $1010 marc wanted",
+        "replaces": [
+          "s13"
+        ]
+      },
+      {
+        "id": "s26",
+        "date": "2026-06-24",
+        "text": "main pehla soch reha si july ch kitte hor move karna hai, par hun mera plan hai ethe hi rehna hai",
+        "replaces": []
+      },
+      {
+        "id": "s27",
+        "date": "2026-07-01",
+        "text": "i renewed my lease, it now runs til june 30 2027 and my rent is $975 a month",
+        "replaces": [
+          "s5"
+        ]
+      },
+      {
+        "id": "s28",
+        "date": "2026-08-12",
+        "text": "mould is back in the bathroom corner, i reported it to sophie again in writing",
+        "replaces": []
+      },
+      {
+        "id": "s29",
+        "date": "2026-09-03",
+        "text": "sophie left the management company, marc tremblay is back as my direct contact for everything",
+        "replaces": [
+          "s20"
+        ]
+      },
+      {
+        "id": "s30",
+        "date": "2026-10-08",
+        "text": "i switched how i pay, i pay rent by pre-authorized debit now instead of e-transfer",
+        "replaces": [
+          "s3"
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "text": "What is my rent now?",
+        "type": "current",
+        "answer_ids": [
+          "s27"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q2",
+        "text": "Who do I deal with directly about my flat now?",
+        "type": "current",
+        "answer_ids": [
+          "s29"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q3",
+        "text": "When does my current lease run until?",
+        "type": "current",
+        "answer_ids": [
+          "s27"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q4",
+        "text": "How do I pay my rent now?",
+        "type": "current",
+        "answer_ids": [
+          "s30"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q5",
+        "text": "Is my bathroom tap still dripping now?",
+        "type": "current",
+        "answer_ids": [
+          "s23"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q6",
+        "text": "Which storage locker did I have from the start and still have?",
+        "type": "current",
+        "answer_ids": [
+          "s6"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q7",
+        "text": "What is the mould problem I most recently reported?",
+        "type": "current",
+        "answer_ids": [
+          "s28"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q8",
+        "text": "What was my rent in December 2025?",
+        "type": "past",
+        "answer_ids": [
+          "s1"
+        ],
+        "as_of": "2025-12-01"
+      },
+      {
+        "id": "q9",
+        "text": "When was my TAL hearing scheduled, as I knew it in late February 2026?",
+        "type": "past",
+        "answer_ids": [
+          "s16"
+        ],
+        "as_of": "2026-02-25"
+      },
+      {
+        "id": "q10",
+        "text": "Who did I deal with about my flat in January 2026?",
+        "type": "past",
+        "answer_ids": [
+          "s2"
+        ],
+        "as_of": "2026-01-15"
+      },
+      {
+        "id": "q11",
+        "text": "How did I pay my rent in March 2026?",
+        "type": "past",
+        "answer_ids": [
+          "s3"
+        ],
+        "as_of": "2026-03-01"
+      },
+      {
+        "id": "q12",
+        "text": "Which lockers do I have?",
+        "type": "multi",
+        "answer_ids": [
+          "s6",
+          "s8"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q13",
+        "text": "Which filings did I make at the TAL?",
+        "type": "multi",
+        "answer_ids": [
+          "s15",
+          "s22"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q14",
+        "text": "Which statements in Punjabi describe my decision to go to the tribunal and my plan to stay?",
+        "type": "multi",
+        "answer_ids": [
+          "s14",
+          "s26"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q15",
+        "text": "Do I have a parking spot included with my flat?",
+        "type": "absent",
+        "answer_ids": [],
+        "as_of": null
+      },
+      {
+        "id": "q16",
+        "text": "What is my landlord's phone number?",
+        "type": "absent",
+        "answer_ids": [],
+        "as_of": null
+      }
+    ]
+  },
+  {
+    "scenario": "harpreet-montreal-music",
+    "today": "2026-11-12",
+    "statements": [
+      {
+        "id": "s1",
+        "date": "2025-09-08",
+        "text": "i play lead guitar in a band called Northern Static, we do indie rock covers and originals",
+        "replaces": []
+      },
+      {
+        "id": "s2",
+        "date": "2025-09-12",
+        "text": "my main guitar is a sunburst Telecaster, thats the one i gig with",
+        "replaces": []
+      },
+      {
+        "id": "s3",
+        "date": "2025-09-19",
+        "text": "our drummer in Northern Static is Priya, she has been with us since the start",
+        "replaces": []
+      },
+      {
+        "id": "s4",
+        "date": "2025-09-26",
+        "text": "i am also in a second band, a punjabi fusion trio called Raunaq",
+        "replaces": []
+      },
+      {
+        "id": "s5",
+        "date": "2025-10-03",
+        "text": "we rehearse, Northern Static i mean, at Studio B on rue Ontario, tuesday nights",
+        "replaces": []
+      },
+      {
+        "id": "s6",
+        "date": "2025-10-11",
+        "text": "sada staple closer hai 'Last Train Home', har gig te ohi last gaunde haan",
+        "replaces": []
+      },
+      {
+        "id": "s7",
+        "date": "2025-10-18",
+        "text": "i bought a used Fender Blues Junior amp today, extra amp for small rooms, on top of my main amp",
+        "replaces": []
+      },
+      {
+        "id": "s8",
+        "date": "2025-10-25",
+        "text": "we played a one-off gig at a halloween house party on oct 24, costumes and all, just that one night",
+        "replaces": []
+      },
+      {
+        "id": "s9",
+        "date": "2025-11-07",
+        "text": "our bass player in Northern Static, Dev, got a new job in Toronto, thats his news",
+        "replaces": []
+      },
+      {
+        "id": "s10",
+        "date": "2025-11-15",
+        "text": "i own a black Les Paul copy as my backup guitar",
+        "replaces": []
+      },
+      {
+        "id": "s11",
+        "date": "2025-12-05",
+        "text": "Raunaq played a gig at a community hall in Parc-Extension on dec 4",
+        "replaces": []
+      },
+      {
+        "id": "s12",
+        "date": "2025-12-19",
+        "text": "i sold my black Les Paul copy backup guitar to a guy from Laval",
+        "replaces": [
+          "s10"
+        ]
+      },
+      {
+        "id": "s13",
+        "date": "2026-01-09",
+        "text": "priya left Northern Static, she quit the band to focus on her nursing shifts",
+        "replaces": [
+          "s3"
+        ]
+      },
+      {
+        "id": "s14",
+        "date": "2026-01-23",
+        "text": "our new drummer in Northern Static is Samir, he replaced priya on drums",
+        "replaces": [
+          "s13"
+        ]
+      },
+      {
+        "id": "s15",
+        "date": "2026-02-06",
+        "text": "we moved rehearsals, Northern Static now rehearses at JamSpace on Saint-Laurent, still tuesdays",
+        "replaces": [
+          "s5"
+        ]
+      },
+      {
+        "id": "s16",
+        "date": "2026-02-20",
+        "text": "i traded my Blues Junior amp for a Vox AC15, so the Blues Junior is gone",
+        "replaces": [
+          "s7"
+        ]
+      },
+      {
+        "id": "s17",
+        "date": "2026-03-06",
+        "text": "mera nava guitar hai ik white Stratocaster, main ohnu main guitar bana leya hai, tele hun backup hai",
+        "replaces": [
+          "s2"
+        ]
+      },
+      {
+        "id": "s18",
+        "date": "2026-03-20",
+        "text": "Raunaq changed its name, the trio is now called Raunaq Nights",
+        "replaces": [
+          "s4"
+        ]
+      },
+      {
+        "id": "s19",
+        "date": "2026-04-03",
+        "text": "we dropped 'Last Train Home' as our closer, our staple closer is now 'Northern Lights'",
+        "replaces": [
+          "s6"
+        ]
+      },
+      {
+        "id": "s20",
+        "date": "2026-04-17",
+        "text": "dev moved back to Montreal from Toronto, his toronto job fell through",
+        "replaces": []
+      },
+      {
+        "id": "s21",
+        "date": "2026-05-01",
+        "text": "i bought a second Stratocaster, a red one, as an extra guitar for Raunaq Nights gigs",
+        "replaces": []
+      },
+      {
+        "id": "s22",
+        "date": "2026-05-15",
+        "text": "Northern Static has a gig booked at Bar Le Ritz on june 10",
+        "replaces": []
+      },
+      {
+        "id": "s23",
+        "date": "2026-05-29",
+        "text": "the Bar Le Ritz gig got moved, Northern Static now plays there on june 24",
+        "replaces": [
+          "s22"
+        ]
+      },
+      {
+        "id": "s24",
+        "date": "2026-06-12",
+        "text": "samir broke his wrist, he is out as our drummer for now, cant play",
+        "replaces": [
+          "s14"
+        ]
+      },
+      {
+        "id": "s25",
+        "date": "2026-06-26",
+        "text": "our drummer in Northern Static now is Elena, she stepped in for samir and stayed",
+        "replaces": [
+          "s24"
+        ]
+      },
+      {
+        "id": "s26",
+        "date": "2026-07-10",
+        "text": "asi rehearsal space phir badal leya, hun asi Studio B wapas aa gaye haan ontario street te",
+        "replaces": [
+          "s15"
+        ]
+      },
+      {
+        "id": "s27",
+        "date": "2026-08-14",
+        "text": "i added a looper pedal to my board, extra detail, my board also still has the same tuner and drive pedals",
+        "replaces": []
+      },
+      {
+        "id": "s28",
+        "date": "2026-09-18",
+        "text": "Northern Static played the Mile End street fair on sept 17, one day festival set",
+        "replaces": []
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "text": "What is my main guitar now?",
+        "type": "current",
+        "answer_ids": [
+          "s17"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q2",
+        "text": "Who is the drummer in Northern Static now?",
+        "type": "current",
+        "answer_ids": [
+          "s25"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q3",
+        "text": "Where does Northern Static rehearse now?",
+        "type": "current",
+        "answer_ids": [
+          "s26"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q4",
+        "text": "What is the name of my second band now?",
+        "type": "current",
+        "answer_ids": [
+          "s18"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q5",
+        "text": "What song is Northern Static's staple closer now?",
+        "type": "current",
+        "answer_ids": [
+          "s19"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q6",
+        "text": "What amp do I have after the trade?",
+        "type": "current",
+        "answer_ids": [
+          "s16"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q7",
+        "text": "Do I still own the black Les Paul copy?",
+        "type": "current",
+        "answer_ids": [
+          "s12"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q8",
+        "text": "Who was the drummer in Northern Static in November 2025?",
+        "type": "past",
+        "answer_ids": [
+          "s3"
+        ],
+        "as_of": "2025-11-01"
+      },
+      {
+        "id": "q9",
+        "text": "Where did Northern Static rehearse in November 2025?",
+        "type": "past",
+        "answer_ids": [
+          "s5"
+        ],
+        "as_of": "2025-11-01"
+      },
+      {
+        "id": "q10",
+        "text": "What was my main guitar in December 2025?",
+        "type": "past",
+        "answer_ids": [
+          "s2"
+        ],
+        "as_of": "2025-12-01"
+      },
+      {
+        "id": "q11",
+        "text": "What was Northern Static's staple closer in January 2026?",
+        "type": "past",
+        "answer_ids": [
+          "s6"
+        ],
+        "as_of": "2026-01-15"
+      },
+      {
+        "id": "q12",
+        "text": "Which Stratocasters do I own now?",
+        "type": "multi",
+        "answer_ids": [
+          "s17",
+          "s21"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q13",
+        "text": "Which bands am I in, as they are named now?",
+        "type": "multi",
+        "answer_ids": [
+          "s1",
+          "s18"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q14",
+        "text": "What one-off performances did I play?",
+        "type": "multi",
+        "answer_ids": [
+          "s8",
+          "s28"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q15",
+        "text": "Do I own a drum kit of my own?",
+        "type": "absent",
+        "answer_ids": [],
+        "as_of": null
+      },
+      {
+        "id": "q16",
+        "text": "What is Samir's last name?",
+        "type": "absent",
+        "answer_ids": [],
+        "as_of": null
+      }
+    ]
+  },
+  {
+    "scenario": "harpreet-montreal-documents",
+    "today": "2026-11-12",
+    "statements": [
+      {
+        "id": "s1",
+        "date": "2025-09-10",
+        "text": "my canadian passport expires in march 2026, number is AC447821",
+        "replaces": []
+      },
+      {
+        "id": "s2",
+        "date": "2025-09-18",
+        "text": "my quebec drivers licence is class 5 only, cars only",
+        "replaces": []
+      },
+      {
+        "id": "s3",
+        "date": "2025-10-02",
+        "text": "my everyday wallet cards are my health card and my TD debit card",
+        "replaces": []
+      },
+      {
+        "id": "s4",
+        "date": "2025-10-09",
+        "text": "a Visa credit card is my only credit card",
+        "replaces": []
+      },
+      {
+        "id": "s5",
+        "date": "2025-10-15",
+        "text": "main india jaan di planning kar reha haan, visa apply karna hai family nu milan layi",
+        "replaces": []
+      },
+      {
+        "id": "s6",
+        "date": "2025-11-04",
+        "text": "i booked a trip to Toronto for dec 12 to 14 to see cousins",
+        "replaces": []
+      },
+      {
+        "id": "s7",
+        "date": "2025-11-20",
+        "text": "i applied for an indian e-visa on nov 19, status is submitted and pending",
+        "replaces": []
+      },
+      {
+        "id": "s8",
+        "date": "2025-12-08",
+        "text": "the Toronto trip got moved, i am now going dec 19 to 21 instead",
+        "replaces": [
+          "s6"
+        ]
+      },
+      {
+        "id": "s9",
+        "date": "2025-12-22",
+        "text": "toronto trip done, back in montreal on dec 21, nice trip",
+        "replaces": []
+      },
+      {
+        "id": "s10",
+        "date": "2026-01-12",
+        "text": "my e-visa for india got refused on jan 10, reason given was a photo mismatch",
+        "replaces": [
+          "s7"
+        ]
+      },
+      {
+        "id": "s11",
+        "date": "2026-01-26",
+        "text": "i bought travel insurance for india from Manulife, policy M-99213, covers feb to march",
+        "replaces": []
+      },
+      {
+        "id": "s12",
+        "date": "2026-01-28",
+        "text": "my plan is to travel to india from feb 20 to march 5",
+        "replaces": []
+      },
+      {
+        "id": "s13",
+        "date": "2026-02-02",
+        "text": "i reapplied for the indian e-visa with a new photo, status is submitted again",
+        "replaces": []
+      },
+      {
+        "id": "s14",
+        "date": "2026-02-16",
+        "text": "mera wallet gumm gaya si bus te, health card te debit card sab andar si, bahut tension ho gayi",
+        "replaces": []
+      },
+      {
+        "id": "s15",
+        "date": "2026-02-18",
+        "text": "i got a replacement TD debit card, new card, the old debit card is cancelled",
+        "replaces": [
+          "s3"
+        ]
+      },
+      {
+        "id": "s16",
+        "date": "2026-02-25",
+        "text": "i got a replacement health card in the mail, new card is active, the old one is void",
+        "replaces": []
+      },
+      {
+        "id": "s17",
+        "date": "2026-03-03",
+        "text": "my indian e-visa is approved now, granted on march 2, valid for entry til april 2",
+        "replaces": [
+          "s13"
+        ]
+      },
+      {
+        "id": "s18",
+        "date": "2026-03-10",
+        "text": "i renewed my passport, my new passport number is AC991304 and it expires in march 2036",
+        "replaces": [
+          "s1"
+        ]
+      },
+      {
+        "id": "s19",
+        "date": "2026-03-20",
+        "text": "i cancelled the Manulife travel insurance policy M-99213, got a refund, india dates changed",
+        "replaces": [
+          "s11"
+        ]
+      },
+      {
+        "id": "s20",
+        "date": "2026-04-05",
+        "text": "main hun may ch india ja reha haan, pehla wala feb-march wala plan cancel ho gaya hai",
+        "replaces": [
+          "s12"
+        ]
+      },
+      {
+        "id": "s21",
+        "date": "2026-04-12",
+        "text": "i bought new travel insurance for india from Blue Cross, policy BC-77120, covers may",
+        "replaces": []
+      },
+      {
+        "id": "s22",
+        "date": "2026-04-20",
+        "text": "i passed my motorcycle test, my licence is now class 5 and class 6A, bikes included",
+        "replaces": [
+          "s2"
+        ]
+      },
+      {
+        "id": "s23",
+        "date": "2026-05-08",
+        "text": "i flew to india on may 6, in punjab now visiting family",
+        "replaces": []
+      },
+      {
+        "id": "s24",
+        "date": "2026-05-28",
+        "text": "back from india on may 27, trip is done, jet lagged bad",
+        "replaces": []
+      },
+      {
+        "id": "s25",
+        "date": "2026-06-15",
+        "text": "my sister Simran got her own passport renewed in june, thats her paperwork sorted",
+        "replaces": []
+      },
+      {
+        "id": "s26",
+        "date": "2026-07-07",
+        "text": "i planned a road trip to Quebec City for aug 15 to 17 with friends",
+        "replaces": []
+      },
+      {
+        "id": "s27",
+        "date": "2026-07-29",
+        "text": "quebec city road trip moved, we are going sept 5 to 7 instead",
+        "replaces": [
+          "s26"
+        ]
+      },
+      {
+        "id": "s28",
+        "date": "2026-08-18",
+        "text": "i added a second credit card, a Mastercard, extra card on top of my Visa",
+        "replaces": [
+          "s4"
+        ]
+      },
+      {
+        "id": "s29",
+        "date": "2026-09-09",
+        "text": "quebec city trip done sept 5 to 7, back home now",
+        "replaces": []
+      },
+      {
+        "id": "s30",
+        "date": "2026-10-20",
+        "text": "i am planning a trip to Vancouver in january 2027 to visit a friend, flights not booked yet",
+        "replaces": []
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "text": "What is my passport number now and when does it expire?",
+        "type": "current",
+        "answer_ids": [
+          "s18"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q2",
+        "text": "What classes is my drivers licence now?",
+        "type": "current",
+        "answer_ids": [
+          "s22"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q3",
+        "text": "What is the status of my indian e-visa application process, finally?",
+        "type": "current",
+        "answer_ids": [
+          "s17"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q4",
+        "text": "Which travel insurance policy covers my May india trip?",
+        "type": "current",
+        "answer_ids": [
+          "s21"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q5",
+        "text": "Which credit cards do I have now?",
+        "type": "current",
+        "answer_ids": [
+          "s28"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q6",
+        "text": "What trip am I planning for January 2027?",
+        "type": "current",
+        "answer_ids": [
+          "s30"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q7",
+        "text": "What happened to my old TD debit card?",
+        "type": "current",
+        "answer_ids": [
+          "s15"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q8",
+        "text": "When did my passport expire, as it stood in November 2025?",
+        "type": "past",
+        "answer_ids": [
+          "s1"
+        ],
+        "as_of": "2025-11-01"
+      },
+      {
+        "id": "q9",
+        "text": "What was my licence class in December 2025?",
+        "type": "past",
+        "answer_ids": [
+          "s2"
+        ],
+        "as_of": "2025-12-01"
+      },
+      {
+        "id": "q10",
+        "text": "What were my Toronto trip dates, as booked in early December 2025 after the change?",
+        "type": "past",
+        "answer_ids": [
+          "s8"
+        ],
+        "as_of": "2025-12-10"
+      },
+      {
+        "id": "q11",
+        "text": "What was my india travel plan in February 2026?",
+        "type": "past",
+        "answer_ids": [
+          "s12"
+        ],
+        "as_of": "2026-02-10"
+      },
+      {
+        "id": "q12",
+        "text": "Which replacement cards did I get after losing my wallet?",
+        "type": "multi",
+        "answer_ids": [
+          "s15",
+          "s16"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q13",
+        "text": "Which trips have I completed?",
+        "type": "multi",
+        "answer_ids": [
+          "s9",
+          "s24",
+          "s29"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q14",
+        "text": "Which insurance policies did I buy for india?",
+        "type": "multi",
+        "answer_ids": [
+          "s11",
+          "s21"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q15",
+        "text": "Do I have a US visa?",
+        "type": "absent",
+        "answer_ids": [],
+        "as_of": null
+      },
+      {
+        "id": "q16",
+        "text": "What is my health card number?",
+        "type": "absent",
+        "answer_ids": [],
+        "as_of": null
+      }
+    ]
+  }
+]

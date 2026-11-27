@@ -1,0 +1,18 @@
+[package]
+name = "mneme-conflict"
+version = "0.1.0"
+edition = "2021"
+description = "MNEME C7 conflict engine (WO-M05): deterministic pair classification for assertion filing — duplicate suppression, slot conflicts, guards, wrong-retirement protection; rules-only (semantic head plugs in at WO-M09)"
+
+[dependencies]
+mneme-filter = { path = "../mneme-filter" }
+mneme-spine = { path = "../mneme-spine" }
+ref-graph-store = { path = "../../../organelles/crates/ref-graph-store", default-features = false, features = ["sqlite"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+sha2 = "0.10"
+hex = "0.4"
+
+[dev-dependencies]
+mneme-bench = { path = "../mneme-bench" }
+mneme-raw = { path = "../mneme-raw" }

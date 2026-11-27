@@ -1,0 +1,5 @@
+temporal       n=131  top1  62.6% [ 54.1– 70.4]  (82/131)   recall@10 mean 0.8092 [0.7405–0.8740] (n=131)
+multi-hop      n=36   top1  55.6% [ 39.6– 70.5]  (20/36)   recall@10 mean 0.7153 [0.6042–0.8194] (n=36)
+negation       n=26   top1   0.0% [  0.0– 12.9]  (0/26)   recall@10 mean 0.0000 [0.0000–0.0000] (n=1)
+entity-dense   n=56   top1  62.5% [ 49.4– 74.0]  (35/56)   recall@10 mean 0.8958 [0.8125–0.9688] (n=48)
+wrote queue-exec-evidence/msx138/stratified.json

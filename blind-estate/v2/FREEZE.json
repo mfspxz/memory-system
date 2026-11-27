@@ -1,0 +1,10 @@
+{
+  "frozen_at": "2026-11-23T11:44:59Z",
+  "manifest": "FROZEN.sha256",
+  "protocol": "Blind-Estate v2 change split. Authored by 4 blind writers (new personas disjoint from v1), independently relabelled by 2 agents, disputes adjudicated case-by-case before freezing. Frozen before any scored run on this set. The change head (WO-M09) was not designed or trained on this set; its features were fixed by the WO-M09 brief before authoring began.",
+  "questions": 60,
+  "set_file": "test.json",
+  "sha256": "c2a9953f2bb01e5fd569f552adb8b5da3de65fd5429adfe60b4aabd1f7052987",
+  "summary": "12 scenarios, 350 statements, 143 replaces-pairs, 60 questions",
+  "split": "change"
+}

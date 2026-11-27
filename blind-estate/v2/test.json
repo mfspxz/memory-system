@@ -1,0 +1,3008 @@
+[
+ {
+  "scenario": "sana-edmonton-clinic",
+  "today": "2026-11-01",
+  "statements": [
+   {
+    "id": "s1",
+    "date": "2026-02-02",
+    "text": "My clinic shifts run Monday to Thursday, 7 to 3 at the Mill Woods clinic.",
+    "replaces": []
+   },
+   {
+    "id": "s2",
+    "date": "2026-02-04",
+    "text": "My nursing practicum this term is at Grey Nuns Hospital.",
+    "replaces": []
+   },
+   {
+    "id": "s3",
+    "date": "2026-02-06",
+    "text": "My part-time clinic pay rate is $18.50 an hour.",
+    "replaces": []
+   },
+   {
+    "id": "s4",
+    "date": "2026-02-09",
+    "text": "My preceptor at the clinic is Jen Kowalski.",
+    "replaces": []
+   },
+   {
+    "id": "s5",
+    "date": "2026-02-11",
+    "text": "The clinic supervisor I report to is Dr. Patel.",
+    "replaces": []
+   },
+   {
+    "id": "s6",
+    "date": "2026-02-14",
+    "text": "Just for today I swapped shifts and covered Saturday morning for Priya, back to normal tomorrow.",
+    "replaces": []
+   },
+   {
+    "id": "s7",
+    "date": "2026-02-18",
+    "text": "I wear navy scrubs at the clinic, they gave me two sets.",
+    "replaces": []
+   },
+   {
+    "id": "s8",
+    "date": "2026-02-21",
+    "text": "I have anatomy lab every Friday, 9 to 11, all term.",
+    "replaces": []
+   },
+   {
+    "id": "s9",
+    "date": "2026-03-02",
+    "text": "I also picked up Sunday vaccine clinic shifts, thats extra on top of my regular shifts.",
+    "replaces": []
+   },
+   {
+    "id": "s10",
+    "date": "2026-03-05",
+    "text": "My preceptor at the clinic is Marcus Lee.",
+    "replaces": [
+     "s4"
+    ]
+   },
+   {
+    "id": "s11",
+    "date": "2026-03-10",
+    "text": "My part-time clinic pay rate is $19.75 an hour.",
+    "replaces": [
+     "s3"
+    ]
+   },
+   {
+    "id": "s12",
+    "date": "2026-03-15",
+    "text": "The clinic supervisor I report to is Dr. Nguyen.",
+    "replaces": [
+     "s5"
+    ]
+   },
+   {
+    "id": "s13",
+    "date": "2026-03-20",
+    "text": "My nursing practicum this term is at Misericordia Hospital.",
+    "replaces": [
+     "s2"
+    ]
+   },
+   {
+    "id": "s14",
+    "date": "2026-04-01",
+    "text": "I wear teal scrubs at the clinic now, they reissued everyones sets.",
+    "replaces": [
+     "s7"
+    ]
+   },
+   {
+    "id": "s15",
+    "date": "2026-04-06",
+    "text": "My clinic shifts run Tuesday to Friday, 8 to 4 at the Mill Woods clinic.",
+    "replaces": [
+     "s1"
+    ]
+   },
+   {
+    "id": "s16",
+    "date": "2026-04-12",
+    "text": "My locker at the clinic is number 14, second row by the staff room.",
+    "replaces": []
+   },
+   {
+    "id": "s17",
+    "date": "2026-04-18",
+    "text": "My locker at the clinic is number 22.",
+    "replaces": [
+     "s16"
+    ]
+   },
+   {
+    "id": "s18",
+    "date": "2026-05-03",
+    "text": "I get to the clinic on the number 8 bus, it drops me right on 66 Street.",
+    "replaces": []
+   },
+   {
+    "id": "s19",
+    "date": "2026-05-12",
+    "text": "I get to the clinic by car now, I have a parking pass for the staff lot.",
+    "replaces": [
+     "s18"
+    ]
+   },
+   {
+    "id": "s20",
+    "date": "2026-05-20",
+    "text": "My lunch break at clinic is at 12, just half an hour most days.",
+    "replaces": []
+   },
+   {
+    "id": "s21",
+    "date": "2026-06-01",
+    "text": "Priyas preceptor is also Jen Kowalski, we were joking we share her.",
+    "replaces": []
+   },
+   {
+    "id": "s22",
+    "date": "2026-06-08",
+    "text": "My practicum instructor this term is Professor Chen.",
+    "replaces": []
+   },
+   {
+    "id": "s23",
+    "date": "2026-06-15",
+    "text": "I follow a caseload of six patients for my practicum notes.",
+    "replaces": []
+   },
+   {
+    "id": "s24",
+    "date": "2026-07-06",
+    "text": "My lunch break at clinic is at 12:30.",
+    "replaces": [
+     "s20"
+    ]
+   },
+   {
+    "id": "s25",
+    "date": "2026-07-13",
+    "text": "My practicum instructor this term is Professor Alvarez.",
+    "replaces": [
+     "s22"
+    ]
+   },
+   {
+    "id": "s26",
+    "date": "2026-08-04",
+    "text": "I follow a caseload of nine patients for my practicum notes.",
+    "replaces": [
+     "s23"
+    ]
+   },
+   {
+    "id": "s27",
+    "date": "2026-09-09",
+    "text": "Had a one-off appointment with the practicum office on Sept 9 at 10am about my fall forms, all sorted.",
+    "replaces": []
+   },
+   {
+    "id": "s28",
+    "date": "2026-10-05",
+    "text": "I also tutor first-year nursing students on Saturday mornings, a second little gig I do on top of the clinic work.",
+    "replaces": []
+   }
+  ],
+  "questions": [
+   {
+    "id": "q1",
+    "text": "What are my current clinic shifts?",
+    "type": "current",
+    "answer_ids": [
+     "s15"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q2",
+    "text": "What was my clinic pay rate in February?",
+    "type": "past",
+    "answer_ids": [
+     "s3"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q3",
+    "text": "Who is my preceptor and who supervises me at the clinic now?",
+    "type": "multi",
+    "answer_ids": [
+     "s10",
+     "s12"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q4",
+    "text": "Do I have a clinic shift on Wednesdays in the fall schedule?",
+    "type": "current",
+    "answer_ids": [
+     "s15"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q5",
+    "text": "What is my clinic parking pass number?",
+    "type": "absent",
+    "answer_ids": [],
+    "as_of": null
+   }
+  ]
+ },
+ {
+  "scenario": "sana-edmonton-housing",
+  "today": "2026-11-01",
+  "statements": [
+   {
+    "id": "s1",
+    "date": "2026-02-03",
+    "text": "I live in a two-bedroom apartment at 11234 82 Avenue, unit 204, near Whyte Ave.",
+    "replaces": []
+   },
+   {
+    "id": "s2",
+    "date": "2026-02-05",
+    "text": "My roommate is Aisha Khan, shes in her last year of social work.",
+    "replaces": []
+   },
+   {
+    "id": "s3",
+    "date": "2026-02-07",
+    "text": "My share of the rent is $850 a month.",
+    "replaces": []
+   },
+   {
+    "id": "s4",
+    "date": "2026-02-10",
+    "text": "Our landlord is Mr. Thompson, he lives out in St. Albert.",
+    "replaces": []
+   },
+   {
+    "id": "s5",
+    "date": "2026-02-13",
+    "text": "My mailing address is my parents place in Mill Woods, I get most official mail sent there even tho I dont live there.",
+    "replaces": []
+   },
+   {
+    "id": "s6",
+    "date": "2026-02-17",
+    "text": "Garbage pickup for our building is every Tuesday morning.",
+    "replaces": []
+   },
+   {
+    "id": "s7",
+    "date": "2026-02-20",
+    "text": "Our internet at the apartment is with Telus, the basic fibre plan.",
+    "replaces": []
+   },
+   {
+    "id": "s8",
+    "date": "2026-02-24",
+    "text": "My parking stall behind the building is number 12.",
+    "replaces": []
+   },
+   {
+    "id": "s9",
+    "date": "2026-03-03",
+    "text": "Im staying at my sisters place in Sherwood Park for a week while our bathroom gets retiled, back home after that.",
+    "replaces": []
+   },
+   {
+    "id": "s10",
+    "date": "2026-03-08",
+    "text": "My roommate is Priya Nair.",
+    "replaces": [
+     "s2"
+    ]
+   },
+   {
+    "id": "s11",
+    "date": "2026-03-12",
+    "text": "My share of the rent is $875 a month.",
+    "replaces": [
+     "s3"
+    ]
+   },
+   {
+    "id": "s12",
+    "date": "2026-03-18",
+    "text": "The address on my drivers licence still says my parents Mill Woods address, I never updated it when I moved out.",
+    "replaces": []
+   },
+   {
+    "id": "s13",
+    "date": "2026-03-25",
+    "text": "Our landlord is Ms. Garcia, she bought the building this spring.",
+    "replaces": [
+     "s4"
+    ]
+   },
+   {
+    "id": "s14",
+    "date": "2026-04-02",
+    "text": "Garbage pickup for our building is every Thursday morning.",
+    "replaces": [
+     "s6"
+    ]
+   },
+   {
+    "id": "s15",
+    "date": "2026-04-09",
+    "text": "I had a package sent to my parents address in Mill Woods because our building parcels keep getting stolen, I picked it up there on the weekend.",
+    "replaces": []
+   },
+   {
+    "id": "s16",
+    "date": "2026-04-15",
+    "text": "Our internet at the apartment is with Rogers now.",
+    "replaces": [
+     "s7"
+    ]
+   },
+   {
+    "id": "s17",
+    "date": "2026-04-22",
+    "text": "My parking stall behind the building is number 29.",
+    "replaces": [
+     "s8"
+    ]
+   },
+   {
+    "id": "s18",
+    "date": "2026-05-06",
+    "text": "The apartment has a little south-facing balcony, Aisha— I mean Priya keeps herbs out there. It faces the alley.",
+    "replaces": []
+   },
+   {
+    "id": "s19",
+    "date": "2026-05-14",
+    "text": "Our lease at 82 Avenue runs until August 31.",
+    "replaces": []
+   },
+   {
+    "id": "s20",
+    "date": "2026-05-21",
+    "text": "The building door code is 4419, I keep forgetting and texting Priya.",
+    "replaces": []
+   },
+   {
+    "id": "s21",
+    "date": "2026-06-03",
+    "text": "Our lease at 82 Avenue runs until October 31, the landlord extended it two months.",
+    "replaces": [
+     "s19"
+    ]
+   },
+   {
+    "id": "s22",
+    "date": "2026-06-10",
+    "text": "The building door code is 7782.",
+    "replaces": [
+     "s20"
+    ]
+   },
+   {
+    "id": "s23",
+    "date": "2026-06-17",
+    "text": "Priyas share of the rent is also $875 a month, we split it evenly.",
+    "replaces": []
+   },
+   {
+    "id": "s24",
+    "date": "2026-07-08",
+    "text": "I live in a one-bedroom apartment at 9910 104 Street, unit 511, downtown.",
+    "replaces": [
+     "s1"
+    ]
+   },
+   {
+    "id": "s25",
+    "date": "2026-07-15",
+    "text": "My new place downtown has in-suite laundry, no more laundromat runs on Sundays.",
+    "replaces": []
+   },
+   {
+    "id": "s26",
+    "date": "2026-08-11",
+    "text": "My hydro at the downtown place is through EPCOR.",
+    "replaces": []
+   },
+   {
+    "id": "s27",
+    "date": "2026-09-02",
+    "text": "My hydro at the downtown place is through Enmax.",
+    "replaces": [
+     "s26"
+    ]
+   },
+   {
+    "id": "s28",
+    "date": "2026-10-06",
+    "text": "The landlord for my downtown apartment is NorthPeak Properties, they manage the whole building.",
+    "replaces": [
+     "s13"
+    ]
+   }
+  ],
+  "questions": [
+   {
+    "id": "q1",
+    "text": "Where do I live now?",
+    "type": "current",
+    "answer_ids": [
+     "s24"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q2",
+    "text": "Where did I live in February?",
+    "type": "past",
+    "answer_ids": [
+     "s1"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q3",
+    "text": "What is my rent share and who is my landlord now?",
+    "type": "multi",
+    "answer_ids": [
+     "s11",
+     "s28"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q4",
+    "text": "What is my mailing address?",
+    "type": "current",
+    "answer_ids": [
+     "s5"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q5",
+    "text": "What is the name of my building concierge?",
+    "type": "absent",
+    "answer_ids": [],
+    "as_of": null
+   }
+  ]
+ },
+ {
+  "scenario": "sana-edmonton-family",
+  "today": "2026-11-01",
+  "statements": [
+   {
+    "id": "s1",
+    "date": "2026-02-04",
+    "text": "My parents live in Mill Woods at 3428 28 Avenue, thats the house I grew up in.",
+    "replaces": []
+   },
+   {
+    "id": "s2",
+    "date": "2026-02-06",
+    "text": "Ammi works at a daycare in Mill Woods, she loves the little kids there.",
+    "replaces": []
+   },
+   {
+    "id": "s3",
+    "date": "2026-02-08",
+    "text": "My brother Omar is studying business at NAIT.",
+    "replaces": []
+   },
+   {
+    "id": "s4",
+    "date": "2026-02-11",
+    "text": "Omars part-time job is at a warehouse in the south end, he does evening shifts.",
+    "replaces": []
+   },
+   {
+    "id": "s5",
+    "date": "2026-02-14",
+    "text": "We have family dinner at my parents every Sunday evening, Ammi insists.",
+    "replaces": []
+   },
+   {
+    "id": "s6",
+    "date": "2026-02-18",
+    "text": "Abbu's phone number is 780-555-0142, I have it memorised.",
+    "replaces": []
+   },
+   {
+    "id": "s7",
+    "date": "2026-02-21",
+    "text": "I take iron pills every morning, the doctor put me on them for low iron.",
+    "replaces": []
+   },
+   {
+    "id": "s8",
+    "date": "2026-02-25",
+    "text": "Omar makes $18.50 an hour at the warehouse, same as me at the clinic lol.",
+    "replaces": []
+   },
+   {
+    "id": "s9",
+    "date": "2026-03-04",
+    "text": "My parents house has a blue front door and a big lilac bush, you cant miss it.",
+    "replaces": []
+   },
+   {
+    "id": "s10",
+    "date": "2026-03-09",
+    "text": "My brother Omar is studying accounting at NAIT.",
+    "replaces": [
+     "s3"
+    ]
+   },
+   {
+    "id": "s11",
+    "date": "2026-03-13",
+    "text": "Omars part-time job is at a grocery store on Calgary Trail, he works the till.",
+    "replaces": [
+     "s4"
+    ]
+   },
+   {
+    "id": "s12",
+    "date": "2026-03-20",
+    "text": "Abbu's phone number is 780-555-0198.",
+    "replaces": [
+     "s6"
+    ]
+   },
+   {
+    "id": "s13",
+    "date": "2026-03-27",
+    "text": "I switched my vitamins last month, trying a different brand from Costco.",
+    "replaces": []
+   },
+   {
+    "id": "s14",
+    "date": "2026-04-03",
+    "text": "We have family dinner at my parents every Saturday evening.",
+    "replaces": [
+     "s5"
+    ]
+   },
+   {
+    "id": "s15",
+    "date": "2026-04-10",
+    "text": "Ammi works at an elementary school as an aide now, she started in April.",
+    "replaces": [
+     "s2"
+    ]
+   },
+   {
+    "id": "s16",
+    "date": "2026-04-17",
+    "text": "My parents drive a silver Honda Civic, its like ten years old but still runs.",
+    "replaces": []
+   },
+   {
+    "id": "s17",
+    "date": "2026-05-01",
+    "text": "My parents live in Terwillegar at 118 Terwillegar Drive, they downsized this spring.",
+    "replaces": [
+     "s1"
+    ]
+   },
+   {
+    "id": "s18",
+    "date": "2026-05-08",
+    "text": "My parents drive a white Toyota RAV4.",
+    "replaces": [
+     "s16"
+    ]
+   },
+   {
+    "id": "s19",
+    "date": "2026-05-15",
+    "text": "I also joined a weekend poetry circle in August, just an extra thing I do outside school and family stuff.",
+    "replaces": []
+   },
+   {
+    "id": "s20",
+    "date": "2026-06-05",
+    "text": "I stopped the iron pills in June, doctor said my levels are fine now and to stop them.",
+    "replaces": [
+     "s7"
+    ]
+   },
+   {
+    "id": "s21",
+    "date": "2026-06-12",
+    "text": "Omar bought a used black Golf, hes so proud of it, saved up from the grocery job.",
+    "replaces": []
+   },
+   {
+    "id": "s22",
+    "date": "2026-07-03",
+    "text": "Abbu retired from the transit garage in July, hes home a lot more now.",
+    "replaces": []
+   },
+   {
+    "id": "s23",
+    "date": "2026-07-10",
+    "text": "Before he retired Abbu worked at the transit garage for 22 years, mostly nights.",
+    "replaces": []
+   },
+   {
+    "id": "s24",
+    "date": "2026-08-07",
+    "text": "My parents new place in Terwillegar has a small garden, Ammi grows mint and tomatoes back there.",
+    "replaces": []
+   },
+   {
+    "id": "s25",
+    "date": "2026-08-14",
+    "text": "Omar moved into residence at NAIT for fall, just for the semester, his room is tiny.",
+    "replaces": []
+   },
+   {
+    "id": "s26",
+    "date": "2026-09-04",
+    "text": "One-off thing, I drove Ammi to a dentist appointment on Sept 4 at 9am, just that once.",
+    "replaces": []
+   },
+   {
+    "id": "s27",
+    "date": "2026-09-18",
+    "text": "Ammi's phone number is 780-555-0117.",
+    "replaces": []
+   },
+   {
+    "id": "s28",
+    "date": "2026-10-09",
+    "text": "Ammi's phone number is 780-555-0163, she got a new SIM.",
+    "replaces": [
+     "s27"
+    ]
+   },
+   {
+    "id": "s29",
+    "date": "2026-10-16",
+    "text": "My brother Omar is studying accounting and finance at NAIT, he added finance this fall.",
+    "replaces": []
+   },
+   {
+    "id": "s30",
+    "date": "2026-10-23",
+    "text": "Omar makes $20 an hour at the grocery store now, he got bumped to supervisor.",
+    "replaces": [
+     "s8"
+    ]
+   }
+  ],
+  "questions": [
+   {
+    "id": "q1",
+    "text": "Where do my parents live now?",
+    "type": "current",
+    "answer_ids": [
+     "s17"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q2",
+    "text": "What did Omar study when I first mentioned it in February?",
+    "type": "past",
+    "answer_ids": [
+     "s3"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q3",
+    "text": "What does Omar study and where does he work now?",
+    "type": "multi",
+    "answer_ids": [
+     "s29",
+     "s11"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q4",
+    "text": "Am I still taking iron pills?",
+    "type": "current",
+    "answer_ids": [
+     "s20"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q5",
+    "text": "What is my sister's phone number?",
+    "type": "absent",
+    "answer_ids": [],
+    "as_of": null
+   }
+  ]
+ },
+ {
+  "scenario": "diego-halifax-boat",
+  "today": "2026-11-01",
+  "statements": [
+   {
+    "id": "s1",
+    "date": "2026-02-02",
+    "text": "We sail Tuesday to Saturday most weeks, out before dawn.",
+    "replaces": []
+   },
+   {
+    "id": "s2",
+    "date": "2026-02-04",
+    "text": "Captain Roy Delaney runs the FV Maren Dawn, thats my boat.",
+    "replaces": []
+   },
+   {
+    "id": "s3",
+    "date": "2026-02-06",
+    "text": "The boat pays $210 a day.",
+    "replaces": []
+   },
+   {
+    "id": "s4",
+    "date": "2026-02-09",
+    "text": "We tie up at Pier 9 on the south dock when we come in.",
+    "replaces": []
+   },
+   {
+    "id": "s5",
+    "date": "2026-02-12",
+    "text": "Marco starts his deck shift at 5 in the morning.",
+    "replaces": []
+   },
+   {
+    "id": "s6",
+    "date": "2026-02-15",
+    "text": "My bunk is the top bunk on the port side.",
+    "replaces": []
+   },
+   {
+    "id": "s7",
+    "date": "2026-02-18",
+    "text": "I take cetirizine every morning for the dust in the fish hold, it sets off my nose bad.",
+    "replaces": []
+   },
+   {
+    "id": "s8",
+    "date": "2026-02-21",
+    "text": "Storm on Feb 20 kept us in port all day, waves over the breakwater, que frio out there.",
+    "replaces": []
+   },
+   {
+    "id": "s9",
+    "date": "2026-02-25",
+    "text": "The boat pays me two hundred and ten bucks for a day out.",
+    "replaces": []
+   },
+   {
+    "id": "s10",
+    "date": "2026-03-02",
+    "text": "Marco gets $190 a day on deck.",
+    "replaces": []
+   },
+   {
+    "id": "s11",
+    "date": "2026-03-05",
+    "text": "Im a deckhand, mostly lines and sorting on the Maren Dawn.",
+    "replaces": []
+   },
+   {
+    "id": "s12",
+    "date": "2026-03-09",
+    "text": "We use channel 9 to talk to the harbour office.",
+    "replaces": []
+   },
+   {
+    "id": "s13",
+    "date": "2026-03-12",
+    "text": "My gear locker is locker 3 by the galley door.",
+    "replaces": []
+   },
+   {
+    "id": "s14",
+    "date": "2026-03-16",
+    "text": "Payday is every Friday at the dock office.",
+    "replaces": []
+   },
+   {
+    "id": "s15",
+    "date": "2026-03-20",
+    "text": "Captain Roy has run boats out of Halifax for twelve years, knows every shoal around here.",
+    "replaces": []
+   },
+   {
+    "id": "s16",
+    "date": "2026-04-03",
+    "text": "The boat pays $235 a day.",
+    "replaces": [
+     "s3",
+     "s9"
+    ]
+   },
+   {
+    "id": "s17",
+    "date": "2026-04-10",
+    "text": "I switched to decaf on the night watches, sleep better after.",
+    "replaces": []
+   },
+   {
+    "id": "s18",
+    "date": "2026-04-18",
+    "text": "My bunk is the bottom bunk by the engine room door.",
+    "replaces": [
+     "s6"
+    ]
+   },
+   {
+    "id": "s19",
+    "date": "2026-04-25",
+    "text": "Marcos bunk is the top bunk on the starboard side, he snores like a saw.",
+    "replaces": []
+   },
+   {
+    "id": "s20",
+    "date": "2026-05-06",
+    "text": "We sail Monday to Friday most weeks, out before dawn.",
+    "replaces": [
+     "s1"
+    ]
+   },
+   {
+    "id": "s21",
+    "date": "2026-05-13",
+    "text": "Marco starts his deck shift at 4:30 in the morning.",
+    "replaces": [
+     "s5"
+    ]
+   },
+   {
+    "id": "s22",
+    "date": "2026-05-20",
+    "text": "Captain Ellis Grant runs the FV Maren Dawn.",
+    "replaces": [
+     "s2"
+    ]
+   },
+   {
+    "id": "s23",
+    "date": "2026-06-03",
+    "text": "I work the winch as second mate on the Maren Dawn.",
+    "replaces": [
+     "s11"
+    ]
+   },
+   {
+    "id": "s24",
+    "date": "2026-06-12",
+    "text": "We tie up at Pier 14 in the north basin when we come in.",
+    "replaces": [
+     "s4"
+    ]
+   },
+   {
+    "id": "s25",
+    "date": "2026-06-20",
+    "text": "Marco gets $205 a day on deck.",
+    "replaces": [
+     "s10"
+    ]
+   },
+   {
+    "id": "s26",
+    "date": "2026-07-08",
+    "text": "I also pick up Sunday harbour tour charters on the little Gull Wing when they need crew.",
+    "replaces": []
+   },
+   {
+    "id": "s27",
+    "date": "2026-07-19",
+    "text": "We use channel 12 to talk to the harbour office.",
+    "replaces": [
+     "s12"
+    ]
+   },
+   {
+    "id": "s28",
+    "date": "2026-09-02",
+    "text": "Payday is every Thursday at the dock office.",
+    "replaces": [
+     "s14"
+    ]
+   },
+   {
+    "id": "s29",
+    "date": "2026-10-02",
+    "text": "I stopped taking cetirizine, the hold dust quit bothering me and the nurse said I could stop it.",
+    "replaces": [
+     "s7"
+    ]
+   },
+   {
+    "id": "s30",
+    "date": "2026-10-20",
+    "text": "The boat pays $250 a day.",
+    "replaces": [
+     "s16"
+    ]
+   }
+  ],
+  "questions": [
+   {
+    "id": "q1",
+    "text": "What days does Diego sail most weeks now?",
+    "type": "current",
+    "answer_ids": [
+     "s20"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q2",
+    "text": "How much does the boat pay Diego per day now?",
+    "type": "current",
+    "answer_ids": [
+     "s30"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q3",
+    "text": "Who was captain of the Maren Dawn in February?",
+    "type": "past",
+    "answer_ids": [
+     "s2"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q4",
+    "text": "Which statements show what Marco gets paid on deck over time?",
+    "type": "multi",
+    "answer_ids": [
+     "s10",
+     "s25"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q5",
+    "text": "What company owns the Maren Dawn?",
+    "type": "absent",
+    "answer_ids": [],
+    "as_of": null
+   }
+  ]
+ },
+ {
+  "scenario": "diego-halifax-truck-home",
+  "today": "2026-11-01",
+  "statements": [
+   {
+    "id": "s1",
+    "date": "2026-02-03",
+    "text": "I live in a rented house on Maynard Street in the north end of Halifax.",
+    "replaces": []
+   },
+   {
+    "id": "s2",
+    "date": "2026-02-05",
+    "text": "My truck is a grey 2016 Ford F-150.",
+    "replaces": []
+   },
+   {
+    "id": "s3",
+    "date": "2026-02-08",
+    "text": "Rent is $1,450 a month.",
+    "replaces": []
+   },
+   {
+    "id": "s4",
+    "date": "2026-02-11",
+    "text": "My truck payment is $380 a month.",
+    "replaces": []
+   },
+   {
+    "id": "s5",
+    "date": "2026-02-14",
+    "text": "My truck is parked at my cousin Marcos place in Dartmouth this week while they dig up my driveway.",
+    "replaces": []
+   },
+   {
+    "id": "s6",
+    "date": "2026-02-18",
+    "text": "My mailing address is PO Box 214 at the drugstore post office, I get parcels there.",
+    "replaces": []
+   },
+   {
+    "id": "s7",
+    "date": "2026-02-22",
+    "text": "I sent the damage deposit to my landlord at 88 Queen Street, thats where her office is.",
+    "replaces": []
+   },
+   {
+    "id": "s8",
+    "date": "2026-02-26",
+    "text": "Marco lives in a duplex on Wyse Road in Dartmouth.",
+    "replaces": []
+   },
+   {
+    "id": "s9",
+    "date": "2026-03-02",
+    "text": "My landlord is Mrs. Patterson, she lives over in Bedford.",
+    "replaces": []
+   },
+   {
+    "id": "s10",
+    "date": "2026-03-06",
+    "text": "I live alone in the house, just me and the dog.",
+    "replaces": []
+   },
+   {
+    "id": "s11",
+    "date": "2026-03-10",
+    "text": "Insurance on the truck is $160 a month.",
+    "replaces": []
+   },
+   {
+    "id": "s12",
+    "date": "2026-03-14",
+    "text": "The house has two bedrooms, one is full of fishing gear.",
+    "replaces": []
+   },
+   {
+    "id": "s13",
+    "date": "2026-03-18",
+    "text": "My lease is month to month.",
+    "replaces": []
+   },
+   {
+    "id": "s14",
+    "date": "2026-03-22",
+    "text": "I park the truck in the driveway behind the house.",
+    "replaces": []
+   },
+   {
+    "id": "s15",
+    "date": "2026-03-26",
+    "text": "The house heats with oil, tank in the basement.",
+    "replaces": []
+   },
+   {
+    "id": "s16",
+    "date": "2026-03-30",
+    "text": "Street cleaning is Monday mornings, so I move the truck Sunday night.",
+    "replaces": []
+   },
+   {
+    "id": "s17",
+    "date": "2026-04-04",
+    "text": "Marco drives a blue 2014 Toyota Tacoma.",
+    "replaces": []
+   },
+   {
+    "id": "s18",
+    "date": "2026-04-09",
+    "text": "Rent is fourteen fifty a month, same as when I signed.",
+    "replaces": []
+   },
+   {
+    "id": "s19",
+    "date": "2026-04-15",
+    "text": "I also keep a beat-up 2008 Civic at Marcos for winter errands, runs when it wants to.",
+    "replaces": []
+   },
+   {
+    "id": "s20",
+    "date": "2026-05-02",
+    "text": "Rent is $1,525 a month.",
+    "replaces": [
+     "s3",
+     "s18"
+    ]
+   },
+   {
+    "id": "s21",
+    "date": "2026-05-09",
+    "text": "My truck is a black 2019 Ram 1500.",
+    "replaces": [
+     "s2"
+    ]
+   },
+   {
+    "id": "s22",
+    "date": "2026-05-16",
+    "text": "My truck payment is $425 a month.",
+    "replaces": [
+     "s4"
+    ]
+   },
+   {
+    "id": "s23",
+    "date": "2026-05-23",
+    "text": "Insurance on the truck is $185 a month.",
+    "replaces": [
+     "s11"
+    ]
+   },
+   {
+    "id": "s24",
+    "date": "2026-06-06",
+    "text": "I live in a rented house on Cornwallis Street near the Commons.",
+    "replaces": [
+     "s1"
+    ]
+   },
+   {
+    "id": "s25",
+    "date": "2026-06-13",
+    "text": "The house has three bedrooms, one is full of fishing gear.",
+    "replaces": [
+     "s12"
+    ]
+   },
+   {
+    "id": "s26",
+    "date": "2026-06-20",
+    "text": "My landlord is Mr. Okafor, he lives over in Bedford.",
+    "replaces": [
+     "s9"
+    ]
+   },
+   {
+    "id": "s27",
+    "date": "2026-07-04",
+    "text": "My brother Luis lives with me in the house, he takes the small bedroom.",
+    "replaces": [
+     "s10"
+    ]
+   },
+   {
+    "id": "s28",
+    "date": "2026-07-11",
+    "text": "My lease is a one-year lease.",
+    "replaces": [
+     "s13"
+    ]
+   },
+   {
+    "id": "s29",
+    "date": "2026-08-08",
+    "text": "I park the truck in the little garage beside the house.",
+    "replaces": [
+     "s14"
+    ]
+   },
+   {
+    "id": "s30",
+    "date": "2026-09-05",
+    "text": "Marco lives in a flat on Barrington Street in Halifax.",
+    "replaces": [
+     "s8"
+    ]
+   }
+  ],
+  "questions": [
+   {
+    "id": "q1",
+    "text": "Where does Diego live now?",
+    "type": "current",
+    "answer_ids": [
+     "s24"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q2",
+    "text": "What truck does Diego drive now?",
+    "type": "current",
+    "answer_ids": [
+     "s21"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q3",
+    "text": "How much was Diego's rent when he first wrote about it?",
+    "type": "past",
+    "answer_ids": [
+     "s3"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q4",
+    "text": "Which statements show Diego's truck payment over time?",
+    "type": "multi",
+    "answer_ids": [
+     "s4",
+     "s22"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q5",
+    "text": "What is Diego's mortgage rate?",
+    "type": "absent",
+    "answer_ids": [],
+    "as_of": null
+   }
+  ]
+ },
+ {
+  "scenario": "diego-halifax-kitchen",
+  "today": "2026-11-01",
+  "statements": [
+   {
+    "id": "s1",
+    "date": "2026-02-07",
+    "text": "I prep for catering on Friday nights, mise en place til late.",
+    "replaces": []
+   },
+   {
+    "id": "s2",
+    "date": "2026-02-09",
+    "text": "I cater under the name Fuentes Kitchen.",
+    "replaces": []
+   },
+   {
+    "id": "s3",
+    "date": "2026-02-14",
+    "text": "I charge $300 for a catering event.",
+    "replaces": []
+   },
+   {
+    "id": "s4",
+    "date": "2026-02-21",
+    "text": "I cook out of the St. Marys hall kitchen on weekends.",
+    "replaces": []
+   },
+   {
+    "id": "s5",
+    "date": "2026-02-28",
+    "text": "My signature dish is seafood chowder, everybody asks for it.",
+    "replaces": []
+   },
+   {
+    "id": "s6",
+    "date": "2026-03-07",
+    "text": "Marco gets $15 an hour helping me cater.",
+    "replaces": []
+   },
+   {
+    "id": "s7",
+    "date": "2026-03-14",
+    "text": "I charge $24 a head for the full menu.",
+    "replaces": []
+   },
+   {
+    "id": "s8",
+    "date": "2026-03-21",
+    "text": "Rent for the hall kitchen is $50 a day.",
+    "replaces": []
+   },
+   {
+    "id": "s9",
+    "date": "2026-03-28",
+    "text": "My regular Saturday client is the Legion branch on Gottingen Street.",
+    "replaces": []
+   },
+   {
+    "id": "s10",
+    "date": "2026-04-04",
+    "text": "Marco is my sous for catering, he does all the chopping.",
+    "replaces": []
+   },
+   {
+    "id": "s11",
+    "date": "2026-04-11",
+    "text": "I can serve 20 people max at one event, small kitchen.",
+    "replaces": []
+   },
+   {
+    "id": "s12",
+    "date": "2026-04-18",
+    "text": "My go-to dessert is flan, my abuelas recipe.",
+    "replaces": []
+   },
+   {
+    "id": "s13",
+    "date": "2026-04-25",
+    "text": "The hall kitchen has a six-burner stove and a fridge that hums too loud.",
+    "replaces": []
+   },
+   {
+    "id": "s14",
+    "date": "2026-05-02",
+    "text": "I charge twenty-four bucks a head for the full menu, drinks not included.",
+    "replaces": []
+   },
+   {
+    "id": "s15",
+    "date": "2026-05-09",
+    "text": "Marcos signature dish at home is seafood chowder too, he stole it off me.",
+    "replaces": []
+   },
+   {
+    "id": "s16",
+    "date": "2026-05-16",
+    "text": "I also sell jars of my sofrito at the farmers market on Sunday mornings.",
+    "replaces": []
+   },
+   {
+    "id": "s17",
+    "date": "2026-05-23",
+    "text": "Cooked one wedding on May 22 for eighty people out in Bedford, one time only big job.",
+    "replaces": []
+   },
+   {
+    "id": "s18",
+    "date": "2026-06-06",
+    "text": "I prep for catering on Thursday nights, mise en place til late.",
+    "replaces": [
+     "s1"
+    ]
+   },
+   {
+    "id": "s19",
+    "date": "2026-06-13",
+    "text": "I cater under the name Diegos Harbour Kitchen.",
+    "replaces": [
+     "s2"
+    ]
+   },
+   {
+    "id": "s20",
+    "date": "2026-06-20",
+    "text": "I charge $350 for a catering event.",
+    "replaces": [
+     "s3"
+    ]
+   },
+   {
+    "id": "s21",
+    "date": "2026-06-27",
+    "text": "I cook out of the Seaport Market test kitchen on weekends.",
+    "replaces": [
+     "s4"
+    ]
+   },
+   {
+    "id": "s22",
+    "date": "2026-07-04",
+    "text": "My signature dish is chicken and chorizo paella.",
+    "replaces": [
+     "s5"
+    ]
+   },
+   {
+    "id": "s23",
+    "date": "2026-07-11",
+    "text": "Marco gets $18 an hour helping me cater.",
+    "replaces": [
+     "s6"
+    ]
+   },
+   {
+    "id": "s24",
+    "date": "2026-07-18",
+    "text": "I charge $28 a head for the full menu.",
+    "replaces": [
+     "s7",
+     "s14"
+    ]
+   },
+   {
+    "id": "s25",
+    "date": "2026-07-25",
+    "text": "Rent for the market kitchen is $65 a day.",
+    "replaces": [
+     "s8"
+    ]
+   },
+   {
+    "id": "s26",
+    "date": "2026-08-08",
+    "text": "My regular Saturday client is the rowing club on the Arm.",
+    "replaces": [
+     "s9"
+    ]
+   },
+   {
+    "id": "s27",
+    "date": "2026-08-15",
+    "text": "Priya is my sous for catering, she does all the chopping.",
+    "replaces": [
+     "s10"
+    ]
+   },
+   {
+    "id": "s28",
+    "date": "2026-08-22",
+    "text": "I can serve 40 people max at one event.",
+    "replaces": [
+     "s11"
+    ]
+   },
+   {
+    "id": "s29",
+    "date": "2026-09-05",
+    "text": "My go-to dessert is tres leches cake.",
+    "replaces": [
+     "s12"
+    ]
+   },
+   {
+    "id": "s30",
+    "date": "2026-09-19",
+    "text": "I charge $400 for a catering event.",
+    "replaces": [
+     "s20"
+    ]
+   }
+  ],
+  "questions": [
+   {
+    "id": "q1",
+    "text": "Which night does Diego prep for catering now?",
+    "type": "current",
+    "answer_ids": [
+     "s18"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q2",
+    "text": "How much does Diego charge for a catering event now?",
+    "type": "current",
+    "answer_ids": [
+     "s30"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q3",
+    "text": "Which kitchen did Diego cook out of at first?",
+    "type": "past",
+    "answer_ids": [
+     "s4"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q4",
+    "text": "Which statements show what Marco gets paid for catering help over time?",
+    "type": "multi",
+    "answer_ids": [
+     "s6",
+     "s23"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q5",
+    "text": "What is the Instagram handle for Diego's catering business?",
+    "type": "absent",
+    "answer_ids": [],
+    "as_of": null
+   }
+  ]
+ },
+ {
+  "scenario": "amara-winnipeg-teaching",
+  "today": "2026-11-01",
+  "statements": [
+   {
+    "id": "s1",
+    "date": "2026-02-03",
+    "text": "I teach grade 4 at Brooklands School here in Winnipeg, love my class already.",
+    "replaces": []
+   },
+   {
+    "id": "s2",
+    "date": "2026-02-05",
+    "text": "Our principal is Mr. Henderson, hes strict about assemblies but fair.",
+    "replaces": []
+   },
+   {
+    "id": "s3",
+    "date": "2026-02-09",
+    "text": "My commute is a 25 minute drive down Keewatin Street, not too bad in winter.",
+    "replaces": []
+   },
+   {
+    "id": "s4",
+    "date": "2026-02-11",
+    "text": "Staff meetings are Tuesday afternoons in the library.",
+    "replaces": []
+   },
+   {
+    "id": "s5",
+    "date": "2026-02-13",
+    "text": "My classroom is Room 12, right by the front doors.",
+    "replaces": []
+   },
+   {
+    "id": "s6",
+    "date": "2026-02-17",
+    "text": "I have 24 students in my class this term.",
+    "replaces": []
+   },
+   {
+    "id": "s7",
+    "date": "2026-02-20",
+    "text": "My sister Chidinma teaches grade 2 at Faraday School, she started there in September.",
+    "replaces": []
+   },
+   {
+    "id": "s8",
+    "date": "2026-02-24",
+    "text": "My prep period is first period, which is perfect for coffee and photocopying.",
+    "replaces": []
+   },
+   {
+    "id": "s9",
+    "date": "2026-02-27",
+    "text": "My classroom aide is Jordan, hes great with the kids who need extra reading help.",
+    "replaces": []
+   },
+   {
+    "id": "s10",
+    "date": "2026-03-03",
+    "text": "I park in the north lot behind the school, usually get there by 8:15.",
+    "replaces": []
+   },
+   {
+    "id": "s11",
+    "date": "2026-03-06",
+    "text": "Took my class on a field trip to the Manitoba Museum today, the planetarium was a huge hit.",
+    "replaces": []
+   },
+   {
+    "id": "s12",
+    "date": "2026-03-10",
+    "text": "Had to drop paperwork at the school board office at 1577 Wall Street, took forever to find parking.",
+    "replaces": []
+   },
+   {
+    "id": "s13",
+    "date": "2026-03-13",
+    "text": "Im staying at my aunts place in St. James this week while my bathroom at home gets retiled.",
+    "replaces": []
+   },
+   {
+    "id": "s14",
+    "date": "2026-03-20",
+    "text": "My classroom is Room 18, down the hall past the gym.",
+    "replaces": [
+     "s5"
+    ]
+   },
+   {
+    "id": "s15",
+    "date": "2026-03-24",
+    "text": "Staff meetings are Thursday afternoons in the library.",
+    "replaces": [
+     "s4"
+    ]
+   },
+   {
+    "id": "s16",
+    "date": "2026-03-27",
+    "text": "Our principal is Ms. Nguyen, she ran the spring concert planning today.",
+    "replaces": [
+     "s2"
+    ]
+   },
+   {
+    "id": "s17",
+    "date": "2026-04-07",
+    "text": "I have 27 students in my class now, its getting cosy in here.",
+    "replaces": [
+     "s6"
+    ]
+   },
+   {
+    "id": "s18",
+    "date": "2026-04-10",
+    "text": "Chidinma teaches grade 3 at Faraday School this term.",
+    "replaces": [
+     "s7"
+    ]
+   },
+   {
+    "id": "s19",
+    "date": "2026-04-14",
+    "text": "My commute is the Route 11 bus to Polo Park and then a short walk, about 40 minutes.",
+    "replaces": [
+     "s3"
+    ]
+   },
+   {
+    "id": "s20",
+    "date": "2026-04-21",
+    "text": "I teach grade 5 at Brooklands School, the curriculum jump is real.",
+    "replaces": [
+     "s1"
+    ]
+   },
+   {
+    "id": "s21",
+    "date": "2026-04-24",
+    "text": "My prep period is last period, so I mark assignments right before I head home.",
+    "replaces": [
+     "s8"
+    ]
+   },
+   {
+    "id": "s22",
+    "date": "2026-04-28",
+    "text": "My classroom aide is Priya, she runs the math centres on Fridays.",
+    "replaces": [
+     "s9"
+    ]
+   },
+   {
+    "id": "s23",
+    "date": "2026-05-05",
+    "text": "I park in the south lot by the staff entrance now, much closer to my room.",
+    "replaces": [
+     "s10"
+    ]
+   },
+   {
+    "id": "s24",
+    "date": "2026-05-08",
+    "text": "Library duty is Friday mornings for me, I shelve books with the grade 6 helpers.",
+    "replaces": []
+   },
+   {
+    "id": "s25",
+    "date": "2026-05-12",
+    "text": "Room 18 has that big window overlooking the playground, the light in the afternoon is lovely.",
+    "replaces": []
+   },
+   {
+    "id": "s26",
+    "date": "2026-05-19",
+    "text": "Started an after school art club on Wednesdays, ten kids signed up the first day.",
+    "replaces": []
+   },
+   {
+    "id": "s27",
+    "date": "2026-05-26",
+    "text": "Ms. Nguyen is our principal, she announced the June PD day at todays assembly.",
+    "replaces": []
+   },
+   {
+    "id": "s28",
+    "date": "2026-06-02",
+    "text": "We had a PD day on June 1st at the school, all about literacy assessment, actually useful.",
+    "replaces": []
+   },
+   {
+    "id": "s29",
+    "date": "2026-06-09",
+    "text": "My classroom is Room 21, upstairs with a view of the field.",
+    "replaces": [
+     "s14"
+    ]
+   },
+   {
+    "id": "s30",
+    "date": "2026-06-16",
+    "text": "Our principal is Mr. Osei, he joined us for the last weeks of term.",
+    "replaces": [
+     "s16",
+     "s27"
+    ]
+   }
+  ],
+  "questions": [
+   {
+    "id": "q1",
+    "text": "What grade does Amara currently teach, and at what school?",
+    "type": "current",
+    "answer_ids": [
+     "s20"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q2",
+    "text": "Who was Amara's principal at the start of February 2026?",
+    "type": "past",
+    "answer_ids": [
+     "s2"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q3",
+    "text": "What is Amara's current classroom and who is her current principal?",
+    "type": "multi",
+    "answer_ids": [
+     "s29",
+     "s30"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q4",
+    "text": "What is Amara's home street address?",
+    "type": "absent",
+    "answer_ids": [],
+    "as_of": null
+   },
+   {
+    "id": "q5",
+    "text": "On what day are staff meetings currently held?",
+    "type": "current",
+    "answer_ids": [
+     "s15"
+    ],
+    "as_of": null
+   }
+  ]
+ },
+ {
+  "scenario": "amara-winnipeg-choir-travel",
+  "today": "2026-11-01",
+  "statements": [
+   {
+    "id": "s1",
+    "date": "2026-02-04",
+    "text": "I sing with the Winnipeg Community Choir, joined last fall and I love it.",
+    "replaces": []
+   },
+   {
+    "id": "s2",
+    "date": "2026-02-06",
+    "text": "Choir rehearses Wednesday and Friday evenings at the church hall.",
+    "replaces": []
+   },
+   {
+    "id": "s3",
+    "date": "2026-02-10",
+    "text": "Our choir director is Margaret Ellis, she has perfect pitch and zero patience for talking.",
+    "replaces": []
+   },
+   {
+    "id": "s4",
+    "date": "2026-02-12",
+    "text": "I sing alto in the choir, usually stand next to Bev.",
+    "replaces": []
+   },
+   {
+    "id": "s5",
+    "date": "2026-02-18",
+    "text": "Choir dues are $40 a month, paid by e-transfer.",
+    "replaces": []
+   },
+   {
+    "id": "s6",
+    "date": "2026-02-21",
+    "text": "Our rehearsal hall is St. Marys Church hall on St. Mary Avenue.",
+    "replaces": []
+   },
+   {
+    "id": "s7",
+    "date": "2026-02-25",
+    "text": "Chidinma sings soprano in a church choir in Charleswood, her rehearsals are Tuesday nights.",
+    "replaces": []
+   },
+   {
+    "id": "s8",
+    "date": "2026-03-01",
+    "text": "Our accompanist is Tom Reilly, he plays piano for us every week.",
+    "replaces": []
+   },
+   {
+    "id": "s9",
+    "date": "2026-03-05",
+    "text": "Were planning a choir trip to Brandon in May for a festival, so excited.",
+    "replaces": []
+   },
+   {
+    "id": "s10",
+    "date": "2026-03-09",
+    "text": "My choir uniform is a black dress with a red scarf.",
+    "replaces": []
+   },
+   {
+    "id": "s11",
+    "date": "2026-03-15",
+    "text": "We performed a concert at the Centennial Concert Hall on March 14th, my first solo verse went ok.",
+    "replaces": []
+   },
+   {
+    "id": "s12",
+    "date": "2026-03-22",
+    "text": "Choir rehearses Monday and Thursday evenings at the church hall.",
+    "replaces": [
+     "s2"
+    ]
+   },
+   {
+    "id": "s13",
+    "date": "2026-03-29",
+    "text": "Our choir director is David Chen, he brings homemade cookies for break time.",
+    "replaces": [
+     "s3"
+    ]
+   },
+   {
+    "id": "s14",
+    "date": "2026-04-05",
+    "text": "I sing second soprano now, learning a whole new harmony line.",
+    "replaces": [
+     "s4"
+    ]
+   },
+   {
+    "id": "s15",
+    "date": "2026-04-12",
+    "text": "Choir dues are $55 a month, which covers the new sheet music.",
+    "replaces": [
+     "s5"
+    ]
+   },
+   {
+    "id": "s16",
+    "date": "2026-04-19",
+    "text": "Our rehearsal hall is the West End Cultural Centre on Ellice Avenue.",
+    "replaces": [
+     "s6"
+    ]
+   },
+   {
+    "id": "s17",
+    "date": "2026-04-26",
+    "text": "Chidinma sings alto in her church choir in Charleswood.",
+    "replaces": [
+     "s7"
+    ]
+   },
+   {
+    "id": "s18",
+    "date": "2026-05-03",
+    "text": "Our accompanist is Sarah Kim, her sight reading is unreal.",
+    "replaces": [
+     "s8"
+    ]
+   },
+   {
+    "id": "s19",
+    "date": "2026-05-10",
+    "text": "My choir uniform is a navy dress with a silver scarf for performances.",
+    "replaces": [
+     "s10"
+    ]
+   },
+   {
+    "id": "s20",
+    "date": "2026-05-17",
+    "text": "The Brandon festival trip was May 15th to 17th, we placed second and ate so much hotel breakfast.",
+    "replaces": []
+   },
+   {
+    "id": "s21",
+    "date": "2026-05-24",
+    "text": "I also joined the River Heights Singers, a small chamber group that meets Sunday afternoons.",
+    "replaces": []
+   },
+   {
+    "id": "s22",
+    "date": "2026-05-31",
+    "text": "Monday and Thursday evenings are choir nights for me, I never book anything else then.",
+    "replaces": []
+   },
+   {
+    "id": "s23",
+    "date": "2026-06-07",
+    "text": "Booked a choir trip to Minneapolis in October for a choral exchange, cant wait.",
+    "replaces": []
+   },
+   {
+    "id": "s24",
+    "date": "2026-06-14",
+    "text": "Our section leader for the sopranos is Helen, she sends practice tracks every week.",
+    "replaces": []
+   },
+   {
+    "id": "s25",
+    "date": "2026-06-21",
+    "text": "Our section leader is Grace, she took over the practice tracks and the warm ups.",
+    "replaces": [
+     "s24"
+    ]
+   },
+   {
+    "id": "s26",
+    "date": "2026-07-05",
+    "text": "Choir dues are $60 a month for the fall season.",
+    "replaces": [
+     "s15"
+    ]
+   },
+   {
+    "id": "s27",
+    "date": "2026-07-12",
+    "text": "Our choir director is Margaret Ellis again for the fall season, back from her leave.",
+    "replaces": [
+     "s13"
+    ]
+   },
+   {
+    "id": "s28",
+    "date": "2026-07-19",
+    "text": "We have a summer social on July 25th at Assiniboine Park, potluck style.",
+    "replaces": []
+   }
+  ],
+  "questions": [
+   {
+    "id": "q1",
+    "text": "On which evenings does the Winnipeg Community Choir currently rehearse?",
+    "type": "current",
+    "answer_ids": [
+     "s12",
+     "s22"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q2",
+    "text": "Who directed the choir when Amara first described it in February?",
+    "type": "past",
+    "answer_ids": [
+     "s3"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q3",
+    "text": "What are Amara's current choir dues and who is the current director?",
+    "type": "multi",
+    "answer_ids": [
+     "s26",
+     "s27"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q4",
+    "text": "What airline did Amara fly to Minneapolis with?",
+    "type": "absent",
+    "answer_ids": [],
+    "as_of": null
+   },
+   {
+    "id": "q5",
+    "text": "What voice part does Amara currently sing in the choir?",
+    "type": "current",
+    "answer_ids": [
+     "s14"
+    ],
+    "as_of": null
+   }
+  ]
+ },
+ {
+  "scenario": "amara-winnipeg-health",
+  "today": "2026-11-01",
+  "statements": [
+   {
+    "id": "s1",
+    "date": "2026-02-02",
+    "text": "My physio is twice a week at the clinic on Corydon Avenue.",
+    "replaces": []
+   },
+   {
+    "id": "s2",
+    "date": "2026-02-08",
+    "text": "My physiotherapist is Lisa Tran, shes helping with my knee after I slipped on ice.",
+    "replaces": []
+   },
+   {
+    "id": "s3",
+    "date": "2026-02-14",
+    "text": "I take sertraline 50 mg every morning, have been on it since January.",
+    "replaces": []
+   },
+   {
+    "id": "s4",
+    "date": "2026-02-19",
+    "text": "Im allergic to penicillin, found that out as a kid, its on all my charts.",
+    "replaces": []
+   },
+   {
+    "id": "s5",
+    "date": "2026-02-23",
+    "text": "I run on Saturday mornings along the river, usually about 5k.",
+    "replaces": []
+   },
+   {
+    "id": "s6",
+    "date": "2026-03-02",
+    "text": "I take vitamin D gummies every day with breakfast.",
+    "replaces": []
+   },
+   {
+    "id": "s7",
+    "date": "2026-03-08",
+    "text": "My physio clinic is on Corydon Avenue near Confusion Corner, easy bus ride.",
+    "replaces": []
+   },
+   {
+    "id": "s8",
+    "date": "2026-03-15",
+    "text": "Chidinma does physio twice a week too, for her shoulder, at a clinic in St. Boniface.",
+    "replaces": []
+   },
+   {
+    "id": "s9",
+    "date": "2026-03-22",
+    "text": "I use a hydrocortisone cream for the eczema on my hands in winter.",
+    "replaces": []
+   },
+   {
+    "id": "s10",
+    "date": "2026-03-29",
+    "text": "My physio is once a week.",
+    "replaces": [
+     "s1"
+    ]
+   },
+   {
+    "id": "s11",
+    "date": "2026-04-06",
+    "text": "My physiotherapist is Mark Doyle, he specialises in knees.",
+    "replaces": [
+     "s2"
+    ]
+   },
+   {
+    "id": "s12",
+    "date": "2026-04-13",
+    "text": "I take sertraline 100 mg every morning.",
+    "replaces": [
+     "s3"
+    ]
+   },
+   {
+    "id": "s13",
+    "date": "2026-04-20",
+    "text": "I run on Sunday mornings along the river now, moved my long run for brunch plans.",
+    "replaces": [
+     "s5"
+    ]
+   },
+   {
+    "id": "s14",
+    "date": "2026-04-27",
+    "text": "I switched my vitamin D to tablets instead of gummies, cheaper at Costco.",
+    "replaces": [
+     "s6"
+    ]
+   },
+   {
+    "id": "s15",
+    "date": "2026-05-04",
+    "text": "My physio clinic is the one on Taylor Avenue, much bigger gym space.",
+    "replaces": [
+     "s7"
+    ]
+   },
+   {
+    "id": "s16",
+    "date": "2026-05-11",
+    "text": "Once a week is my physio schedule these days, just the Tuesday session.",
+    "replaces": []
+   },
+   {
+    "id": "s17",
+    "date": "2026-05-18",
+    "text": "I do yoga on Tuesday and Thursday evenings at the studio near my place.",
+    "replaces": []
+   },
+   {
+    "id": "s18",
+    "date": "2026-05-25",
+    "text": "My yoga studio is Goodlife Fitness on Kenaston, I go after work.",
+    "replaces": []
+   },
+   {
+    "id": "s19",
+    "date": "2026-06-01",
+    "text": "I do yoga on Monday and Wednesday evenings at the studio near my place.",
+    "replaces": [
+     "s17"
+    ]
+   },
+   {
+    "id": "s20",
+    "date": "2026-06-08",
+    "text": "My yoga studio is the YMCA on Fermor Avenue, the evening classes are quieter.",
+    "replaces": [
+     "s18"
+    ]
+   },
+   {
+    "id": "s21",
+    "date": "2026-06-15",
+    "text": "I use a ceramide cream for my hands now, the eczema has calmed right down.",
+    "replaces": [
+     "s9"
+    ]
+   },
+   {
+    "id": "s22",
+    "date": "2026-06-22",
+    "text": "Chidinma does physio once a week for her shoulder now, just Fridays.",
+    "replaces": [
+     "s8"
+    ]
+   },
+   {
+    "id": "s23",
+    "date": "2026-07-06",
+    "text": "My knee brace is a soft sleeve brace I wear for runs.",
+    "replaces": []
+   },
+   {
+    "id": "s24",
+    "date": "2026-07-13",
+    "text": "My knee brace is a hinged brace, way more support on hills.",
+    "replaces": [
+     "s23"
+    ]
+   },
+   {
+    "id": "s25",
+    "date": "2026-08-10",
+    "text": "I stopped sertraline in August, my doctor cleared me to stop it and tapered me off safely.",
+    "replaces": [
+     "s12"
+    ]
+   },
+   {
+    "id": "s26",
+    "date": "2026-08-17",
+    "text": "I take a multivitamin every morning with breakfast, started this month.",
+    "replaces": []
+   },
+   {
+    "id": "s27",
+    "date": "2026-09-07",
+    "text": "My run is about 8k now on my weekend mornings, building up slowly.",
+    "replaces": [
+     "s5",
+     "s13"
+    ]
+   },
+   {
+    "id": "s28",
+    "date": "2026-09-14",
+    "text": "Had a flu shot on September 12th at the pharmacy, arm was sore for a day.",
+    "replaces": []
+   }
+  ],
+  "questions": [
+   {
+    "id": "q1",
+    "text": "How often does Amara currently have physio?",
+    "type": "current",
+    "answer_ids": [
+     "s10",
+     "s16"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q2",
+    "text": "What dosage of sertraline was Amara taking in February 2026?",
+    "type": "past",
+    "answer_ids": [
+     "s3"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q3",
+    "text": "Which medication did Amara stop, and what is she allergic to?",
+    "type": "multi",
+    "answer_ids": [
+     "s25",
+     "s4"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q4",
+    "text": "What is Amara's blood type?",
+    "type": "absent",
+    "answer_ids": [],
+    "as_of": null
+   },
+   {
+    "id": "q5",
+    "text": "On which evenings does Amara currently do yoga?",
+    "type": "current",
+    "answer_ids": [
+     "s19"
+    ],
+    "as_of": null
+   }
+  ]
+ },
+ {
+  "scenario": "yusuf-ottawa-translation",
+  "today": "2026-11-01",
+  "statements": [
+   {
+    "id": "s1",
+    "date": "2026-02-03",
+    "text": "My main client is LinguaNord agency, they send me most of my legal work.",
+    "replaces": []
+   },
+   {
+    "id": "s2",
+    "date": "2026-02-05",
+    "text": "My rate for legal translation is $0.22 a word.",
+    "replaces": []
+   },
+   {
+    "id": "s3",
+    "date": "2026-02-08",
+    "text": "I use Trados Studio for almost everything, its on my laptop.",
+    "replaces": []
+   },
+   {
+    "id": "s4",
+    "date": "2026-02-11",
+    "text": "I offer Arabic to English and French to English translation.",
+    "replaces": []
+   },
+   {
+    "id": "s5",
+    "date": "2026-02-15",
+    "text": "Agency check-ins are on Monday mornings with LinguaNord.",
+    "replaces": []
+   },
+   {
+    "id": "s6",
+    "date": "2026-02-18",
+    "text": "Client invoices go out on Friday afternoons.",
+    "replaces": []
+   },
+   {
+    "id": "s7",
+    "date": "2026-03-01",
+    "text": "I take cetirizine every morning for my dust mite allergy.",
+    "replaces": []
+   },
+   {
+    "id": "s8",
+    "date": "2026-03-05",
+    "text": "Karim charges $0.20 a word for legal translation, cheaper than me.",
+    "replaces": []
+   },
+   {
+    "id": "s9",
+    "date": "2026-03-09",
+    "text": "My hourly rate for proofreading is $45.",
+    "replaces": []
+   },
+   {
+    "id": "s10",
+    "date": "2026-03-15",
+    "text": "Had a rush job on March 14, a 3000 word contract due overnight, brutal, didnt sleep much.",
+    "replaces": []
+   },
+   {
+    "id": "s11",
+    "date": "2026-03-20",
+    "text": "I also work with Ottawa Legal Services as a second agency client, they send overflow contracts.",
+    "replaces": []
+   },
+   {
+    "id": "s12",
+    "date": "2026-04-01",
+    "text": "My rate for legal translation is $0.25 a word.",
+    "replaces": [
+     "s2"
+    ]
+   },
+   {
+    "id": "s13",
+    "date": "2026-04-06",
+    "text": "I use memoQ for almost everything, its faster for the agency files.",
+    "replaces": [
+     "s3"
+    ]
+   },
+   {
+    "id": "s14",
+    "date": "2026-04-11",
+    "text": "I also offer English to Arabic translation, on top of my other pairs.",
+    "replaces": []
+   },
+   {
+    "id": "s15",
+    "date": "2026-04-15",
+    "text": "Payment terms with LinguaNord are net 15 days.",
+    "replaces": []
+   },
+   {
+    "id": "s16",
+    "date": "2026-04-22",
+    "text": "For proofreading I get forty-five dollars an hour, writing it here again so I dont forget.",
+    "replaces": []
+   },
+   {
+    "id": "s17",
+    "date": "2026-05-03",
+    "text": "Agency check-ins are on Wednesday mornings.",
+    "replaces": [
+     "s5"
+    ]
+   },
+   {
+    "id": "s18",
+    "date": "2026-05-10",
+    "text": "My main client is Ottawa Legal Services, they send me most of my legal work.",
+    "replaces": [
+     "s1"
+    ]
+   },
+   {
+    "id": "s19",
+    "date": "2026-05-18",
+    "text": "My contact email for clients is yusuf.haddad.translations@gmail.com.",
+    "replaces": []
+   },
+   {
+    "id": "s20",
+    "date": "2026-06-02",
+    "text": "My contact email for clients is yusuf@haddadlanguages.ca.",
+    "replaces": [
+     "s19"
+    ]
+   },
+   {
+    "id": "s21",
+    "date": "2026-06-09",
+    "text": "I switched to decaf in the mornings, sleep is better since then.",
+    "replaces": []
+   },
+   {
+    "id": "s22",
+    "date": "2026-06-16",
+    "text": "Payment terms with my main agency are net 30 days.",
+    "replaces": [
+     "s15"
+    ]
+   },
+   {
+    "id": "s23",
+    "date": "2026-07-04",
+    "text": "I stopped taking cetirizine, the allergy clinic said I dont need it every day anymore.",
+    "replaces": [
+     "s7"
+    ]
+   },
+   {
+    "id": "s24",
+    "date": "2026-07-11",
+    "text": "Karim charges $0.23 a word for legal translation.",
+    "replaces": [
+     "s8"
+    ]
+   },
+   {
+    "id": "s25",
+    "date": "2026-08-03",
+    "text": "My hourly rate for proofreading is $52.",
+    "replaces": [
+     "s9",
+     "s16"
+    ]
+   },
+   {
+    "id": "s26",
+    "date": "2026-08-15",
+    "text": "I work from home at my desk most days, headphones on, door shut.",
+    "replaces": []
+   },
+   {
+    "id": "s27",
+    "date": "2026-09-07",
+    "text": "I work from the coworking space on Bank Street most days.",
+    "replaces": [
+     "s26"
+    ]
+   },
+   {
+    "id": "s28",
+    "date": "2026-09-22",
+    "text": "Clients reach me at 613-555-0148 for work calls.",
+    "replaces": []
+   },
+   {
+    "id": "s29",
+    "date": "2026-10-05",
+    "text": "Clients reach me at 613-555-0193 for work calls.",
+    "replaces": [
+     "s28"
+    ]
+   }
+  ],
+  "questions": [
+   {
+    "id": "q1",
+    "text": "What is Yusuf's current rate for legal translation?",
+    "type": "current",
+    "answer_ids": [
+     "s12"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q2",
+    "text": "What translation tool did Yusuf use before memoQ?",
+    "type": "past",
+    "answer_ids": [
+     "s3"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q3",
+    "text": "Which statements show the agency check-in day at different times?",
+    "type": "multi",
+    "answer_ids": [
+     "s5",
+     "s17"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q4",
+    "text": "What is Yusuf's rate for medical translation?",
+    "type": "absent",
+    "answer_ids": [],
+    "as_of": null
+   },
+   {
+    "id": "q5",
+    "text": "What is Yusuf's current contact email for clients?",
+    "type": "current",
+    "answer_ids": [
+     "s20"
+    ],
+    "as_of": null
+   }
+  ]
+ },
+ {
+  "scenario": "yusuf-ottawa-apartment",
+  "today": "2026-11-01",
+  "statements": [
+   {
+    "id": "s1",
+    "date": "2026-02-02",
+    "text": "I live at 482 Somerset Street West, apartment 4, in Ottawa.",
+    "replaces": []
+   },
+   {
+    "id": "s2",
+    "date": "2026-02-04",
+    "text": "My rent is $1450 a month.",
+    "replaces": []
+   },
+   {
+    "id": "s3",
+    "date": "2026-02-07",
+    "text": "My landlord is Mr. Chen, he lives in the same building.",
+    "replaces": []
+   },
+   {
+    "id": "s4",
+    "date": "2026-02-10",
+    "text": "My lease ends on August 31, 2026.",
+    "replaces": []
+   },
+   {
+    "id": "s5",
+    "date": "2026-02-14",
+    "text": "My mailing address is at my brother Karim's place in Gatineau, I send my tax mail there because my mailbox here is tiny.",
+    "replaces": []
+   },
+   {
+    "id": "s6",
+    "date": "2026-02-18",
+    "text": "The address on my drivers licence is still my old place on Bronson Avenue, I havent updated it yet.",
+    "replaces": []
+   },
+   {
+    "id": "s7",
+    "date": "2026-02-22",
+    "text": "A parcel for me was delivered to the Shoppers depot on Bank Street, I picked it up on Tuesday after work.",
+    "replaces": []
+   },
+   {
+    "id": "s8",
+    "date": "2026-03-03",
+    "text": "I pay rent by e-transfer on the first of the month.",
+    "replaces": []
+   },
+   {
+    "id": "s9",
+    "date": "2026-03-08",
+    "text": "My apartment is a one-bedroom with a small balcony facing the street.",
+    "replaces": []
+   },
+   {
+    "id": "s10",
+    "date": "2026-03-12",
+    "text": "Karim's rent in Gatineau is $1450 a month too, funny coincidence eh.",
+    "replaces": []
+   },
+   {
+    "id": "s11",
+    "date": "2026-03-20",
+    "text": "Mail from the CRA went to Karim's again this week, he dropped it off on Sunday.",
+    "replaces": []
+   },
+   {
+    "id": "s12",
+    "date": "2026-04-02",
+    "text": "My rent is $1520 a month.",
+    "replaces": [
+     "s2"
+    ]
+   },
+   {
+    "id": "s13",
+    "date": "2026-04-09",
+    "text": "Mr. Chen's email is chen.rentals@example.ca and he prefers email over texting, good to know.",
+    "replaces": []
+   },
+   {
+    "id": "s14",
+    "date": "2026-04-15",
+    "text": "I live at 27 Florence Street, apartment 2, in Ottawa.",
+    "replaces": [
+     "s1"
+    ]
+   },
+   {
+    "id": "s15",
+    "date": "2026-04-20",
+    "text": "My lease ends on April 30, 2027.",
+    "replaces": [
+     "s4"
+    ]
+   },
+   {
+    "id": "s16",
+    "date": "2026-05-01",
+    "text": "I pay rent by pre-authorized debit on the first of the month.",
+    "replaces": [
+     "s8"
+    ]
+   },
+   {
+    "id": "s17",
+    "date": "2026-05-06",
+    "text": "My landlord is Ms. Dubois, she manages the Florence Street building.",
+    "replaces": [
+     "s3"
+    ]
+   },
+   {
+    "id": "s18",
+    "date": "2026-05-12",
+    "text": "My apartment is a two-bedroom with no balcony but a much bigger kitchen.",
+    "replaces": [
+     "s9"
+    ]
+   },
+   {
+    "id": "s19",
+    "date": "2026-05-18",
+    "text": "Karim lives in Gatineau, just across the river, about 20 minutes away.",
+    "replaces": []
+   },
+   {
+    "id": "s20",
+    "date": "2026-06-03",
+    "text": "Karim lives in Vanier on Montreal Road.",
+    "replaces": [
+     "s19"
+    ]
+   },
+   {
+    "id": "s21",
+    "date": "2026-06-10",
+    "text": "Hydro is included in my rent, one less bill to think about.",
+    "replaces": []
+   },
+   {
+    "id": "s22",
+    "date": "2026-06-17",
+    "text": "I pay hydro separately to Hydro Ottawa, about $60 a month.",
+    "replaces": [
+     "s21"
+    ]
+   },
+   {
+    "id": "s23",
+    "date": "2026-07-02",
+    "text": "My neighbour is Mrs. Park, an elderly woman who waters my plants when Im away.",
+    "replaces": []
+   },
+   {
+    "id": "s24",
+    "date": "2026-07-15",
+    "text": "My neighbour is Alex, a grad student who waters my plants when Im away.",
+    "replaces": [
+     "s23"
+    ]
+   },
+   {
+    "id": "s25",
+    "date": "2026-08-05",
+    "text": "My parking spot is number 7 behind the building.",
+    "replaces": []
+   },
+   {
+    "id": "s26",
+    "date": "2026-08-19",
+    "text": "My parking spot is number 12 behind the building.",
+    "replaces": [
+     "s25"
+    ]
+   },
+   {
+    "id": "s27",
+    "date": "2026-09-03",
+    "text": "I keep my bike in the basement storage locker.",
+    "replaces": []
+   },
+   {
+    "id": "s28",
+    "date": "2026-09-18",
+    "text": "I keep my bike in the hallway storage closet by my door.",
+    "replaces": [
+     "s27"
+    ]
+   },
+   {
+    "id": "s29",
+    "date": "2026-10-02",
+    "text": "My internet is with Rogers, the 1.5 Gbps plan, mostly reliable.",
+    "replaces": []
+   }
+  ],
+  "questions": [
+   {
+    "id": "q1",
+    "text": "Where does Yusuf currently live?",
+    "type": "current",
+    "answer_ids": [
+     "s14"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q2",
+    "text": "What was Yusuf's rent before it was $1520 a month?",
+    "type": "past",
+    "answer_ids": [
+     "s2"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q3",
+    "text": "Who have Yusuf's landlords been?",
+    "type": "multi",
+    "answer_ids": [
+     "s3",
+     "s17"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q4",
+    "text": "Does Yusuf own a garage at his building?",
+    "type": "absent",
+    "answer_ids": [],
+    "as_of": null
+   },
+   {
+    "id": "q5",
+    "text": "What is Yusuf's current rent?",
+    "type": "current",
+    "answer_ids": [
+     "s12"
+    ],
+    "as_of": null
+   }
+  ]
+ },
+ {
+  "scenario": "yusuf-ottawa-archives",
+  "today": "2026-11-01",
+  "statements": [
+   {
+    "id": "s1",
+    "date": "2026-02-03",
+    "text": "I volunteer at the Ottawa City Archives on Tallwood Drive, started in January.",
+    "replaces": []
+   },
+   {
+    "id": "s2",
+    "date": "2026-02-05",
+    "text": "Archive shifts are Tuesday and Thursday afternoons.",
+    "replaces": []
+   },
+   {
+    "id": "s3",
+    "date": "2026-02-09",
+    "text": "My supervisor at the archives is Elaine Foster, shes been there forever.",
+    "replaces": []
+   },
+   {
+    "id": "s4",
+    "date": "2026-02-12",
+    "text": "My main task at the archives is digitizing photograph collections.",
+    "replaces": []
+   },
+   {
+    "id": "s5",
+    "date": "2026-02-16",
+    "text": "My genealogy project focuses on my grandfather's side of the family.",
+    "replaces": []
+   },
+   {
+    "id": "s6",
+    "date": "2026-02-20",
+    "text": "I volunteer 6 hours a week at the archives.",
+    "replaces": []
+   },
+   {
+    "id": "s7",
+    "date": "2026-02-25",
+    "text": "I keep my genealogy research notes in a paper notebook I carry everywhere.",
+    "replaces": []
+   },
+   {
+    "id": "s8",
+    "date": "2026-03-02",
+    "text": "The title of my family history presentation is Roots in Ottawa.",
+    "replaces": []
+   },
+   {
+    "id": "s9",
+    "date": "2026-03-08",
+    "text": "The archives open house was on March 7, we had like 200 visitors, I was exhausted after.",
+    "replaces": []
+   },
+   {
+    "id": "s10",
+    "date": "2026-03-11",
+    "text": "I also help at the reference desk on open days, a second role on top of digitizing.",
+    "replaces": []
+   },
+   {
+    "id": "s11",
+    "date": "2026-03-18",
+    "text": "My supervisor at the archives is Mark Tremblay.",
+    "replaces": [
+     "s3"
+    ]
+   },
+   {
+    "id": "s12",
+    "date": "2026-03-25",
+    "text": "My genealogy project focuses on my grandmother's side of the family.",
+    "replaces": [
+     "s5"
+    ]
+   },
+   {
+    "id": "s13",
+    "date": "2026-04-01",
+    "text": "Archive shifts are Wednesday and Friday afternoons.",
+    "replaces": [
+     "s2"
+    ]
+   },
+   {
+    "id": "s14",
+    "date": "2026-04-08",
+    "text": "My main task at the archives is digitizing newspaper collections.",
+    "replaces": [
+     "s4"
+    ]
+   },
+   {
+    "id": "s15",
+    "date": "2026-04-15",
+    "text": "I volunteer 9 hours a week at the archives.",
+    "replaces": [
+     "s6"
+    ]
+   },
+   {
+    "id": "s16",
+    "date": "2026-04-22",
+    "text": "I keep my genealogy research notes in a folder on my laptop.",
+    "replaces": [
+     "s7"
+    ]
+   },
+   {
+    "id": "s17",
+    "date": "2026-05-01",
+    "text": "The title of my family history presentation is From Beirut to Ottawa.",
+    "replaces": [
+     "s8"
+    ]
+   },
+   {
+    "id": "s18",
+    "date": "2026-05-06",
+    "text": "My genealogy binder is blue, I keep all the printouts in it.",
+    "replaces": []
+   },
+   {
+    "id": "s19",
+    "date": "2026-05-13",
+    "text": "Karim volunteers at the archives on Saturdays, helping with Arabic documents.",
+    "replaces": []
+   },
+   {
+    "id": "s20",
+    "date": "2026-05-20",
+    "text": "The family history presentation is scheduled for September 15.",
+    "replaces": []
+   },
+   {
+    "id": "s21",
+    "date": "2026-06-02",
+    "text": "My genealogy binder is green, I keep all the printouts in it.",
+    "replaces": [
+     "s18"
+    ]
+   },
+   {
+    "id": "s22",
+    "date": "2026-06-09",
+    "text": "The family history presentation is scheduled for October 20.",
+    "replaces": [
+     "s20"
+    ]
+   },
+   {
+    "id": "s23",
+    "date": "2026-06-16",
+    "text": "Karim volunteers at the archives on Sundays, helping with Arabic documents.",
+    "replaces": [
+     "s19"
+    ]
+   },
+   {
+    "id": "s24",
+    "date": "2026-06-23",
+    "text": "I meet the genealogy group on the first Monday of each month at the archives.",
+    "replaces": []
+   },
+   {
+    "id": "s25",
+    "date": "2026-07-07",
+    "text": "My volunteer locker at the archives is number 4.",
+    "replaces": []
+   },
+   {
+    "id": "s26",
+    "date": "2026-07-14",
+    "text": "My volunteer locker at the archives is number 9.",
+    "replaces": [
+     "s25"
+    ]
+   },
+   {
+    "id": "s27",
+    "date": "2026-08-04",
+    "text": "I found my grandfather's ship manifest on August 3 at the archives, incredible find, I almost cried.",
+    "replaces": []
+   },
+   {
+    "id": "s28",
+    "date": "2026-09-10",
+    "text": "Je prépare une exposition sur l'immigration libanaise à Ottawa pour l'automne, cest mon nouveau projet aux archives.",
+    "replaces": []
+   },
+   {
+    "id": "s29",
+    "date": "2026-09-22",
+    "text": "For the fall exhibit I am preparing a display about Lebanese immigration to Ottawa.",
+    "replaces": []
+   },
+   {
+    "id": "s30",
+    "date": "2026-10-06",
+    "text": "I gave a talk at the archives on October 5 about the ship manifest discovery, about 30 people came.",
+    "replaces": []
+   }
+  ],
+  "questions": [
+   {
+    "id": "q1",
+    "text": "When are Yusuf's current archive shifts?",
+    "type": "current",
+    "answer_ids": [
+     "s13"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q2",
+    "text": "Who was Yusuf's supervisor at the archives before Mark Tremblay?",
+    "type": "past",
+    "answer_ids": [
+     "s3"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q3",
+    "text": "Which main digitizing tasks has Yusuf had at the archives?",
+    "type": "multi",
+    "answer_ids": [
+     "s4",
+     "s14"
+    ],
+    "as_of": null
+   },
+   {
+    "id": "q4",
+    "text": "Does Yusuf volunteer at the city museum?",
+    "type": "absent",
+    "answer_ids": [],
+    "as_of": null
+   },
+   {
+    "id": "q5",
+    "text": "What is the current title of Yusuf's family history presentation?",
+    "type": "current",
+    "answer_ids": [
+     "s17"
+    ],
+    "as_of": null
+   }
+  ]
+ }
+]

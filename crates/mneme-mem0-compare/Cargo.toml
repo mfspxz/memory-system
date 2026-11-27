@@ -1,0 +1,12 @@
+[package]
+name = "mneme-mem0-compare"
+version = "0.1.0"
+edition = "2021"
+description = "WO-M15 comparator driver: files Blind-Estate v1 into the Mem0 agent account via org-039 (ref-mem0-client) and scores searches with mneme-bench's own scorer"
+
+[dependencies]
+mneme-bench = { path = "../mneme-bench" }
+ref-mem0-client = { path = "../../../organelles/crates/ref-mem0-client" }
+ref-https-transport = { path = "../../../organelles/crates/ref-https-transport", default-features = false }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"

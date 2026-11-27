@@ -1,0 +1,8 @@
+{
+  "name": "example-domain",
+  "source_url": "https://example.com/",
+  "snapshot_path": "/home/hatch/workspace/memory-system/store/manual/snapshots/example-domain.snapshot",
+  "snapshot_sha256": "25ddf2c883e0d1958ea971d279a7e4f0fd446724ee3db7db19dadabd4a62e484",
+  "manual_dir": "/home/hatch/workspace/memory-system/store/manual/forged/example-domain",
+  "manual_path": "/home/hatch/workspace/memory-system/store/manual/forged/example-domain/MANUAL.md"
+}

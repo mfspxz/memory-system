@@ -1,0 +1,26 @@
+{
+  "frozen_at": "2026-11-23T10:32:04Z",
+  "manifest": "FROZEN.sha256",
+  "partition_s": {
+    "file": "partition_s.json",
+    "grant": [
+      "nico-vancouver-pedicab-work",
+      "priya-toronto-health",
+      "mateo-calgary-devices"
+    ],
+    "manifest": "FROZEN-S.sha256",
+    "probes": 9,
+    "sha256": "8d9f1ef229b890f55ccec9ec35567b916737fd79733771e67e9daee4a9514683"
+  },
+  "protocol": "Frozen before any scored run on this set. Scored once per decision; per-item misses on this split are refused by the harness.",
+  "questions": 192,
+  "questions_by_type": {
+    "absent": 25,
+    "current": 84,
+    "multi": 36,
+    "past": 47
+  },
+  "set_file": "test.json",
+  "sha256": "d84c6314b5dd799bdd9f8731b8ab425f1c4ebe0dfaa753184ab19989a25da00a",
+  "summary": "12 scenarios, 343 statements, 154 replaces-pairs, 192 questions"
+}

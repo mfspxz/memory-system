@@ -1,0 +1,16 @@
+[package]
+name = "mneme-verify"
+version = "0.1.0"
+edition = "2021"
+description = "MNEME WO-M10 verifier: post-hoc entailment verification of filed assertions against their cited raw spans — deterministic checks decide, a pinned model lane may propose on the residue, verdicts are ternary and receipted, contradicted assertions are flagged never removed"
+
+[dependencies]
+mneme-raw = { path = "../mneme-raw" }
+mneme-spine = { path = "../mneme-spine" }
+ref-graph-store = { path = "../../../organelles/crates/ref-graph-store", default-features = false }
+ref-model-call-live = { path = "../../../organelles/crates/ref-model-call-live", default-features = false, features = ["native"] }
+ref-https-transport = { path = "../../../organelles/crates/ref-https-transport", default-features = false }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+sha2 = "0.10"
+hex = "0.4"

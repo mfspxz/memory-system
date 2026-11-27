@@ -1,0 +1,8 @@
+# WO-M09B BEFORE-EVIDENCE — baseline reproduction, 2026-11-23T17:08:52Z
+# v1 sha256 d84c6314b5dd799bdd9f8731b8ab425f1c4ebe0dfaa753184ab19989a25da00a (freeze-verified)
+
+change detection on blind-estate/v1/test.json
+  rules-only : recall  17.5% [ 12.3– 24.3]  (27/154)  precision  46.6% [ 34.3– 59.2]  (27/58)  wrong retirements 15
+  combined (as shipped) : recall  21.4% [ 15.7– 28.6]  (33/154)  precision  48.5% [ 37.1– 60.2]  (33/68)  wrong retirements 16
+  head: 70 escalations decided — 15 supersede (6 correct, 9 wrong), 1 coexist, 54 abstain (0 guard refusals)
+  head speed: 6.8 µs per decided pair

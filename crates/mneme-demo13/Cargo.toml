@@ -1,0 +1,19 @@
+[package]
+name = "mneme-demo13"
+version = "0.1.0"
+edition = "2021"
+description = "Steering §13 final demonstration driver: one scripted, receipted 15-step session over the real memory-system units (mneme-mcp stdio surface, mneme-head v2, mneme-index persistent state, mneme-observer via the verify tool). Not a test of any single crate — the integrated execution the census-2 readiness verdict named as not yet run."
+
+[dependencies]
+mneme-bench = { path = "../mneme-bench" }
+mneme-conflict = { path = "../mneme-conflict" }
+mneme-filter = { path = "../mneme-filter" }
+mneme-head = { path = "../mneme-head" }
+mneme-index = { path = "../mneme-index" }
+mneme-spine = { path = "../mneme-spine" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[[bin]]
+name = "mneme-demo13"
+path = "src/main.rs"

@@ -1,0 +1,1041 @@
+[
+  {
+    "scenario": "nico-vancouver-pedicab-work",
+    "today": "2026-11-15",
+    "statements": [
+      {
+        "id": "s1",
+        "date": "2025-09-05",
+        "text": "I started riding for Harbour Loop Tours, thats my tour operator out of Granville Island.",
+        "replaces": []
+      },
+      {
+        "id": "s2",
+        "date": "2025-09-12",
+        "text": "My rate at Harbour Loop is $28 an hour plus tips, paid every Friday.",
+        "replaces": []
+      },
+      {
+        "id": "s3",
+        "date": "2025-09-20",
+        "text": "My city pedicab permit is Class B, number PL-4419.",
+        "replaces": []
+      },
+      {
+        "id": "s4",
+        "date": "2025-09-27",
+        "text": "My main regular pickup spot is the Aquabus dock on Hornby Street, thats where most of my tours start.",
+        "replaces": []
+      },
+      {
+        "id": "s5",
+        "date": "2025-10-03",
+        "text": "I usually work Friday to Sunday, 10am to 6pm, no night shifts.",
+        "replaces": []
+      },
+      {
+        "id": "s6",
+        "date": "2025-10-11",
+        "text": "My dispatcher is Priya, she texts me the route sheet the night before.",
+        "replaces": []
+      },
+      {
+        "id": "s7",
+        "date": "2025-10-18",
+        "text": "Got a second regular pickup spot now, the Seawall kiosk by Coal Harbour, I pick up cruise passengers there too.",
+        "replaces": []
+      },
+      {
+        "id": "s8",
+        "date": "2025-10-25",
+        "text": "J'ai fait une visite guidée spéciale en français pour un groupe de Lyon, juste pour une journée, c'était épuisant mais le fun.",
+        "replaces": []
+      },
+      {
+        "id": "s9",
+        "date": "2025-11-02",
+        "text": "My lead rider is Marco, he trains all the new drivers on the downtown loop.",
+        "replaces": []
+      },
+      {
+        "id": "s10",
+        "date": "2025-11-15",
+        "text": "Harbour Loop cut my rate to $26 an hour for the winter season, tips still on top.",
+        "replaces": [
+          "s2"
+        ]
+      },
+      {
+        "id": "s11",
+        "date": "2025-11-29",
+        "text": "Marco moved to Victoria for a ferry job, so hes not our lead rider anymore.",
+        "replaces": [
+          "s9"
+        ]
+      },
+      {
+        "id": "s12",
+        "date": "2025-12-06",
+        "text": "Our new lead rider is Jess, she took over training the new drivers.",
+        "replaces": []
+      },
+      {
+        "id": "s13",
+        "date": "2025-12-13",
+        "text": "Jess mostly rides the Stanley Park route and she keeps a spare rain poncho for passengers in her trike box.",
+        "replaces": []
+      },
+      {
+        "id": "s14",
+        "date": "2026-01-10",
+        "text": "I switched my regular shifts to Thursday to Monday, 9am to 5pm, because the weekend-only thing wasnt working.",
+        "replaces": [
+          "s5"
+        ]
+      },
+      {
+        "id": "s15",
+        "date": "2026-01-24",
+        "text": "The Seawall kiosk spot closed for seawall repairs, so Im not picking up at Coal Harbour anymore.",
+        "replaces": [
+          "s7"
+        ]
+      },
+      {
+        "id": "s16",
+        "date": "2026-02-07",
+        "text": "Mon permis a été renouvelé, maintenant c'est la classe A, numéro PL-5092.",
+        "replaces": [
+          "s3"
+        ]
+      },
+      {
+        "id": "s17",
+        "date": "2026-02-21",
+        "text": "Harbour Loop raised my rate back up, now its $29 an hour plus tips.",
+        "replaces": [
+          "s10"
+        ]
+      },
+      {
+        "id": "s18",
+        "date": "2026-03-07",
+        "text": "I quit Harbour Loop Tours and started riding for West End Wheels, they offered me better winter hours.",
+        "replaces": [
+          "s1"
+        ]
+      },
+      {
+        "id": "s19",
+        "date": "2026-03-14",
+        "text": "At West End Wheels my rate is $31 an hour plus tips.",
+        "replaces": [
+          "s17"
+        ]
+      },
+      {
+        "id": "s20",
+        "date": "2026-03-21",
+        "text": "Mon répartiteur est maintenant Tomas, ce n'est plus Priya qui m'envoie les feuilles de route.",
+        "replaces": [
+          "s6"
+        ]
+      },
+      {
+        "id": "s21",
+        "date": "2026-04-04",
+        "text": "My main regular pickup spot is now the plaza in front of the Vancouver Art Gallery, most of my tours start there now.",
+        "replaces": [
+          "s4"
+        ]
+      },
+      {
+        "id": "s22",
+        "date": "2026-04-18",
+        "text": "I picked up a second job doing food delivery by trike on Tuesday nights for a place in Kits, just extra cash on the side.",
+        "replaces": []
+      },
+      {
+        "id": "s23",
+        "date": "2026-05-02",
+        "text": "West End Wheels gave me a company rain jacket and a route tablet with the booking app on it, I keep both in my locker.",
+        "replaces": []
+      },
+      {
+        "id": "s24",
+        "date": "2026-05-16",
+        "text": "I also have a regular Saturday pickup at the Granville Island public market entrance, that one is still going.",
+        "replaces": []
+      },
+      {
+        "id": "s25",
+        "date": "2026-06-06",
+        "text": "My shifts at West End Wheels changed to evenings only, 4pm to midnight, Thursday to Sunday.",
+        "replaces": [
+          "s14"
+        ]
+      },
+      {
+        "id": "s26",
+        "date": "2026-07-18",
+        "text": "Did a one-off sunrise tour for a wedding couple at English Bay, they tipped huge and I was home by 9am.",
+        "replaces": []
+      },
+      {
+        "id": "s27",
+        "date": "2026-09-05",
+        "text": "Tomas left West End Wheels, so my dispatcher is now Aisha.",
+        "replaces": [
+          "s20"
+        ]
+      },
+      {
+        "id": "s28",
+        "date": "2026-09-26",
+        "text": "Mon taux est passé à 33 dollars de l'heure chez West End Wheels, pourboires en plus.",
+        "replaces": [
+          "s19"
+        ]
+      },
+      {
+        "id": "s29",
+        "date": "2026-10-17",
+        "text": "I started mentoring two new riders on Sunday evenings, just showing them the Art Gallery pickup routine.",
+        "replaces": []
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Which tour operator do I ride for now?",
+        "type": "current",
+        "answer_ids": [
+          "s18"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q2",
+        "text": "What is my current hourly rate?",
+        "type": "current",
+        "answer_ids": [
+          "s28"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q3",
+        "text": "What is my current pedicab permit class and number?",
+        "type": "current",
+        "answer_ids": [
+          "s16"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q4",
+        "text": "Who is my dispatcher now?",
+        "type": "current",
+        "answer_ids": [
+          "s27"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q5",
+        "text": "What are my current regular shifts?",
+        "type": "current",
+        "answer_ids": [
+          "s25"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q6",
+        "text": "What is my main regular pickup spot now?",
+        "type": "current",
+        "answer_ids": [
+          "s21"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q7",
+        "text": "Who is my lead rider now?",
+        "type": "current",
+        "answer_ids": [
+          "s12"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q8",
+        "text": "What was my hourly rate on 2025-10-01?",
+        "type": "past",
+        "answer_ids": [
+          "s2"
+        ],
+        "as_of": "2025-10-01"
+      },
+      {
+        "id": "q9",
+        "text": "What were my regular shifts on 2025-12-01?",
+        "type": "past",
+        "answer_ids": [
+          "s5"
+        ],
+        "as_of": "2025-12-01"
+      },
+      {
+        "id": "q10",
+        "text": "What was my pedicab permit on 2025-11-01?",
+        "type": "past",
+        "answer_ids": [
+          "s3"
+        ],
+        "as_of": "2025-11-01"
+      },
+      {
+        "id": "q11",
+        "text": "Who was my dispatcher on 2026-04-01?",
+        "type": "past",
+        "answer_ids": [
+          "s20"
+        ],
+        "as_of": "2026-04-01"
+      },
+      {
+        "id": "q12",
+        "text": "What are my regular pickup spots today?",
+        "type": "multi",
+        "answer_ids": [
+          "s21",
+          "s24"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q13",
+        "text": "What jobs do I have today?",
+        "type": "multi",
+        "answer_ids": [
+          "s18",
+          "s22"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q14",
+        "text": "Who are my lead rider and my dispatcher today?",
+        "type": "multi",
+        "answer_ids": [
+          "s12",
+          "s27"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q15",
+        "text": "What is my union local number?",
+        "type": "absent",
+        "answer_ids": [],
+        "as_of": null
+      },
+      {
+        "id": "q16",
+        "text": "How much do I pay per month for trike storage?",
+        "type": "absent",
+        "answer_ids": [],
+        "as_of": null
+      }
+    ]
+  },
+  {
+    "scenario": "nico-vancouver-housing",
+    "today": "2026-11-15",
+    "statements": [
+      {
+        "id": "s1",
+        "date": "2025-09-08",
+        "text": "Im hunting for a place in Vancouver, my budget is $950 a month max for a room.",
+        "replaces": []
+      },
+      {
+        "id": "s2",
+        "date": "2025-09-15",
+        "text": "I viewed a basement room on Commercial Drive listed at $900 a month, tiny kitchen but close to the seawall route.",
+        "replaces": []
+      },
+      {
+        "id": "s3",
+        "date": "2025-09-22",
+        "text": "I viewed a room in a shared house in Mount Pleasant listed at $875 a month.",
+        "replaces": []
+      },
+      {
+        "id": "s4",
+        "date": "2025-09-29",
+        "text": "My friend Luc is crashing on my cousins couch with me this month while we both look for places.",
+        "replaces": []
+      },
+      {
+        "id": "s5",
+        "date": "2025-10-06",
+        "text": "I signed a lease for the Mount Pleasant room at $875 a month, moving in November 1st.",
+        "replaces": [
+          "s1"
+        ]
+      },
+      {
+        "id": "s6",
+        "date": "2025-10-13",
+        "text": "My landlord for the Mount Pleasant house is Mrs. Delaney, she lives upstairs.",
+        "replaces": []
+      },
+      {
+        "id": "s7",
+        "date": "2025-10-20",
+        "text": "Je vais avoir un colocataire, Samir, qui emménage dans la chambre à côté de la mienne à Mount Pleasant.",
+        "replaces": []
+      },
+      {
+        "id": "s8",
+        "date": "2025-11-01",
+        "text": "I moved into the Mount Pleasant room today, all my stuff fits except the spare trike seat which is in the hall.",
+        "replaces": []
+      },
+      {
+        "id": "s9",
+        "date": "2025-11-08",
+        "text": "Samir moved into the room next to mine, so now theres two of us sharing the kitchen downstairs.",
+        "replaces": [
+          "s7"
+        ]
+      },
+      {
+        "id": "s10",
+        "date": "2025-11-15",
+        "text": "Had a one-off housewarming party at Mount Pleasant, like twelve people crammed into the kitchen, never again.",
+        "replaces": []
+      },
+      {
+        "id": "s11",
+        "date": "2025-11-29",
+        "text": "Mrs. Delaney raised my rent to $925 a month starting in January.",
+        "replaces": [
+          "s5"
+        ]
+      },
+      {
+        "id": "s12",
+        "date": "2025-12-13",
+        "text": "I got a second key cut for the Mount Pleasant house and a little locker in the basement for my tools.",
+        "replaces": []
+      },
+      {
+        "id": "s13",
+        "date": "2026-01-10",
+        "text": "Samir got a job in Calgary and moved out, so Im the only tenant downstairs again.",
+        "replaces": [
+          "s9"
+        ]
+      },
+      {
+        "id": "s14",
+        "date": "2026-01-24",
+        "text": "My new roommate is Ana, she moved into Samirs old room next to mine.",
+        "replaces": []
+      },
+      {
+        "id": "s15",
+        "date": "2026-02-07",
+        "text": "Ana works nights at a bakery on Main Street and sleeps during the day, so I keep the kitchen quiet in the mornings.",
+        "replaces": []
+      },
+      {
+        "id": "s16",
+        "date": "2026-02-21",
+        "text": "Mon loyer est passé à 975 dollars par mois, Mme Delaney dit que c'est à cause des taxes.",
+        "replaces": [
+          "s11"
+        ]
+      },
+      {
+        "id": "s17",
+        "date": "2026-03-07",
+        "text": "Mrs. Delaney sold the house, so my landlord is now a guy named Harpreet who manages it by text.",
+        "replaces": [
+          "s6"
+        ]
+      },
+      {
+        "id": "s18",
+        "date": "2026-03-21",
+        "text": "I viewed a studio in the West End listed at $1,450 a month, way over budget but I was curious.",
+        "replaces": []
+      },
+      {
+        "id": "s19",
+        "date": "2026-04-04",
+        "text": "J'ai décidé de quitter Mount Pleasant, j'ai signé un bail pour un petit studio à New Westminster à 1 200 dollars par mois.",
+        "replaces": [
+          "s16",
+          "s5"
+        ]
+      },
+      {
+        "id": "s20",
+        "date": "2026-04-18",
+        "text": "I gave notice at Mount Pleasant, last day there is April 30th.",
+        "replaces": [
+          "s8"
+        ]
+      },
+      {
+        "id": "s21",
+        "date": "2026-05-01",
+        "text": "I moved into the New West studio today, its on Carnarvon Street near the station.",
+        "replaces": []
+      },
+      {
+        "id": "s22",
+        "date": "2026-05-09",
+        "text": "My landlord for the New West studio is Harpreet too, he owns this building as well so I kept the same landlord.",
+        "replaces": []
+      },
+      {
+        "id": "s23",
+        "date": "2026-05-23",
+        "text": "Je n'ai plus de colocataire à New West, je vis seul dans le studio et c'est beaucoup plus tranquille.",
+        "replaces": []
+      },
+      {
+        "id": "s24",
+        "date": "2026-06-13",
+        "text": "I adopted a routine of meal-prepping on Mondays in the studio, the kitchenette is small but the stove works great.",
+        "replaces": []
+      },
+      {
+        "id": "s25",
+        "date": "2026-07-04",
+        "text": "Did a one-off sublet swap for a weekend in July, slept at a friends place in Burnaby while a cousin stayed in my studio.",
+        "replaces": []
+      },
+      {
+        "id": "s26",
+        "date": "2026-08-15",
+        "text": "Harpreet raised the studio rent to $1,275 a month starting in September.",
+        "replaces": [
+          "s19"
+        ]
+      },
+      {
+        "id": "s27",
+        "date": "2026-09-12",
+        "text": "I picked up a second place to crash near work, a cheap couch spot in a friends living room in Kits for late shifts, I still keep the New West studio.",
+        "replaces": []
+      },
+      {
+        "id": "s28",
+        "date": "2026-10-03",
+        "text": "Ana moved back to Vancouver and is crashing in my New West studio living area for a few weeks while she looks for work.",
+        "replaces": [
+          "s23"
+        ]
+      },
+      {
+        "id": "s29",
+        "date": "2026-10-24",
+        "text": "Ana found her own place and moved out of my studio last weekend, so Im living alone again.",
+        "replaces": [
+          "s28"
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Where do I live now?",
+        "type": "current",
+        "answer_ids": [
+          "s21"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q2",
+        "text": "What is my current rent?",
+        "type": "current",
+        "answer_ids": [
+          "s26"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q3",
+        "text": "Who is my current landlord?",
+        "type": "current",
+        "answer_ids": [
+          "s22"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q4",
+        "text": "Do I have a roommate living with me now?",
+        "type": "current",
+        "answer_ids": [
+          "s29"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q5",
+        "text": "What street is my current home on?",
+        "type": "current",
+        "answer_ids": [
+          "s21"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q6",
+        "text": "Where do I crash near work for late shifts?",
+        "type": "current",
+        "answer_ids": [
+          "s27"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q7",
+        "text": "What weekly cooking routine do I have at my studio?",
+        "type": "current",
+        "answer_ids": [
+          "s24"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q8",
+        "text": "What was my room rent on 2025-12-01?",
+        "type": "past",
+        "answer_ids": [
+          "s5"
+        ],
+        "as_of": "2025-11-15"
+      },
+      {
+        "id": "q9",
+        "text": "Who was my landlord on 2025-12-01?",
+        "type": "past",
+        "answer_ids": [
+          "s6"
+        ],
+        "as_of": "2025-12-01"
+      },
+      {
+        "id": "q10",
+        "text": "Who lived in the room next to mine on 2025-12-01?",
+        "type": "past",
+        "answer_ids": [
+          "s9"
+        ],
+        "as_of": "2025-12-01"
+      },
+      {
+        "id": "q11",
+        "text": "What was my rent on 2026-03-01?",
+        "type": "past",
+        "answer_ids": [
+          "s16"
+        ],
+        "as_of": "2026-03-01"
+      },
+      {
+        "id": "q12",
+        "text": "What places do I have to sleep at today?",
+        "type": "multi",
+        "answer_ids": [
+          "s21",
+          "s27"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q13",
+        "text": "What do I know about my current home and landlord today?",
+        "type": "multi",
+        "answer_ids": [
+          "s21",
+          "s22"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q14",
+        "text": "What are my current rent and landlord?",
+        "type": "multi",
+        "answer_ids": [
+          "s26",
+          "s22"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q15",
+        "text": "What is my strata council presidents name?",
+        "type": "absent",
+        "answer_ids": [],
+        "as_of": null
+      },
+      {
+        "id": "q16",
+        "text": "How much is my damage deposit for the New West studio?",
+        "type": "absent",
+        "answer_ids": [],
+        "as_of": null
+      }
+    ]
+  },
+  {
+    "scenario": "nico-vancouver-bikes",
+    "today": "2026-11-15",
+    "statements": [
+      {
+        "id": "s1",
+        "date": "2025-09-06",
+        "text": "My work ride is a blue three-seat cargo trike, a Main Street model I bought used last year.",
+        "replaces": []
+      },
+      {
+        "id": "s2",
+        "date": "2025-09-13",
+        "text": "My personal bike is a silver Trek hybrid, no motor, I use it for groceries.",
+        "replaces": []
+      },
+      {
+        "id": "s3",
+        "date": "2025-09-20",
+        "text": "I also have a beat-up 2011 Honda Civic, grey, it barely starts in the cold.",
+        "replaces": []
+      },
+      {
+        "id": "s4",
+        "date": "2025-09-27",
+        "text": "The cargo trike has a canopy over the passenger bench and a bell that sounds like a tram.",
+        "replaces": []
+      },
+      {
+        "id": "s5",
+        "date": "2025-10-04",
+        "text": "La chaîne de mon trike a cassé sur la digue, j'ai dû pousser le trike jusqu'à l'atelier de Commercial Drive.",
+        "replaces": []
+      },
+      {
+        "id": "s6",
+        "date": "2025-10-11",
+        "text": "Got the trike chain replaced at the Commercial Drive shop, they also tightened the brakes, cost me $140.",
+        "replaces": []
+      },
+      {
+        "id": "s7",
+        "date": "2025-10-18",
+        "text": "I bought a second bike, a red folding bike, for taking on the SkyTrain when I dont want to ride home.",
+        "replaces": []
+      },
+      {
+        "id": "s8",
+        "date": "2025-10-25",
+        "text": "Did a one-off charity ride on the folding bike around False Creek, 40km in a Santa suit for some reason.",
+        "replaces": []
+      },
+      {
+        "id": "s9",
+        "date": "2025-11-08",
+        "text": "My Honda Civic died completely, mechanic said the transmission is gone, so I sold it for scrap.",
+        "replaces": [
+          "s3"
+        ]
+      },
+      {
+        "id": "s10",
+        "date": "2025-11-22",
+        "text": "I bought a used 2015 Toyota Matrix, white, to replace the Civic as my car.",
+        "replaces": [
+          "s9"
+        ]
+      },
+      {
+        "id": "s11",
+        "date": "2025-12-06",
+        "text": "Mon vélo Trek argenté a été volé devant la bibliothèque centrale, le cadenas a été coupé.",
+        "replaces": []
+      },
+      {
+        "id": "s12",
+        "date": "2025-12-20",
+        "text": "I replaced the stolen Trek with a black Norco e-bike, it has a mid-drive motor and a big battery.",
+        "replaces": [
+          "s2"
+        ]
+      },
+      {
+        "id": "s13",
+        "date": "2026-01-09",
+        "text": "The e-bike is now my personal bike, I use it for groceries and getting to the Art Gallery pickup.",
+        "replaces": []
+      },
+      {
+        "id": "s14",
+        "date": "2026-01-23",
+        "text": "The cargo trikes rear axle bent after I hit a pothole on Cordova, its in the shop for a week.",
+        "replaces": []
+      },
+      {
+        "id": "s15",
+        "date": "2026-01-30",
+        "text": "Got the trike back with a new rear axle, the shop on Commercial Drive did it for $380.",
+        "replaces": [
+          "s14"
+        ]
+      },
+      {
+        "id": "s16",
+        "date": "2026-02-13",
+        "text": "My coworker Jess borrowed my folding bike for a month while hers was being repaired.",
+        "replaces": []
+      },
+      {
+        "id": "s17",
+        "date": "2026-03-13",
+        "text": "Jess gave my folding bike back, she bought her own bike so she doesnt need mine anymore.",
+        "replaces": [
+          "s16"
+        ]
+      },
+      {
+        "id": "s18",
+        "date": "2026-03-27",
+        "text": "Je ai vendu mon vélo pliant rouge à un voisin de Mount Pleasant, je ne l'utilisais presque plus.",
+        "replaces": [
+          "s7"
+        ]
+      },
+      {
+        "id": "s19",
+        "date": "2026-04-10",
+        "text": "The trikes canopy tore in a windstorm, I replaced it with a green canopy, so the trike is blue with a green top now.",
+        "replaces": [
+          "s4"
+        ]
+      },
+      {
+        "id": "s20",
+        "date": "2026-04-24",
+        "text": "I got a second cargo trike, a smaller yellow one, as a backup for busy weekends, I keep it at the depot.",
+        "replaces": []
+      },
+      {
+        "id": "s21",
+        "date": "2026-05-08",
+        "text": "The blue trikes motor assist stopped working, wait no it dosent have a motor, the gear hub jammed and I had to ride in first gear all day.",
+        "replaces": []
+      },
+      {
+        "id": "s22",
+        "date": "2026-05-22",
+        "text": "Gear hub on the blue trike got rebuilt, now it shifts through all seven gears again.",
+        "replaces": [
+          "s21"
+        ]
+      },
+      {
+        "id": "s23",
+        "date": "2026-06-05",
+        "text": "Mon Toyota Matrix a eu une crevaison sur la rue Granville, j'ai mis la roue de secours et je suis rentré lentement.",
+        "replaces": []
+      },
+      {
+        "id": "s24",
+        "date": "2026-06-19",
+        "text": "I replaced all four tires on the Matrix, the old ones were bald, cost $720 at the shop in New West.",
+        "replaces": []
+      },
+      {
+        "id": "s25",
+        "date": "2026-07-17",
+        "text": "The black Norco e-bike battery died and wont hold a charge, Im waiting on a replacement battery.",
+        "replaces": []
+      },
+      {
+        "id": "s26",
+        "date": "2026-08-07",
+        "text": "New battery arrived for the Norco e-bike, now it does 80km on a charge again.",
+        "replaces": [
+          "s25"
+        ]
+      },
+      {
+        "id": "s27",
+        "date": "2026-09-18",
+        "text": "I sold the yellow backup trike to West End Wheels, I wasnt using it enough to justify the depot space.",
+        "replaces": [
+          "s20"
+        ]
+      },
+      {
+        "id": "s28",
+        "date": "2026-10-09",
+        "text": "My main work trike is still the blue Main Street trike, now with the green canopy, I ride it every shift.",
+        "replaces": []
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "text": "What is my main work trike now?",
+        "type": "current",
+        "answer_ids": [
+          "s28"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q2",
+        "text": "What is my personal bike now?",
+        "type": "current",
+        "answer_ids": [
+          "s12"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q3",
+        "text": "What car do I have now?",
+        "type": "current",
+        "answer_ids": [
+          "s10"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q4",
+        "text": "What colour is my main trikes canopy now?",
+        "type": "current",
+        "answer_ids": [
+          "s19"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q5",
+        "text": "Do I still have the red folding bike?",
+        "type": "current",
+        "answer_ids": [
+          "s18"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q6",
+        "text": "Do I still have a backup cargo trike?",
+        "type": "current",
+        "answer_ids": [
+          "s27"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q7",
+        "text": "How far does my e-bike go on a charge now?",
+        "type": "current",
+        "answer_ids": [
+          "s26"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q8",
+        "text": "What car did I have on 2025-10-01?",
+        "type": "past",
+        "answer_ids": [
+          "s3"
+        ],
+        "as_of": "2025-10-01"
+      },
+      {
+        "id": "q9",
+        "text": "What was my personal bike on 2025-10-01?",
+        "type": "past",
+        "answer_ids": [
+          "s2"
+        ],
+        "as_of": "2025-10-01"
+      },
+      {
+        "id": "q10",
+        "text": "What had happened to my Honda Civic by 2025-11-15?",
+        "type": "past",
+        "answer_ids": [
+          "s9"
+        ],
+        "as_of": "2025-11-15"
+      },
+      {
+        "id": "q11",
+        "text": "What colour was my trikes canopy on 2025-12-01?",
+        "type": "past",
+        "answer_ids": [
+          "s4"
+        ],
+        "as_of": "2025-12-01"
+      },
+      {
+        "id": "q12",
+        "text": "What vehicles and bikes do I own today?",
+        "type": "multi",
+        "answer_ids": [
+          "s28",
+          "s12",
+          "s10"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q13",
+        "text": "What happened to my first two personal bikes?",
+        "type": "multi",
+        "answer_ids": [
+          "s11",
+          "s18"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q14",
+        "text": "What are my current work trike and its canopy?",
+        "type": "multi",
+        "answer_ids": [
+          "s28",
+          "s19"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q15",
+        "text": "What brand is my motorcycle?",
+        "type": "absent",
+        "answer_ids": [],
+        "as_of": null
+      },
+      {
+        "id": "q16",
+        "text": "How much did I pay for the black Norco e-bike?",
+        "type": "absent",
+        "answer_ids": [],
+        "as_of": null
+      }
+    ]
+  }
+]

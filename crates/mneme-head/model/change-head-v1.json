@@ -1,0 +1,53 @@
+{
+  "weights": [
+    -4.198229153943643,
+    2.026699178031738,
+    2.8883088125675305,
+    0.21154136605428425,
+    -1.5628676424109087,
+    -3.5708885014534983,
+    -3.5708885014534983,
+    0.0,
+    -0.1312515917268777,
+    5.798787781735179,
+    -3.2391302359118677,
+    -3.2391302359118677,
+    2.0930991557665286,
+    4.298831395917687,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    3.226898420097998,
+    -4.072464494906482,
+    3.226898420097998,
+    -1.6762625935009559,
+    0.0,
+    0.0,
+    -2.769349429509478,
+    -2.0204166329994138
+  ],
+  "config": {
+    "band_lo": 0.55,
+    "band_hi": 0.6000000000000001,
+    "conflict_floor": 0.5
+  },
+  "default_enabled": true,
+  "provenance": {
+    "training_sets": [
+      [
+        "/home/hatch/workspace/city/memory-system/scripts/blind_memory/dev.json",
+        "93ed8e6a7137b33a22fa6094d7c5de74cfeabf76b7934a01c405b9f16cd52501"
+      ],
+      [
+        "/home/hatch/workspace/memory-system/blind-estate/v1/test.json",
+        "d84c6314b5dd799bdd9f8731b8ab425f1c4ebe0dfaa753184ab19989a25da00a"
+      ]
+    ],
+    "samples": 92,
+    "positives": 9,
+    "calibration_correct": 37,
+    "calibration_wrong": 17
+  }
+}

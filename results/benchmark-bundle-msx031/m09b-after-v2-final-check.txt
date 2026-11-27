@@ -1,0 +1,8 @@
+# WO-M09B FINAL CHECK — Blind-Estate v2, the single permitted run, 2026-11-23T18:00:03Z
+# v2 sha256 c2a9953f2bb01e5fd569f552adb8b5da3de65fd5429adfe60b4aabd1f7052987; model sha256 537ece51d8a3b411f31a5077f47ec877b99707fe645ad1390025b08a101a6358
+change detection on blind-estate/v2/test.json
+  rules-only : recall   0.7% [  0.1–  3.9]  (1/143)  precision  25.0% [  4.6– 69.9]  (1/4)  wrong retirements 2
+  combined (as shipped) : recall  35.7% [ 28.3– 43.8]  (51/143)  precision  92.7% [ 82.7– 97.1]  (51/55)  wrong retirements 3
+  head: 144 escalations decided — 51 supersede (50 correct, 1 wrong), 3 coexist, 96 abstain (0 guard refusals)
+  review: 912 cases routed — 6 supersede (6 correct, 0 wrong), 2 coexist, 904 abstain
+  head speed: 60.2 µs per decided pair

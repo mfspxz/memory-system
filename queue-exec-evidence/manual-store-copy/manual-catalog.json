@@ -1,0 +1,208 @@
+{
+  "manuals": [
+    {
+      "id": "example-domain",
+      "title": "Overview",
+      "subject": "example-domain overview overview what the source says why we use it how we use it compatibility notes and version pin references",
+      "source_path": "queue-exec-evidence/manual-store-copy/forged/example-domain/MANUAL.md",
+      "sha256": "17fe2997cae900253bd8145d1691ba4441fecbb0bee585af930285deab5a2da0",
+      "sections": [
+        {
+          "address": "1",
+          "title": "Overview",
+          "level": 1
+        },
+        {
+          "address": "1.1",
+          "title": "What the source says",
+          "level": 2
+        },
+        {
+          "address": "2",
+          "title": "Why we use it",
+          "level": 1
+        },
+        {
+          "address": "3",
+          "title": "How we use it",
+          "level": 1
+        },
+        {
+          "address": "4",
+          "title": "Compatibility notes and version pin",
+          "level": 1
+        },
+        {
+          "address": "5",
+          "title": "References",
+          "level": 1
+        }
+      ]
+    },
+    {
+      "id": "lucidota-manual",
+      "title": "Lucidota manual",
+      "subject": "lucidota-manual lucidota manual lucidota manual lucidota manual — operate start the surface start command stop the surface verify the workspace ram and disk discipline manual catalog operations lucidota manual — inspect the observer is the inspection surface executed run (msx-025 acceptance evidence) store chain raw graph database reading a report lucidota manual — extend adding a crate adding a perspective layer fail-closed unregistered-layer behaviour (wo-a02 receipt) what a new layer must prove lucidota manual — verify receipt checks seal checks chain-head witness checks the wo-fix-2 coordinated-truncation residual (verbatim) lucidota manual — troubleshoot unreconciled raw staterefused torn-line recovery",
+      "source_path": "manual-chapters/lucidota-manual/MANUAL.md",
+      "sha256": "368400f08a9b2e6b41322cda153fb3254ff1f8b669e92b986ddb22cd33831347",
+      "sections": [
+        {
+          "address": "1",
+          "title": "Lucidota manual",
+          "level": 1
+        },
+        {
+          "address": "2",
+          "title": "Lucidota manual — operate",
+          "level": 1
+        },
+        {
+          "address": "3",
+          "title": "Start the surface",
+          "level": 1
+        },
+        {
+          "address": "3.1",
+          "title": "Start command",
+          "level": 2
+        },
+        {
+          "address": "4",
+          "title": "Stop the surface",
+          "level": 1
+        },
+        {
+          "address": "5",
+          "title": "Verify the workspace",
+          "level": 1
+        },
+        {
+          "address": "5.1",
+          "title": "RAM and disk discipline",
+          "level": 2
+        },
+        {
+          "address": "6",
+          "title": "Manual catalog operations",
+          "level": 1
+        },
+        {
+          "address": "7",
+          "title": "Lucidota manual — inspect",
+          "level": 1
+        },
+        {
+          "address": "8",
+          "title": "The observer is the inspection surface",
+          "level": 1
+        },
+        {
+          "address": "9",
+          "title": "Executed run (MSX-025 acceptance evidence)",
+          "level": 1
+        },
+        {
+          "address": "9.1",
+          "title": "store",
+          "level": 2
+        },
+        {
+          "address": "9.2",
+          "title": "chain",
+          "level": 2
+        },
+        {
+          "address": "9.3",
+          "title": "raw",
+          "level": 2
+        },
+        {
+          "address": "9.4",
+          "title": "graph",
+          "level": 2
+        },
+        {
+          "address": "9.5",
+          "title": "database",
+          "level": 2
+        },
+        {
+          "address": "10",
+          "title": "Reading a report",
+          "level": 1
+        },
+        {
+          "address": "12",
+          "title": "Lucidota manual — extend",
+          "level": 1
+        },
+        {
+          "address": "13",
+          "title": "Adding a crate",
+          "level": 1
+        },
+        {
+          "address": "14",
+          "title": "Adding a perspective layer",
+          "level": 1
+        },
+        {
+          "address": "14.1",
+          "title": "Fail-closed unregistered-layer behaviour (WO-A02 receipt)",
+          "level": 2
+        },
+        {
+          "address": "14.2",
+          "title": "What a new layer must prove",
+          "level": 2
+        },
+        {
+          "address": "16",
+          "title": "Lucidota manual — verify",
+          "level": 1
+        },
+        {
+          "address": "17",
+          "title": "Receipt checks",
+          "level": 1
+        },
+        {
+          "address": "18",
+          "title": "Seal checks",
+          "level": 1
+        },
+        {
+          "address": "19",
+          "title": "Chain-head witness checks",
+          "level": 1
+        },
+        {
+          "address": "19.1",
+          "title": "The WO-FIX-2 coordinated-truncation residual (verbatim)",
+          "level": 2
+        },
+        {
+          "address": "20",
+          "title": "Lucidota manual — troubleshoot",
+          "level": 1
+        },
+        {
+          "address": "21",
+          "title": "Unreconciled raw",
+          "level": 1
+        },
+        {
+          "address": "22",
+          "title": "StateRefused",
+          "level": 1
+        },
+        {
+          "address": "23",
+          "title": "Torn-line recovery",
+          "level": 1
+        }
+      ]
+    }
+  ],
+  "skipped": []
+}

@@ -1,0 +1,4 @@
+store_dir=queue-exec-evidence/msx133/store-copy files=3 bytes=93456
+set=blind-estate/v1/test.json questions=192 verbatim_found=0 query_corpus_sha256=6b431db1a606feab1b32278ae8aa6541b3d746685ca65b80065b09e2c73383c2
+set=blind-estate/v2/test.json questions=60 verbatim_found=0 query_corpus_sha256=d28eba21868b6db629354415f7ac0cf599710b51fb576d52c51f236ce5e6c461
+wrote queue-exec-evidence/msx133/report.json

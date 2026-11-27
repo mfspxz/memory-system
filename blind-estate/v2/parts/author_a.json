@@ -1,0 +1,740 @@
+[
+  {
+    "scenario": "sana-edmonton-clinic",
+    "today": "2026-11-01",
+    "statements": [
+      {
+        "id": "s1",
+        "date": "2026-02-02",
+        "text": "My clinic shifts run Monday to Thursday, 7 to 3 at the Mill Woods clinic.",
+        "replaces": []
+      },
+      {
+        "id": "s2",
+        "date": "2026-02-04",
+        "text": "My nursing practicum this term is at Grey Nuns Hospital.",
+        "replaces": []
+      },
+      {
+        "id": "s3",
+        "date": "2026-02-06",
+        "text": "My part-time clinic pay rate is $18.50 an hour.",
+        "replaces": []
+      },
+      {
+        "id": "s4",
+        "date": "2026-02-09",
+        "text": "My preceptor at the clinic is Jen Kowalski.",
+        "replaces": []
+      },
+      {
+        "id": "s5",
+        "date": "2026-02-11",
+        "text": "The clinic supervisor I report to is Dr. Patel.",
+        "replaces": []
+      },
+      {
+        "id": "s6",
+        "date": "2026-02-14",
+        "text": "Just for today I swapped shifts and covered Saturday morning for Priya, back to normal tomorrow.",
+        "replaces": []
+      },
+      {
+        "id": "s7",
+        "date": "2026-02-18",
+        "text": "I wear navy scrubs at the clinic, they gave me two sets.",
+        "replaces": []
+      },
+      {
+        "id": "s8",
+        "date": "2026-02-21",
+        "text": "I have anatomy lab every Friday, 9 to 11, all term.",
+        "replaces": []
+      },
+      {
+        "id": "s9",
+        "date": "2026-03-02",
+        "text": "I also picked up Sunday vaccine clinic shifts, thats extra on top of my regular shifts.",
+        "replaces": []
+      },
+      {
+        "id": "s10",
+        "date": "2026-03-05",
+        "text": "My preceptor at the clinic is Marcus Lee.",
+        "replaces": [
+          "s4"
+        ]
+      },
+      {
+        "id": "s11",
+        "date": "2026-03-10",
+        "text": "My part-time clinic pay rate is $19.75 an hour.",
+        "replaces": [
+          "s3"
+        ]
+      },
+      {
+        "id": "s12",
+        "date": "2026-03-15",
+        "text": "The clinic supervisor I report to is Dr. Nguyen.",
+        "replaces": [
+          "s5"
+        ]
+      },
+      {
+        "id": "s13",
+        "date": "2026-03-20",
+        "text": "My nursing practicum this term is at Misericordia Hospital.",
+        "replaces": [
+          "s2"
+        ]
+      },
+      {
+        "id": "s14",
+        "date": "2026-04-01",
+        "text": "I wear teal scrubs at the clinic now, they reissued everyones sets.",
+        "replaces": [
+          "s7"
+        ]
+      },
+      {
+        "id": "s15",
+        "date": "2026-04-06",
+        "text": "My clinic shifts run Tuesday to Friday, 8 to 4 at the Mill Woods clinic.",
+        "replaces": [
+          "s1"
+        ]
+      },
+      {
+        "id": "s16",
+        "date": "2026-04-12",
+        "text": "My locker at the clinic is number 14, second row by the staff room.",
+        "replaces": []
+      },
+      {
+        "id": "s17",
+        "date": "2026-04-18",
+        "text": "My locker at the clinic is number 22.",
+        "replaces": [
+          "s16"
+        ]
+      },
+      {
+        "id": "s18",
+        "date": "2026-05-03",
+        "text": "I get to the clinic on the number 8 bus, it drops me right on 66 Street.",
+        "replaces": []
+      },
+      {
+        "id": "s19",
+        "date": "2026-05-12",
+        "text": "I get to the clinic by car now, I have a parking pass for the staff lot.",
+        "replaces": [
+          "s18"
+        ]
+      },
+      {
+        "id": "s20",
+        "date": "2026-05-20",
+        "text": "My lunch break at clinic is at 12, just half an hour most days.",
+        "replaces": []
+      },
+      {
+        "id": "s21",
+        "date": "2026-06-01",
+        "text": "Priyas preceptor is also Jen Kowalski, we were joking we share her.",
+        "replaces": []
+      },
+      {
+        "id": "s22",
+        "date": "2026-06-08",
+        "text": "My practicum instructor this term is Professor Chen.",
+        "replaces": []
+      },
+      {
+        "id": "s23",
+        "date": "2026-06-15",
+        "text": "I follow a caseload of six patients for my practicum notes.",
+        "replaces": []
+      },
+      {
+        "id": "s24",
+        "date": "2026-07-06",
+        "text": "My lunch break at clinic is at 12:30.",
+        "replaces": [
+          "s20"
+        ]
+      },
+      {
+        "id": "s25",
+        "date": "2026-07-13",
+        "text": "My practicum instructor this term is Professor Alvarez.",
+        "replaces": [
+          "s22"
+        ]
+      },
+      {
+        "id": "s26",
+        "date": "2026-08-04",
+        "text": "I follow a caseload of nine patients for my practicum notes.",
+        "replaces": [
+          "s23"
+        ]
+      },
+      {
+        "id": "s27",
+        "date": "2026-09-09",
+        "text": "Had a one-off appointment with the practicum office on Sept 9 at 10am about my fall forms, all sorted.",
+        "replaces": []
+      },
+      {
+        "id": "s28",
+        "date": "2026-10-05",
+        "text": "I also tutor first-year nursing students on Saturday mornings, a second little gig I do on top of the clinic work.",
+        "replaces": []
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "text": "What are my current clinic shifts?",
+        "type": "current",
+        "answer_ids": [
+          "s15"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q2",
+        "text": "What was my clinic pay rate in February?",
+        "type": "past",
+        "answer_ids": [
+          "s3"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q3",
+        "text": "Who is my preceptor and who supervises me at the clinic now?",
+        "type": "multi",
+        "answer_ids": [
+          "s10",
+          "s12"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q4",
+        "text": "Do I have a clinic shift on Wednesdays in the fall schedule?",
+        "type": "current",
+        "answer_ids": [
+          "s15"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q5",
+        "text": "What is my clinic parking pass number?",
+        "type": "absent",
+        "answer_ids": [],
+        "as_of": null
+      }
+    ]
+  },
+  {
+    "scenario": "sana-edmonton-housing",
+    "today": "2026-11-01",
+    "statements": [
+      {
+        "id": "s1",
+        "date": "2026-02-03",
+        "text": "I live in a two-bedroom apartment at 11234 82 Avenue, unit 204, near Whyte Ave.",
+        "replaces": []
+      },
+      {
+        "id": "s2",
+        "date": "2026-02-05",
+        "text": "My roommate is Aisha Khan, shes in her last year of social work.",
+        "replaces": []
+      },
+      {
+        "id": "s3",
+        "date": "2026-02-07",
+        "text": "My share of the rent is $850 a month.",
+        "replaces": []
+      },
+      {
+        "id": "s4",
+        "date": "2026-02-10",
+        "text": "Our landlord is Mr. Thompson, he lives out in St. Albert.",
+        "replaces": []
+      },
+      {
+        "id": "s5",
+        "date": "2026-02-13",
+        "text": "My mailing address is my parents place in Mill Woods, I get most official mail sent there even tho I dont live there.",
+        "replaces": []
+      },
+      {
+        "id": "s6",
+        "date": "2026-02-17",
+        "text": "Garbage pickup for our building is every Tuesday morning.",
+        "replaces": []
+      },
+      {
+        "id": "s7",
+        "date": "2026-02-20",
+        "text": "Our internet at the apartment is with Telus, the basic fibre plan.",
+        "replaces": []
+      },
+      {
+        "id": "s8",
+        "date": "2026-02-24",
+        "text": "My parking stall behind the building is number 12.",
+        "replaces": []
+      },
+      {
+        "id": "s9",
+        "date": "2026-03-03",
+        "text": "Im staying at my sisters place in Sherwood Park for a week while our bathroom gets retiled, back home after that.",
+        "replaces": []
+      },
+      {
+        "id": "s10",
+        "date": "2026-03-08",
+        "text": "My roommate is Priya Nair.",
+        "replaces": [
+          "s2"
+        ]
+      },
+      {
+        "id": "s11",
+        "date": "2026-03-12",
+        "text": "My share of the rent is $875 a month.",
+        "replaces": [
+          "s3"
+        ]
+      },
+      {
+        "id": "s12",
+        "date": "2026-03-18",
+        "text": "The address on my drivers licence still says my parents Mill Woods address, I never updated it when I moved out.",
+        "replaces": []
+      },
+      {
+        "id": "s13",
+        "date": "2026-03-25",
+        "text": "Our landlord is Ms. Garcia, she bought the building this spring.",
+        "replaces": [
+          "s4"
+        ]
+      },
+      {
+        "id": "s14",
+        "date": "2026-04-02",
+        "text": "Garbage pickup for our building is every Thursday morning.",
+        "replaces": [
+          "s6"
+        ]
+      },
+      {
+        "id": "s15",
+        "date": "2026-04-09",
+        "text": "I had a package sent to my parents address in Mill Woods because our building parcels keep getting stolen, I picked it up there on the weekend.",
+        "replaces": []
+      },
+      {
+        "id": "s16",
+        "date": "2026-04-15",
+        "text": "Our internet at the apartment is with Rogers now.",
+        "replaces": [
+          "s7"
+        ]
+      },
+      {
+        "id": "s17",
+        "date": "2026-04-22",
+        "text": "My parking stall behind the building is number 29.",
+        "replaces": [
+          "s8"
+        ]
+      },
+      {
+        "id": "s18",
+        "date": "2026-05-06",
+        "text": "The apartment has a little south-facing balcony, Aisha— I mean Priya keeps herbs out there. It faces the alley.",
+        "replaces": []
+      },
+      {
+        "id": "s19",
+        "date": "2026-05-14",
+        "text": "Our lease at 82 Avenue runs until August 31.",
+        "replaces": []
+      },
+      {
+        "id": "s20",
+        "date": "2026-05-21",
+        "text": "The building door code is 4419, I keep forgetting and texting Priya.",
+        "replaces": []
+      },
+      {
+        "id": "s21",
+        "date": "2026-06-03",
+        "text": "Our lease at 82 Avenue runs until October 31, the landlord extended it two months.",
+        "replaces": [
+          "s19"
+        ]
+      },
+      {
+        "id": "s22",
+        "date": "2026-06-10",
+        "text": "The building door code is 7782.",
+        "replaces": [
+          "s20"
+        ]
+      },
+      {
+        "id": "s23",
+        "date": "2026-06-17",
+        "text": "Priyas share of the rent is also $875 a month, we split it evenly.",
+        "replaces": []
+      },
+      {
+        "id": "s24",
+        "date": "2026-07-08",
+        "text": "I live in a one-bedroom apartment at 9910 104 Street, unit 511, downtown.",
+        "replaces": [
+          "s1"
+        ]
+      },
+      {
+        "id": "s25",
+        "date": "2026-07-15",
+        "text": "My new place downtown has in-suite laundry, no more laundromat runs on Sundays.",
+        "replaces": []
+      },
+      {
+        "id": "s26",
+        "date": "2026-08-11",
+        "text": "My hydro at the downtown place is through EPCOR.",
+        "replaces": []
+      },
+      {
+        "id": "s27",
+        "date": "2026-09-02",
+        "text": "My hydro at the downtown place is through Enmax.",
+        "replaces": [
+          "s26"
+        ]
+      },
+      {
+        "id": "s28",
+        "date": "2026-10-06",
+        "text": "The landlord for my downtown apartment is NorthPeak Properties, they manage the whole building.",
+        "replaces": [
+          "s13"
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Where do I live now?",
+        "type": "current",
+        "answer_ids": [
+          "s24"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q2",
+        "text": "Where did I live in February?",
+        "type": "past",
+        "answer_ids": [
+          "s1"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q3",
+        "text": "What is my rent share and who is my landlord now?",
+        "type": "multi",
+        "answer_ids": [
+          "s11",
+          "s28"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q4",
+        "text": "What is my mailing address?",
+        "type": "current",
+        "answer_ids": [
+          "s5"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q5",
+        "text": "What is the name of my building concierge?",
+        "type": "absent",
+        "answer_ids": [],
+        "as_of": null
+      }
+    ]
+  },
+  {
+    "scenario": "sana-edmonton-family",
+    "today": "2026-11-01",
+    "statements": [
+      {
+        "id": "s1",
+        "date": "2026-02-04",
+        "text": "My parents live in Mill Woods at 3428 28 Avenue, thats the house I grew up in.",
+        "replaces": []
+      },
+      {
+        "id": "s2",
+        "date": "2026-02-06",
+        "text": "Ammi works at a daycare in Mill Woods, she loves the little kids there.",
+        "replaces": []
+      },
+      {
+        "id": "s3",
+        "date": "2026-02-08",
+        "text": "My brother Omar is studying business at NAIT.",
+        "replaces": []
+      },
+      {
+        "id": "s4",
+        "date": "2026-02-11",
+        "text": "Omars part-time job is at a warehouse in the south end, he does evening shifts.",
+        "replaces": []
+      },
+      {
+        "id": "s5",
+        "date": "2026-02-14",
+        "text": "We have family dinner at my parents every Sunday evening, Ammi insists.",
+        "replaces": []
+      },
+      {
+        "id": "s6",
+        "date": "2026-02-18",
+        "text": "Abbu's phone number is 780-555-0142, I have it memorised.",
+        "replaces": []
+      },
+      {
+        "id": "s7",
+        "date": "2026-02-21",
+        "text": "I take iron pills every morning, the doctor put me on them for low iron.",
+        "replaces": []
+      },
+      {
+        "id": "s8",
+        "date": "2026-02-25",
+        "text": "Omar makes $18.50 an hour at the warehouse, same as me at the clinic lol.",
+        "replaces": []
+      },
+      {
+        "id": "s9",
+        "date": "2026-03-04",
+        "text": "My parents house has a blue front door and a big lilac bush, you cant miss it.",
+        "replaces": []
+      },
+      {
+        "id": "s10",
+        "date": "2026-03-09",
+        "text": "My brother Omar is studying accounting at NAIT.",
+        "replaces": [
+          "s3"
+        ]
+      },
+      {
+        "id": "s11",
+        "date": "2026-03-13",
+        "text": "Omars part-time job is at a grocery store on Calgary Trail, he works the till.",
+        "replaces": [
+          "s4"
+        ]
+      },
+      {
+        "id": "s12",
+        "date": "2026-03-20",
+        "text": "Abbu's phone number is 780-555-0198.",
+        "replaces": [
+          "s6"
+        ]
+      },
+      {
+        "id": "s13",
+        "date": "2026-03-27",
+        "text": "I switched my vitamins last month, trying a different brand from Costco.",
+        "replaces": []
+      },
+      {
+        "id": "s14",
+        "date": "2026-04-03",
+        "text": "We have family dinner at my parents every Saturday evening.",
+        "replaces": [
+          "s5"
+        ]
+      },
+      {
+        "id": "s15",
+        "date": "2026-04-10",
+        "text": "Ammi works at an elementary school as an aide now, she started in April.",
+        "replaces": [
+          "s2"
+        ]
+      },
+      {
+        "id": "s16",
+        "date": "2026-04-17",
+        "text": "My parents drive a silver Honda Civic, its like ten years old but still runs.",
+        "replaces": []
+      },
+      {
+        "id": "s17",
+        "date": "2026-05-01",
+        "text": "My parents live in Terwillegar at 118 Terwillegar Drive, they downsized this spring.",
+        "replaces": [
+          "s1"
+        ]
+      },
+      {
+        "id": "s18",
+        "date": "2026-05-08",
+        "text": "My parents drive a white Toyota RAV4.",
+        "replaces": [
+          "s16"
+        ]
+      },
+      {
+        "id": "s19",
+        "date": "2026-05-15",
+        "text": "I also joined a weekend poetry circle in August, just an extra thing I do outside school and family stuff.",
+        "replaces": []
+      },
+      {
+        "id": "s20",
+        "date": "2026-06-05",
+        "text": "I stopped the iron pills in June, doctor said my levels are fine now and to stop them.",
+        "replaces": [
+          "s7"
+        ]
+      },
+      {
+        "id": "s21",
+        "date": "2026-06-12",
+        "text": "Omar bought a used black Golf, hes so proud of it, saved up from the grocery job.",
+        "replaces": []
+      },
+      {
+        "id": "s22",
+        "date": "2026-07-03",
+        "text": "Abbu retired from the transit garage in July, hes home a lot more now.",
+        "replaces": []
+      },
+      {
+        "id": "s23",
+        "date": "2026-07-10",
+        "text": "Before he retired Abbu worked at the transit garage for 22 years, mostly nights.",
+        "replaces": []
+      },
+      {
+        "id": "s24",
+        "date": "2026-08-07",
+        "text": "My parents new place in Terwillegar has a small garden, Ammi grows mint and tomatoes back there.",
+        "replaces": []
+      },
+      {
+        "id": "s25",
+        "date": "2026-08-14",
+        "text": "Omar moved into residence at NAIT for fall, just for the semester, his room is tiny.",
+        "replaces": []
+      },
+      {
+        "id": "s26",
+        "date": "2026-09-04",
+        "text": "One-off thing, I drove Ammi to a dentist appointment on Sept 4 at 9am, just that once.",
+        "replaces": []
+      },
+      {
+        "id": "s27",
+        "date": "2026-09-18",
+        "text": "Ammi's phone number is 780-555-0117.",
+        "replaces": []
+      },
+      {
+        "id": "s28",
+        "date": "2026-10-09",
+        "text": "Ammi's phone number is 780-555-0163, she got a new SIM.",
+        "replaces": [
+          "s27"
+        ]
+      },
+      {
+        "id": "s29",
+        "date": "2026-10-16",
+        "text": "My brother Omar is studying accounting and finance at NAIT, he added finance this fall.",
+        "replaces": [
+          "s10"
+        ]
+      },
+      {
+        "id": "s30",
+        "date": "2026-10-23",
+        "text": "Omar makes $20 an hour at the grocery store now, he got bumped to supervisor.",
+        "replaces": [
+          "s8"
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Where do my parents live now?",
+        "type": "current",
+        "answer_ids": [
+          "s17"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q2",
+        "text": "What did Omar study when I first mentioned it in February?",
+        "type": "past",
+        "answer_ids": [
+          "s3"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q3",
+        "text": "What does Omar study and where does he work now?",
+        "type": "multi",
+        "answer_ids": [
+          "s29",
+          "s11"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q4",
+        "text": "Am I still taking iron pills?",
+        "type": "current",
+        "answer_ids": [
+          "s20"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q5",
+        "text": "What is my sister's phone number?",
+        "type": "absent",
+        "answer_ids": [],
+        "as_of": null
+      }
+    ]
+  }
+]

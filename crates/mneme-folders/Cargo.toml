@@ -1,0 +1,19 @@
+[package]
+name = "mneme-folders"
+version = "0.1.0"
+edition = "2021"
+description = "MNEME C10 folders filing layer (WO-M08): deterministic folder assignment from mneme-filter labels plus caller-supplied folder definitions (data, never code); membership derived at read time from labels + defs, never a stored copy of the fact; folder-scoped conflict decisions over mneme-conflict"
+
+[dependencies]
+mneme-filter = { path = "../mneme-filter" }
+mneme-spine = { path = "../mneme-spine" }
+mneme-conflict = { path = "../mneme-conflict" }
+ref-graph-store = { path = "../../../organelles/crates/ref-graph-store", default-features = false, features = ["sqlite"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+sha2 = "0.10"
+hex = "0.4"
+
+[dev-dependencies]
+mneme-bench = { path = "../mneme-bench" }
+mneme-raw = { path = "../mneme-raw" }

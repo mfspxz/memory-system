@@ -1,0 +1,746 @@
+[
+  {
+    "scenario": "amara-winnipeg-teaching",
+    "today": "2026-11-01",
+    "statements": [
+      {
+        "id": "s1",
+        "date": "2026-02-03",
+        "text": "I teach grade 4 at Brooklands School here in Winnipeg, love my class already.",
+        "replaces": []
+      },
+      {
+        "id": "s2",
+        "date": "2026-02-05",
+        "text": "Our principal is Mr. Henderson, hes strict about assemblies but fair.",
+        "replaces": []
+      },
+      {
+        "id": "s3",
+        "date": "2026-02-09",
+        "text": "My commute is a 25 minute drive down Keewatin Street, not too bad in winter.",
+        "replaces": []
+      },
+      {
+        "id": "s4",
+        "date": "2026-02-11",
+        "text": "Staff meetings are Tuesday afternoons in the library.",
+        "replaces": []
+      },
+      {
+        "id": "s5",
+        "date": "2026-02-13",
+        "text": "My classroom is Room 12, right by the front doors.",
+        "replaces": []
+      },
+      {
+        "id": "s6",
+        "date": "2026-02-17",
+        "text": "I have 24 students in my class this term.",
+        "replaces": []
+      },
+      {
+        "id": "s7",
+        "date": "2026-02-20",
+        "text": "My sister Chidinma teaches grade 2 at Faraday School, she started there in September.",
+        "replaces": []
+      },
+      {
+        "id": "s8",
+        "date": "2026-02-24",
+        "text": "My prep period is first period, which is perfect for coffee and photocopying.",
+        "replaces": []
+      },
+      {
+        "id": "s9",
+        "date": "2026-02-27",
+        "text": "My classroom aide is Jordan, hes great with the kids who need extra reading help.",
+        "replaces": []
+      },
+      {
+        "id": "s10",
+        "date": "2026-03-03",
+        "text": "I park in the north lot behind the school, usually get there by 8:15.",
+        "replaces": []
+      },
+      {
+        "id": "s11",
+        "date": "2026-03-06",
+        "text": "Took my class on a field trip to the Manitoba Museum today, the planetarium was a huge hit.",
+        "replaces": []
+      },
+      {
+        "id": "s12",
+        "date": "2026-03-10",
+        "text": "Had to drop paperwork at the school board office at 1577 Wall Street, took forever to find parking.",
+        "replaces": []
+      },
+      {
+        "id": "s13",
+        "date": "2026-03-13",
+        "text": "Im staying at my aunts place in St. James this week while my bathroom at home gets retiled.",
+        "replaces": []
+      },
+      {
+        "id": "s14",
+        "date": "2026-03-20",
+        "text": "My classroom is Room 18, down the hall past the gym.",
+        "replaces": [
+          "s5"
+        ]
+      },
+      {
+        "id": "s15",
+        "date": "2026-03-24",
+        "text": "Staff meetings are Thursday afternoons in the library.",
+        "replaces": [
+          "s4"
+        ]
+      },
+      {
+        "id": "s16",
+        "date": "2026-03-27",
+        "text": "Our principal is Ms. Nguyen, she ran the spring concert planning today.",
+        "replaces": [
+          "s2"
+        ]
+      },
+      {
+        "id": "s17",
+        "date": "2026-04-07",
+        "text": "I have 27 students in my class now, its getting cosy in here.",
+        "replaces": [
+          "s6"
+        ]
+      },
+      {
+        "id": "s18",
+        "date": "2026-04-10",
+        "text": "Chidinma teaches grade 3 at Faraday School this term.",
+        "replaces": [
+          "s7"
+        ]
+      },
+      {
+        "id": "s19",
+        "date": "2026-04-14",
+        "text": "My commute is the Route 11 bus to Polo Park and then a short walk, about 40 minutes.",
+        "replaces": [
+          "s3"
+        ]
+      },
+      {
+        "id": "s20",
+        "date": "2026-04-21",
+        "text": "I teach grade 5 at Brooklands School, the curriculum jump is real.",
+        "replaces": [
+          "s1"
+        ]
+      },
+      {
+        "id": "s21",
+        "date": "2026-04-24",
+        "text": "My prep period is last period, so I mark assignments right before I head home.",
+        "replaces": [
+          "s8"
+        ]
+      },
+      {
+        "id": "s22",
+        "date": "2026-04-28",
+        "text": "My classroom aide is Priya, she runs the math centres on Fridays.",
+        "replaces": [
+          "s9"
+        ]
+      },
+      {
+        "id": "s23",
+        "date": "2026-05-05",
+        "text": "I park in the south lot by the staff entrance now, much closer to my room.",
+        "replaces": [
+          "s10"
+        ]
+      },
+      {
+        "id": "s24",
+        "date": "2026-05-08",
+        "text": "Library duty is Friday mornings for me, I shelve books with the grade 6 helpers.",
+        "replaces": []
+      },
+      {
+        "id": "s25",
+        "date": "2026-05-12",
+        "text": "Room 18 has that big window overlooking the playground, the light in the afternoon is lovely.",
+        "replaces": []
+      },
+      {
+        "id": "s26",
+        "date": "2026-05-19",
+        "text": "Started an after school art club on Wednesdays, ten kids signed up the first day.",
+        "replaces": []
+      },
+      {
+        "id": "s27",
+        "date": "2026-05-26",
+        "text": "Ms. Nguyen is our principal, she announced the June PD day at todays assembly.",
+        "replaces": []
+      },
+      {
+        "id": "s28",
+        "date": "2026-06-02",
+        "text": "We had a PD day on June 1st at the school, all about literacy assessment, actually useful.",
+        "replaces": []
+      },
+      {
+        "id": "s29",
+        "date": "2026-06-09",
+        "text": "My classroom is Room 21, upstairs with a view of the field.",
+        "replaces": [
+          "s14"
+        ]
+      },
+      {
+        "id": "s30",
+        "date": "2026-06-16",
+        "text": "Our principal is Mr. Osei, he joined us for the last weeks of term.",
+        "replaces": [
+          "s16"
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "text": "What grade does Amara currently teach, and at what school?",
+        "type": "current",
+        "answer_ids": [
+          "s20"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q2",
+        "text": "Who was Amara's principal at the start of February 2026?",
+        "type": "past",
+        "answer_ids": [
+          "s2"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q3",
+        "text": "What is Amara's current classroom and who is her current principal?",
+        "type": "multi",
+        "answer_ids": [
+          "s29",
+          "s30"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q4",
+        "text": "What is Amara's home street address?",
+        "type": "absent",
+        "answer_ids": [],
+        "as_of": null
+      },
+      {
+        "id": "q5",
+        "text": "On what day are staff meetings currently held?",
+        "type": "current",
+        "answer_ids": [
+          "s15"
+        ],
+        "as_of": null
+      }
+    ]
+  },
+  {
+    "scenario": "amara-winnipeg-choir-travel",
+    "today": "2026-11-01",
+    "statements": [
+      {
+        "id": "s1",
+        "date": "2026-02-04",
+        "text": "I sing with the Winnipeg Community Choir, joined last fall and I love it.",
+        "replaces": []
+      },
+      {
+        "id": "s2",
+        "date": "2026-02-06",
+        "text": "Choir rehearses Wednesday and Friday evenings at the church hall.",
+        "replaces": []
+      },
+      {
+        "id": "s3",
+        "date": "2026-02-10",
+        "text": "Our choir director is Margaret Ellis, she has perfect pitch and zero patience for talking.",
+        "replaces": []
+      },
+      {
+        "id": "s4",
+        "date": "2026-02-12",
+        "text": "I sing alto in the choir, usually stand next to Bev.",
+        "replaces": []
+      },
+      {
+        "id": "s5",
+        "date": "2026-02-18",
+        "text": "Choir dues are $40 a month, paid by e-transfer.",
+        "replaces": []
+      },
+      {
+        "id": "s6",
+        "date": "2026-02-21",
+        "text": "Our rehearsal hall is St. Marys Church hall on St. Mary Avenue.",
+        "replaces": []
+      },
+      {
+        "id": "s7",
+        "date": "2026-02-25",
+        "text": "Chidinma sings soprano in a church choir in Charleswood, her rehearsals are Tuesday nights.",
+        "replaces": []
+      },
+      {
+        "id": "s8",
+        "date": "2026-03-01",
+        "text": "Our accompanist is Tom Reilly, he plays piano for us every week.",
+        "replaces": []
+      },
+      {
+        "id": "s9",
+        "date": "2026-03-05",
+        "text": "Were planning a choir trip to Brandon in May for a festival, so excited.",
+        "replaces": []
+      },
+      {
+        "id": "s10",
+        "date": "2026-03-09",
+        "text": "My choir uniform is a black dress with a red scarf.",
+        "replaces": []
+      },
+      {
+        "id": "s11",
+        "date": "2026-03-15",
+        "text": "We performed a concert at the Centennial Concert Hall on March 14th, my first solo verse went ok.",
+        "replaces": []
+      },
+      {
+        "id": "s12",
+        "date": "2026-03-22",
+        "text": "Choir rehearses Monday and Thursday evenings at the church hall.",
+        "replaces": [
+          "s2"
+        ]
+      },
+      {
+        "id": "s13",
+        "date": "2026-03-29",
+        "text": "Our choir director is David Chen, he brings homemade cookies for break time.",
+        "replaces": [
+          "s3"
+        ]
+      },
+      {
+        "id": "s14",
+        "date": "2026-04-05",
+        "text": "I sing second soprano now, learning a whole new harmony line.",
+        "replaces": [
+          "s4"
+        ]
+      },
+      {
+        "id": "s15",
+        "date": "2026-04-12",
+        "text": "Choir dues are $55 a month, which covers the new sheet music.",
+        "replaces": [
+          "s5"
+        ]
+      },
+      {
+        "id": "s16",
+        "date": "2026-04-19",
+        "text": "Our rehearsal hall is the West End Cultural Centre on Ellice Avenue.",
+        "replaces": [
+          "s6"
+        ]
+      },
+      {
+        "id": "s17",
+        "date": "2026-04-26",
+        "text": "Chidinma sings alto in her church choir in Charleswood.",
+        "replaces": [
+          "s7"
+        ]
+      },
+      {
+        "id": "s18",
+        "date": "2026-05-03",
+        "text": "Our accompanist is Sarah Kim, her sight reading is unreal.",
+        "replaces": [
+          "s8"
+        ]
+      },
+      {
+        "id": "s19",
+        "date": "2026-05-10",
+        "text": "My choir uniform is a navy dress with a silver scarf for performances.",
+        "replaces": [
+          "s10"
+        ]
+      },
+      {
+        "id": "s20",
+        "date": "2026-05-17",
+        "text": "The Brandon festival trip was May 15th to 17th, we placed second and ate so much hotel breakfast.",
+        "replaces": []
+      },
+      {
+        "id": "s21",
+        "date": "2026-05-24",
+        "text": "I also joined the River Heights Singers, a small chamber group that meets Sunday afternoons.",
+        "replaces": []
+      },
+      {
+        "id": "s22",
+        "date": "2026-05-31",
+        "text": "Monday and Thursday evenings are choir nights for me, I never book anything else then.",
+        "replaces": []
+      },
+      {
+        "id": "s23",
+        "date": "2026-06-07",
+        "text": "Booked a choir trip to Minneapolis in October for a choral exchange, cant wait.",
+        "replaces": []
+      },
+      {
+        "id": "s24",
+        "date": "2026-06-14",
+        "text": "Our section leader for the sopranos is Helen, she sends practice tracks every week.",
+        "replaces": []
+      },
+      {
+        "id": "s25",
+        "date": "2026-06-21",
+        "text": "Our section leader is Grace, she took over the practice tracks and the warm ups.",
+        "replaces": [
+          "s24"
+        ]
+      },
+      {
+        "id": "s26",
+        "date": "2026-07-05",
+        "text": "Choir dues are $60 a month for the fall season.",
+        "replaces": [
+          "s15"
+        ]
+      },
+      {
+        "id": "s27",
+        "date": "2026-07-12",
+        "text": "Our choir director is Margaret Ellis again for the fall season, back from her leave.",
+        "replaces": [
+          "s13"
+        ]
+      },
+      {
+        "id": "s28",
+        "date": "2026-07-19",
+        "text": "We have a summer social on July 25th at Assiniboine Park, potluck style.",
+        "replaces": []
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "text": "On which evenings does the Winnipeg Community Choir currently rehearse?",
+        "type": "current",
+        "answer_ids": [
+          "s12"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q2",
+        "text": "Who directed the choir when Amara first described it in February?",
+        "type": "past",
+        "answer_ids": [
+          "s3"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q3",
+        "text": "What are Amara's current choir dues and who is the current director?",
+        "type": "multi",
+        "answer_ids": [
+          "s26",
+          "s27"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q4",
+        "text": "What airline did Amara fly to Minneapolis with?",
+        "type": "absent",
+        "answer_ids": [],
+        "as_of": null
+      },
+      {
+        "id": "q5",
+        "text": "What voice part does Amara currently sing in the choir?",
+        "type": "current",
+        "answer_ids": [
+          "s14"
+        ],
+        "as_of": null
+      }
+    ]
+  },
+  {
+    "scenario": "amara-winnipeg-health",
+    "today": "2026-11-01",
+    "statements": [
+      {
+        "id": "s1",
+        "date": "2026-02-02",
+        "text": "My physio is twice a week at the clinic on Corydon Avenue.",
+        "replaces": []
+      },
+      {
+        "id": "s2",
+        "date": "2026-02-08",
+        "text": "My physiotherapist is Lisa Tran, shes helping with my knee after I slipped on ice.",
+        "replaces": []
+      },
+      {
+        "id": "s3",
+        "date": "2026-02-14",
+        "text": "I take sertraline 50 mg every morning, have been on it since January.",
+        "replaces": []
+      },
+      {
+        "id": "s4",
+        "date": "2026-02-19",
+        "text": "Im allergic to penicillin, found that out as a kid, its on all my charts.",
+        "replaces": []
+      },
+      {
+        "id": "s5",
+        "date": "2026-02-23",
+        "text": "I run on Saturday mornings along the river, usually about 5k.",
+        "replaces": []
+      },
+      {
+        "id": "s6",
+        "date": "2026-03-02",
+        "text": "I take vitamin D gummies every day with breakfast.",
+        "replaces": []
+      },
+      {
+        "id": "s7",
+        "date": "2026-03-08",
+        "text": "My physio clinic is on Corydon Avenue near Confusion Corner, easy bus ride.",
+        "replaces": []
+      },
+      {
+        "id": "s8",
+        "date": "2026-03-15",
+        "text": "Chidinma does physio twice a week too, for her shoulder, at a clinic in St. Boniface.",
+        "replaces": []
+      },
+      {
+        "id": "s9",
+        "date": "2026-03-22",
+        "text": "I use a hydrocortisone cream for the eczema on my hands in winter.",
+        "replaces": []
+      },
+      {
+        "id": "s10",
+        "date": "2026-03-29",
+        "text": "My physio is once a week.",
+        "replaces": [
+          "s1"
+        ]
+      },
+      {
+        "id": "s11",
+        "date": "2026-04-06",
+        "text": "My physiotherapist is Mark Doyle, he specialises in knees.",
+        "replaces": [
+          "s2"
+        ]
+      },
+      {
+        "id": "s12",
+        "date": "2026-04-13",
+        "text": "I take sertraline 100 mg every morning.",
+        "replaces": [
+          "s3"
+        ]
+      },
+      {
+        "id": "s13",
+        "date": "2026-04-20",
+        "text": "I run on Sunday mornings along the river now, moved my long run for brunch plans.",
+        "replaces": [
+          "s5"
+        ]
+      },
+      {
+        "id": "s14",
+        "date": "2026-04-27",
+        "text": "I switched my vitamin D to tablets instead of gummies, cheaper at Costco.",
+        "replaces": [
+          "s6"
+        ]
+      },
+      {
+        "id": "s15",
+        "date": "2026-05-04",
+        "text": "My physio clinic is the one on Taylor Avenue, much bigger gym space.",
+        "replaces": [
+          "s7"
+        ]
+      },
+      {
+        "id": "s16",
+        "date": "2026-05-11",
+        "text": "Once a week is my physio schedule these days, just the Tuesday session.",
+        "replaces": []
+      },
+      {
+        "id": "s17",
+        "date": "2026-05-18",
+        "text": "I do yoga on Tuesday and Thursday evenings at the studio near my place.",
+        "replaces": []
+      },
+      {
+        "id": "s18",
+        "date": "2026-05-25",
+        "text": "My yoga studio is Goodlife Fitness on Kenaston, I go after work.",
+        "replaces": []
+      },
+      {
+        "id": "s19",
+        "date": "2026-06-01",
+        "text": "I do yoga on Monday and Wednesday evenings at the studio near my place.",
+        "replaces": [
+          "s17"
+        ]
+      },
+      {
+        "id": "s20",
+        "date": "2026-06-08",
+        "text": "My yoga studio is the YMCA on Fermor Avenue, the evening classes are quieter.",
+        "replaces": [
+          "s18"
+        ]
+      },
+      {
+        "id": "s21",
+        "date": "2026-06-15",
+        "text": "I use a ceramide cream for my hands now, the eczema has calmed right down.",
+        "replaces": [
+          "s9"
+        ]
+      },
+      {
+        "id": "s22",
+        "date": "2026-06-22",
+        "text": "Chidinma does physio once a week for her shoulder now, just Fridays.",
+        "replaces": [
+          "s8"
+        ]
+      },
+      {
+        "id": "s23",
+        "date": "2026-07-06",
+        "text": "My knee brace is a soft sleeve brace I wear for runs.",
+        "replaces": []
+      },
+      {
+        "id": "s24",
+        "date": "2026-07-13",
+        "text": "My knee brace is a hinged brace, way more support on hills.",
+        "replaces": [
+          "s23"
+        ]
+      },
+      {
+        "id": "s25",
+        "date": "2026-08-10",
+        "text": "I stopped sertraline in August, my doctor cleared me to stop it and tapered me off safely.",
+        "replaces": [
+          "s12"
+        ]
+      },
+      {
+        "id": "s26",
+        "date": "2026-08-17",
+        "text": "I take a multivitamin every morning with breakfast, started this month.",
+        "replaces": []
+      },
+      {
+        "id": "s27",
+        "date": "2026-09-07",
+        "text": "My run is about 8k now on my weekend mornings, building up slowly.",
+        "replaces": [
+          "s13"
+        ]
+      },
+      {
+        "id": "s28",
+        "date": "2026-09-14",
+        "text": "Had a flu shot on September 12th at the pharmacy, arm was sore for a day.",
+        "replaces": []
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "text": "How often does Amara currently have physio?",
+        "type": "current",
+        "answer_ids": [
+          "s10"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q2",
+        "text": "What dosage of sertraline was Amara taking in February 2026?",
+        "type": "past",
+        "answer_ids": [
+          "s3"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q3",
+        "text": "Which medication did Amara stop, and what is she allergic to?",
+        "type": "multi",
+        "answer_ids": [
+          "s25",
+          "s4"
+        ],
+        "as_of": null
+      },
+      {
+        "id": "q4",
+        "text": "What is Amara's blood type?",
+        "type": "absent",
+        "answer_ids": [],
+        "as_of": null
+      },
+      {
+        "id": "q5",
+        "text": "On which evenings does Amara currently do yoga?",
+        "type": "current",
+        "answer_ids": [
+          "s19"
+        ],
+        "as_of": null
+      }
+    ]
+  }
+]

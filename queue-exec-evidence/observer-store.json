@@ -1,0 +1,49 @@
+{
+  "chain": {
+    "envelopes": 12,
+    "ok": true,
+    "first_error": null,
+    "head_seal": "f86e457be522cd3a3d2090d9884be1d663890f3bf1c29c36152c6cf683b793dd",
+    "kinds": {
+      "assertion_filed": 5,
+      "raw_stored": 7
+    }
+  },
+  "witness": {
+    "present": true,
+    "envelopes": 12,
+    "ok": true,
+    "witnessed_height": 12,
+    "witnessed_head_seal": "f86e457be522cd3a3d2090d9884be1d663890f3bf1c29c36152c6cf683b793dd",
+    "chain_envelopes": 12,
+    "first_error": null
+  },
+  "raw": {
+    "records": 7,
+    "id_verified": 7,
+    "id_mismatches": [],
+    "duplicate_ids": 0,
+    "empty_provenance": 0,
+    "unparseable_lines": [],
+    "ok": true
+  },
+  "reconcile": {
+    "raw_records": 7,
+    "raw_stored_receipts": 7,
+    "unreconciled": [],
+    "ok": true
+  },
+  "graph": {
+    "assertions": 5,
+    "nodes": 0,
+    "states": {
+      "claimed": 5
+    },
+    "supersedes_links": 0,
+    "empty_provenance": 0,
+    "interval_violations": 0,
+    "ok": true,
+    "error": null
+  },
+  "ok": true
+}

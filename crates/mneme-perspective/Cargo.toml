@@ -1,0 +1,10 @@
+[package]
+name = "mneme-perspective"
+version = "0.1.0"
+edition = "2021"
+description = "MNEME WO-A02: the grant-scoped assertion projection of Amendment 01 section A2, composed with the WO-M04 read pipeline. A read returns a projection, never the store: candidates are intersected with the projection BEFORE fusion (filter-then-rank), corpus statistics are computed over the projection alone, and the relevancy closure (hot/warm/cold hop bands) is a read-time computation, never a store mutation. RFC-LUCIDOTA-CM-001 contributes concepts only (bitemporal view over stable ids); its ModeProjection crate is a different contract (reasoning modes over a graph snapshot) and is deliberately NOT composed — see BUILD-STATE.md discrepancy D4."
+
+[dependencies]
+mneme-index = { path = "../mneme-index" }
+serde_json = "1.0"
+sha2 = "0.10"

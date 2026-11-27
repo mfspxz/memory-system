@@ -1,0 +1,1041 @@
+[
+ {
+  "questions": [
+   {
+    "answer_ids": [
+     "s22"
+    ],
+    "as_of": null,
+    "id": "q1",
+    "text": "What is my current day rate?",
+    "type": "current"
+   },
+   {
+    "answer_ids": [
+     "s16"
+    ],
+    "as_of": null,
+    "id": "q2",
+    "text": "What editor do I currently use?",
+    "type": "current"
+   },
+   {
+    "answer_ids": [
+     "s28"
+    ],
+    "as_of": null,
+    "id": "q3",
+    "text": "What tool do I currently use to track client tasks?",
+    "type": "current"
+   },
+   {
+    "answer_ids": [
+     "s24"
+    ],
+    "as_of": null,
+    "id": "q4",
+    "text": "What is my current working arrangement with Finch Labs?",
+    "type": "current"
+   },
+   {
+    "answer_ids": [
+     "s18"
+    ],
+    "as_of": null,
+    "id": "q5",
+    "text": "Who replaced Daniel as my contact at Northwind before that work ended?",
+    "type": "current"
+   },
+   {
+    "answer_ids": [
+     "s27"
+    ],
+    "as_of": null,
+    "id": "q6",
+    "text": "Am I currently working for Beacon Fitness?",
+    "type": "current"
+   },
+   {
+    "answer_ids": [
+     "s1"
+    ],
+    "as_of": null,
+    "id": "q7",
+    "text": "Where do I live and what do I do for work?",
+    "type": "current"
+   },
+   {
+    "answer_ids": [
+     "s2"
+    ],
+    "as_of": "2025-10-01",
+    "id": "q8",
+    "text": "What was my day rate on 2025-10-01?",
+    "type": "past"
+   },
+   {
+    "answer_ids": [
+     "s11"
+    ],
+    "as_of": "2025-12-01",
+    "id": "q9",
+    "text": "What editor was I using on 2025-12-01?",
+    "type": "past"
+   },
+   {
+    "answer_ids": [
+     "s8"
+    ],
+    "as_of": "2025-11-01",
+    "id": "q10",
+    "text": "What was my Northwind stack on 2025-11-01?",
+    "type": "past"
+   },
+   {
+    "answer_ids": [
+     "s21"
+    ],
+    "as_of": "2026-05-01",
+    "id": "q11",
+    "text": "What was my arrangement with Finch Labs on 2026-05-01?",
+    "type": "past"
+   },
+   {
+    "answer_ids": [
+     "s24",
+     "s26"
+    ],
+    "as_of": null,
+    "id": "q12",
+    "text": "Which clients am I currently working with?",
+    "type": "multi"
+   },
+   {
+    "answer_ids": [
+     "s16",
+     "s28"
+    ],
+    "as_of": null,
+    "id": "q13",
+    "text": "What are my current editor and task tracking tool?",
+    "type": "multi"
+   },
+   {
+    "answer_ids": [
+     "s7",
+     "s14",
+     "s26"
+    ],
+    "as_of": null,
+    "id": "q14",
+    "text": "Which statements describe clients I gained in addition to existing work, with no replacement?",
+    "type": "multi"
+   },
+   {
+    "answer_ids": [],
+    "as_of": null,
+    "id": "q15",
+    "text": "Do I currently work for Shopify as a client?",
+    "type": "absent"
+   },
+   {
+    "answer_ids": [],
+    "as_of": null,
+    "id": "q16",
+    "text": "What is my current hourly rate in US dollars?",
+    "type": "absent"
+   }
+  ],
+  "scenario": "priya-toronto-freelance",
+  "statements": [
+   {
+    "date": "2025-09-08",
+    "id": "s1",
+    "replaces": [],
+    "text": "I live in Toronto and I freelance as a software developer, mostly working from home."
+   },
+   {
+    "date": "2025-09-10",
+    "id": "s2",
+    "replaces": [],
+    "text": "My day rate is $550 per day."
+   },
+   {
+    "date": "2025-09-15",
+    "id": "s3",
+    "replaces": [],
+    "text": "I signed Northwind Retail as a client to build a React dashboard for them."
+   },
+   {
+    "date": "2025-09-18",
+    "id": "s4",
+    "replaces": [],
+    "text": "Daniel is my main contact at Northwind, he is their product manager."
+   },
+   {
+    "date": "2025-09-22",
+    "id": "s5",
+    "replaces": [],
+    "text": "I use VS Code as my editor for everything."
+   },
+   {
+    "date": "2025-09-29",
+    "id": "s6",
+    "replaces": [],
+    "text": "I use Trello to track all my client tasks."
+   },
+   {
+    "date": "2025-10-06",
+    "id": "s7",
+    "replaces": [],
+    "text": "I added Harbor Legal as a second client for a small intake form, Northwind is still going too."
+   },
+   {
+    "date": "2025-10-14",
+    "id": "s8",
+    "replaces": [],
+    "text": "For Northwind my stack is React, TypeScript, and Vite."
+   },
+   {
+    "date": "2025-10-28",
+    "id": "s9",
+    "replaces": [],
+    "text": "I went to a one-day React meetup downtown today, it was a one-off thing."
+   },
+   {
+    "date": "2025-11-10",
+    "id": "s10",
+    "replaces": [],
+    "text": "Mi cliente Northwind paga siempre tarde, pero al final paga."
+   },
+   {
+    "date": "2025-11-24",
+    "id": "s11",
+    "replaces": [
+     "s5"
+    ],
+    "text": "I switched my editor from VS Code to Neovim."
+   },
+   {
+    "date": "2025-12-08",
+    "id": "s12",
+    "replaces": [
+     "s2"
+    ],
+    "text": "I raised my day rate to $650 per day."
+   },
+   {
+    "date": "2025-12-19",
+    "id": "s13",
+    "replaces": [
+     "s7"
+    ],
+    "text": "Harbor Legal paused their project, so I am no longer actively working for Harbor Legal."
+   },
+   {
+    "date": "2026-01-12",
+    "id": "s14",
+    "replaces": [],
+    "text": "I signed Beacon Fitness as a new client for a booking app in Flutter."
+   },
+   {
+    "date": "2026-01-26",
+    "id": "s15",
+    "replaces": [],
+    "text": "For Beacon I am also building their landing page in Next.js, extra scope on the same contract."
+   },
+   {
+    "date": "2026-02-09",
+    "id": "s16",
+    "replaces": [
+     "s11"
+    ],
+    "text": "ok so Neovim broke again lol, I switched back to VS Code as my editor."
+   },
+   {
+    "date": "2026-02-23",
+    "id": "s17",
+    "replaces": [
+     "s8"
+    ],
+    "text": "Northwind moved the dashboard off Vite, my Northwind stack is now React, TypeScript, and Next.js."
+   },
+   {
+    "date": "2026-03-09",
+    "id": "s18",
+    "replaces": [
+     "s4"
+    ],
+    "text": "Daniel dejó Northwind, ahora mi contacto allí es Sofia."
+   },
+   {
+    "date": "2026-03-23",
+    "id": "s19",
+    "replaces": [
+     "s3"
+    ],
+    "text": "I lost Northwind as a client, they brought development in-house."
+   },
+   {
+    "date": "2026-04-06",
+    "id": "s20",
+    "replaces": [],
+    "text": "I started a contract with Finch Labs, 3 days a week on a contract basis."
+   },
+   {
+    "date": "2026-04-20",
+    "id": "s21",
+    "replaces": [
+     "s20"
+    ],
+    "text": "Finch Labs converted me to full-time employment, 5 days a week."
+   },
+   {
+    "date": "2026-05-11",
+    "id": "s22",
+    "replaces": [
+     "s12"
+    ],
+    "text": "I raised my day rate to $750 per day for freelance work."
+   },
+   {
+    "date": "2026-05-25",
+    "id": "s23",
+    "replaces": [],
+    "text": "Estoy cansada del trabajo de tiempo completo, quiero volver a ser freelance."
+   },
+   {
+    "date": "2026-06-08",
+    "id": "s24",
+    "replaces": [
+     "s21"
+    ],
+    "text": "I left the full-time role at Finch Labs and went back to contracting with them 3 days a week."
+   },
+   {
+    "date": "2026-06-22",
+    "id": "s25",
+    "replaces": [
+     "s6"
+    ],
+    "text": "I switched my task tracking from Trello to Linear."
+   },
+   {
+    "date": "2026-07-20",
+    "id": "s26",
+    "replaces": [],
+    "text": "I signed Studio Marigold as a new client for an e-commerce site, in addition to my Finch Labs contract."
+   },
+   {
+    "date": "2026-08-18",
+    "id": "s27",
+    "replaces": [
+     "s14",
+     "s15"
+    ],
+    "text": "The Beacon Fitness app launched and my Beacon contract ended, I no longer work for Beacon."
+   },
+   {
+    "date": "2026-09-15",
+    "id": "s28",
+    "replaces": [
+     "s25"
+    ],
+    "text": "I switched my task tracking from Linear to Notion."
+   },
+   {
+    "date": "2026-10-20",
+    "id": "s29",
+    "replaces": [],
+    "text": "Ahora trabajo principalmente con Finch Labs y Studio Marigold, y estoy contenta así."
+   }
+  ],
+  "today": "2026-11-10"
+ },
+ {
+  "questions": [
+   {
+    "answer_ids": [
+     "s12"
+    ],
+    "as_of": null,
+    "id": "q1",
+    "text": "Who is my current GP?",
+    "type": "current"
+   },
+   {
+    "answer_ids": [
+     "s24"
+    ],
+    "as_of": null,
+    "id": "q2",
+    "text": "What medication do I currently take and at what dose?",
+    "type": "current"
+   },
+   {
+    "answer_ids": [
+     "s15"
+    ],
+    "as_of": null,
+    "id": "q3",
+    "text": "What allergy do I need to avoid and carry an EpiPen for?",
+    "type": "current"
+   },
+   {
+    "answer_ids": [
+     "s22"
+    ],
+    "as_of": null,
+    "id": "q4",
+    "text": "Do I currently go to physio for my knee?",
+    "type": "current"
+   },
+   {
+    "answer_ids": [
+     "s23"
+    ],
+    "as_of": null,
+    "id": "q5",
+    "text": "Which gym do I currently go to?",
+    "type": "current"
+   },
+   {
+    "answer_ids": [
+     "s20"
+    ],
+    "as_of": null,
+    "id": "q6",
+    "text": "What is my current checkup routine with my GP?",
+    "type": "current"
+   },
+   {
+    "answer_ids": [
+     "s21"
+    ],
+    "as_of": null,
+    "id": "q7",
+    "text": "Has my gym wrist injury healed?",
+    "type": "current"
+   },
+   {
+    "answer_ids": [
+     "s1"
+    ],
+    "as_of": "2025-11-01",
+    "id": "q8",
+    "text": "Who was my GP on 2025-11-01?",
+    "type": "past"
+   },
+   {
+    "answer_ids": [
+     "s6"
+    ],
+    "as_of": "2025-12-01",
+    "id": "q9",
+    "text": "What medication was I taking on 2025-12-01?",
+    "type": "past"
+   },
+   {
+    "answer_ids": [
+     "s9"
+    ],
+    "as_of": "2026-01-01",
+    "id": "q10",
+    "text": "How often was I going to knee physio on 2026-01-01?",
+    "type": "past"
+   },
+   {
+    "answer_ids": [
+     "s3"
+    ],
+    "as_of": "2026-03-01",
+    "id": "q11",
+    "text": "Which gym was I going to on 2026-03-01?",
+    "type": "past"
+   },
+   {
+    "answer_ids": [
+     "s15",
+     "s16"
+    ],
+    "as_of": null,
+    "id": "q12",
+    "text": "What currently describes my allergy situation?",
+    "type": "multi"
+   },
+   {
+    "answer_ids": [
+     "s24",
+     "s12"
+    ],
+    "as_of": null,
+    "id": "q13",
+    "text": "What currently describes my medication and GP?",
+    "type": "multi"
+   },
+   {
+    "answer_ids": [
+     "s23",
+     "s26"
+    ],
+    "as_of": null,
+    "id": "q14",
+    "text": "What activities am I currently doing again or going to?",
+    "type": "multi"
+   },
+   {
+    "answer_ids": [],
+    "as_of": null,
+    "id": "q15",
+    "text": "Am I allergic to shellfish?",
+    "type": "absent"
+   },
+   {
+    "answer_ids": [],
+    "as_of": null,
+    "id": "q16",
+    "text": "Do I currently take insulin?",
+    "type": "absent"
+   }
+  ],
+  "scenario": "priya-toronto-health",
+  "statements": [
+   {
+    "date": "2025-09-09",
+    "id": "s1",
+    "replaces": [],
+    "text": "My GP is Dr. Patel at a clinic near Bloor Street in Toronto."
+   },
+   {
+    "date": "2025-09-16",
+    "id": "s2",
+    "replaces": [],
+    "text": "I take no regular medication right now."
+   },
+   {
+    "date": "2025-09-30",
+    "id": "s3",
+    "replaces": [],
+    "text": "I go to a gym in Liberty Village three times a week."
+   },
+   {
+    "date": "2025-10-07",
+    "id": "s4",
+    "replaces": [],
+    "text": "I have a checkup with Dr. Patel every six months, usually on a Tuesday morning."
+   },
+   {
+    "date": "2025-10-21",
+    "id": "s5",
+    "replaces": [],
+    "text": "I started running on weekends as well as going to the gym, just adding it on."
+   },
+   {
+    "date": "2025-11-04",
+    "id": "s6",
+    "replaces": [
+     "s2"
+    ],
+    "text": "Dr. Patel started me on sertraline 50mg daily for anxiety."
+   },
+   {
+    "date": "2025-11-18",
+    "id": "s7",
+    "replaces": [],
+    "text": "La doctora me dijo que tome la pastilla por la mañana con comida."
+   },
+   {
+    "date": "2025-12-02",
+    "id": "s8",
+    "replaces": [],
+    "text": "I hurt my knee running, it is sore when I go down stairs."
+   },
+   {
+    "date": "2025-12-16",
+    "id": "s9",
+    "replaces": [],
+    "text": "I started physio for my knee, twice a week at a clinic in Liberty Village."
+   },
+   {
+    "date": "2026-01-06",
+    "id": "s10",
+    "replaces": [],
+    "text": "I had a one-off flu shot at the pharmacy today."
+   },
+   {
+    "date": "2026-01-20",
+    "id": "s11",
+    "replaces": [],
+    "text": "My physio added resistance band exercises for my knee, extra detail on top of the regular sessions."
+   },
+   {
+    "date": "2026-02-03",
+    "id": "s12",
+    "replaces": [
+     "s1",
+     "s4"
+    ],
+    "text": "Dr. Patel retired, my new GP is Dr. Nguyen at the same clinic."
+   },
+   {
+    "date": "2026-02-17",
+    "id": "s13",
+    "replaces": [
+     "s6"
+    ],
+    "text": "Dr. Nguyen switched me from sertraline to escitalopram 10mg daily."
+   },
+   {
+    "date": "2026-03-03",
+    "id": "s14",
+    "replaces": [],
+    "text": "Mi rodilla está mejorando mucho con la fisioterapia."
+   },
+   {
+    "date": "2026-03-17",
+    "id": "s15",
+    "replaces": [],
+    "text": "I discovered I am allergic to peanuts after a reaction at a restaurant, I need to avoid peanuts now."
+   },
+   {
+    "date": "2026-03-31",
+    "id": "s16",
+    "replaces": [],
+    "text": "I now carry an EpiPen because of the peanut allergy, my doctor prescribed it after the allergy was found."
+   },
+   {
+    "date": "2026-04-14",
+    "id": "s17",
+    "replaces": [
+     "s9"
+    ],
+    "text": "My knee physio dropped to once a week because my knee is improving."
+   },
+   {
+    "date": "2026-04-28",
+    "id": "s18",
+    "replaces": [],
+    "text": "I sprained my wrist at the gym lifting a weight, I have to wear a brace for a bit."
+   },
+   {
+    "date": "2026-05-12",
+    "id": "s19",
+    "replaces": [],
+    "text": "I bought a smaller pill organizer this week, just a handy detail for my morning routine."
+   },
+   {
+    "date": "2026-05-26",
+    "id": "s20",
+    "replaces": [
+     "s4"
+    ],
+    "text": "Wait, to be clear my regular checkup routine changed, Dr. Nguyen sees me every three months on Thursday afternoons instead of the old routine."
+   },
+   {
+    "date": "2026-06-09",
+    "id": "s21",
+    "replaces": [
+     "s18"
+    ],
+    "text": "Mi muñeca ya está bien, ya no uso la férula."
+   },
+   {
+    "date": "2026-06-23",
+    "id": "s22",
+    "replaces": [
+     "s17",
+     "s11"
+    ],
+    "text": "I finished physio, my knee is healed and I no longer go to physio for it."
+   },
+   {
+    "date": "2026-07-07",
+    "id": "s23",
+    "replaces": [
+     "s3"
+    ],
+    "text": "I stopped going to the Liberty Village gym and joined a new gym near Queen West instead."
+   },
+   {
+    "date": "2026-07-21",
+    "id": "s24",
+    "replaces": [
+     "s13"
+    ],
+    "text": "Dr. Nguyen increased my escitalopram to 20mg daily."
+   },
+   {
+    "date": "2026-08-11",
+    "id": "s25",
+    "replaces": [],
+    "text": "También descubrí que el polen me da alergia en primavera, pero es leve."
+   },
+   {
+    "date": "2026-09-08",
+    "id": "s26",
+    "replaces": [
+     "s8"
+    ],
+    "text": "I am back running on weekends again now that my knee has healed."
+   },
+   {
+    "date": "2026-10-06",
+    "id": "s27",
+    "replaces": [],
+    "text": "ugh typing one handed lol, wrist is totally fine now btw, running and gym both good"
+   },
+   {
+    "date": "2026-10-27",
+    "id": "s28",
+    "replaces": [],
+    "text": "My sister Ana started physio for her shoulder, she goes twice a week, totally separate from my knee stuff."
+   }
+  ],
+  "today": "2026-11-10"
+ },
+ {
+  "questions": [
+   {
+    "answer_ids": [
+     "s18"
+    ],
+    "as_of": null,
+    "id": "q1",
+    "text": "How much money do I currently send my mom every month?",
+    "type": "current"
+   },
+   {
+    "answer_ids": [
+     "s16"
+    ],
+    "as_of": null,
+    "id": "q2",
+    "text": "What is Sam's current arrangement for Leo?",
+    "type": "current"
+   },
+   {
+    "answer_ids": [
+     "s12"
+    ],
+    "as_of": null,
+    "id": "q3",
+    "text": "Does my mom currently work as a school librarian?",
+    "type": "current"
+   },
+   {
+    "answer_ids": [
+     "s22"
+    ],
+    "as_of": null,
+    "id": "q4",
+    "text": "Where does my mom currently live?",
+    "type": "current"
+   },
+   {
+    "answer_ids": [
+     "s19"
+    ],
+    "as_of": null,
+    "id": "q5",
+    "text": "What school does Leo currently go to?",
+    "type": "current"
+   },
+   {
+    "answer_ids": [
+     "s27"
+    ],
+    "as_of": null,
+    "id": "q6",
+    "text": "How old is Leo now?",
+    "type": "current"
+   },
+   {
+    "answer_ids": [
+     "s24"
+    ],
+    "as_of": null,
+    "id": "q7",
+    "text": "What is the current status of my mom's blood pressure?",
+    "type": "current"
+   },
+   {
+    "answer_ids": [
+     "s4"
+    ],
+    "as_of": "2025-11-01",
+    "id": "q8",
+    "text": "How much did I send my mom every month on 2025-11-01?",
+    "type": "past"
+   },
+   {
+    "answer_ids": [
+     "s3"
+    ],
+    "as_of": "2025-10-01",
+    "id": "q9",
+    "text": "What was Sam's arrangement for Leo on 2025-10-01?",
+    "type": "past"
+   },
+   {
+    "answer_ids": [
+     "s1"
+    ],
+    "as_of": "2025-10-01",
+    "id": "q10",
+    "text": "What job did my mom have on 2025-10-01?",
+    "type": "past"
+   },
+   {
+    "answer_ids": [
+     "s5"
+    ],
+    "as_of": "2025-12-01",
+    "id": "q11",
+    "text": "What sport was Leo doing on Wednesday evenings on 2025-12-01?",
+    "type": "past"
+   },
+   {
+    "answer_ids": [
+     "s18",
+     "s25"
+    ],
+    "as_of": null,
+    "id": "q12",
+    "text": "What money do I currently send to family members each month?",
+    "type": "multi"
+   },
+   {
+    "answer_ids": [
+     "s19",
+     "s14"
+    ],
+    "as_of": null,
+    "id": "q13",
+    "text": "What currently describes Leo's school and activities?",
+    "type": "multi"
+   },
+   {
+    "answer_ids": [
+     "s12",
+     "s22",
+     "s24"
+    ],
+    "as_of": null,
+    "id": "q14",
+    "text": "What currently describes my mom's situation?",
+    "type": "multi"
+   },
+   {
+    "answer_ids": [],
+    "as_of": null,
+    "id": "q15",
+    "text": "Do I currently send money to my dad every month?",
+    "type": "absent"
+   },
+   {
+    "answer_ids": [],
+    "as_of": null,
+    "id": "q16",
+    "text": "Does Leo currently take piano lessons?",
+    "type": "absent"
+   }
+  ],
+  "scenario": "priya-toronto-family",
+  "statements": [
+   {
+    "date": "2025-09-11",
+    "id": "s1",
+    "replaces": [],
+    "text": "My mom lives in Ottawa and works as a school librarian."
+   },
+   {
+    "date": "2025-09-19",
+    "id": "s2",
+    "replaces": [],
+    "text": "My son Leo is 6 and goes to a public school near our home in Toronto."
+   },
+   {
+    "date": "2025-09-26",
+    "id": "s3",
+    "replaces": [],
+    "text": "My ex-partner Sam has Leo every weekend, Saturday and Sunday."
+   },
+   {
+    "date": "2025-10-03",
+    "id": "s4",
+    "replaces": [],
+    "text": "I send my mom $200 every month to help with her rent in Ottawa."
+   },
+   {
+    "date": "2025-10-17",
+    "id": "s5",
+    "replaces": [],
+    "text": "Leo started soccer on Wednesday evenings, in addition to school."
+   },
+   {
+    "date": "2025-10-31",
+    "id": "s6",
+    "replaces": [],
+    "text": "We had a one-off family dinner in Ottawa for my mom's birthday on the weekend."
+   },
+   {
+    "date": "2025-11-14",
+    "id": "s7",
+    "replaces": [],
+    "text": "Mi mamá trabaja en la biblioteca de lunes a viernes, le encanta."
+   },
+   {
+    "date": "2025-11-28",
+    "id": "s8",
+    "replaces": [],
+    "text": "Leo also joined an art class on Mondays, extra activity on top of soccer."
+   },
+   {
+    "date": "2025-12-12",
+    "id": "s9",
+    "replaces": [
+     "s3"
+    ],
+    "text": "Sam changed jobs and now has Leo only on Saturdays, not Sundays."
+   },
+   {
+    "date": "2026-01-09",
+    "id": "s10",
+    "replaces": [
+     "s4"
+    ],
+    "text": "I increased the money I send my mom to $300 every month."
+   },
+   {
+    "date": "2026-01-23",
+    "id": "s11",
+    "replaces": [],
+    "text": "Leo's school moved him to a new classroom with a new teacher, Ms. Chen, this term."
+   },
+   {
+    "date": "2026-02-06",
+    "id": "s12",
+    "replaces": [
+     "s1",
+     "s7"
+    ],
+    "text": "Mi mamá se jubiló de la biblioteca, ya no trabaja allí."
+   },
+   {
+    "date": "2026-02-20",
+    "id": "s13",
+    "replaces": [
+     "s5"
+    ],
+    "text": "Leo quit soccer, he no longer goes on Wednesdays."
+   },
+   {
+    "date": "2026-03-06",
+    "id": "s14",
+    "replaces": [],
+    "text": "Leo started swimming lessons on Fridays instead, a new activity for him."
+   },
+   {
+    "date": "2026-03-20",
+    "id": "s15",
+    "replaces": [],
+    "text": "My mom was diagnosed with high blood pressure and started medication for it, her doctor is monitoring her."
+   },
+   {
+    "date": "2026-04-03",
+    "id": "s16",
+    "replaces": [
+     "s9"
+    ],
+    "text": "Sam's schedule changed again, now Sam has Leo every other weekend only."
+   },
+   {
+    "date": "2026-04-17",
+    "id": "s17",
+    "replaces": [],
+    "text": "Le mando a mi mamá dinero cada mes, ahora un poco más que antes."
+   },
+   {
+    "date": "2026-05-01",
+    "id": "s18",
+    "replaces": [
+     "s10"
+    ],
+    "text": "I increased the money I send my mom to $400 every month."
+   },
+   {
+    "date": "2026-05-15",
+    "id": "s19",
+    "replaces": [
+     "s2"
+    ],
+    "text": "Leo moved to a French immersion school in Toronto this month."
+   },
+   {
+    "date": "2026-05-29",
+    "id": "s20",
+    "replaces": [],
+    "text": "Leo's French immersion school is a 10 minute walk from home, just a detail about the new school."
+   },
+   {
+    "date": "2026-06-12",
+    "id": "s21",
+    "replaces": [
+     "s1"
+    ],
+    "text": "My mom moved from Ottawa to Kingston to be closer to her sister."
+   },
+   {
+    "date": "2026-06-26",
+    "id": "s22",
+    "replaces": [
+     "s21"
+    ],
+    "text": "Actually my mom did not move, she decided to stay in Ottawa after all, the Kingston move was cancelled."
+   },
+   {
+    "date": "2026-07-10",
+    "id": "s23",
+    "replaces": [
+     "s8"
+    ],
+    "text": "Leo stopped art class on Mondays, he no longer goes."
+   },
+   {
+    "date": "2026-07-24",
+    "id": "s24",
+    "replaces": [
+     "s15"
+    ],
+    "text": "Mi mamá está bien de salud ahora, su presión está controlada."
+   },
+   {
+    "date": "2026-08-14",
+    "id": "s25",
+    "replaces": [],
+    "text": "I started sending my brother Arun $100 a month as well, separate from the money for my mom."
+   },
+   {
+    "date": "2026-09-04",
+    "id": "s26",
+    "replaces": [],
+    "text": "Sam moved to Hamilton for work, but the every-other-weekend arrangement for Leo stays the same."
+   },
+   {
+    "date": "2026-09-25",
+    "id": "s27",
+    "replaces": [
+     "s2"
+    ],
+    "text": "Leo is now 7 years old, he had his birthday this month."
+   },
+   {
+    "date": "2026-10-16",
+    "id": "s28",
+    "replaces": [],
+    "text": "ok leo loves swimming lol he wants to go twice a week now but still once for now"
+   }
+  ],
+  "today": "2026-11-10"
+ }
+]

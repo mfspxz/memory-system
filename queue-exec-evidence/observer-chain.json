@@ -1,0 +1,10 @@
+{
+  "envelopes": 12,
+  "ok": true,
+  "first_error": null,
+  "head_seal": "f86e457be522cd3a3d2090d9884be1d663890f3bf1c29c36152c6cf683b793dd",
+  "kinds": {
+    "assertion_filed": 5,
+    "raw_stored": 7
+  }
+}
